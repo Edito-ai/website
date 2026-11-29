@@ -59,7 +59,7 @@ export default function HeroFan() {
         </a>
         <span className="inline-flex items-center gap-1.5 text-[13px] text-muted">
           <span className="size-[6px] rounded-full bg-red" />
-          Available for Windows and Mac
+          Available for Windows · Mac coming soon
         </span>
       </div>
 

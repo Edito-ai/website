@@ -21,6 +21,8 @@ export interface Installer {
   size: string;
   /** What to do if the OS warns about the installer. */
   note: string;
+  /** Not offered yet: the pages show "Coming soon" instead of the button, and /dl/<id> goes to /download. */
+  comingSoon?: boolean;
 }
 
 /** A button points at /dl/<id> (src/app/dl/[id]/route.ts), which counts the download and redirects to `file`. */
@@ -39,6 +41,7 @@ export const APP_INSTALLERS: Installer[] = tracked([
   },
   {
     id: "mac",
+    comingSoon: true,
     name: "Broll for Mac",
     label: "Download for Mac",
     file: `${MAC_RELEASE}/Broll-1.0.2-mac-arm64.dmg`,

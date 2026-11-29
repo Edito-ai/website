@@ -21,7 +21,7 @@ function referrer(request: NextRequest): string | null {
 export async function GET(request: NextRequest, { params }: { params: Promise<{ id: string }> }) {
   const { id } = await params;
   const item = [...APP_INSTALLERS, ...RESOLVE_INSTALLERS].find((i) => i.id === id);
-  if (!item) return NextResponse.redirect(new URL("/download", request.url), 302);
+  if (!item || item.comingSoon) return NextResponse.redirect(new URL("/download", request.url), 302);
 
   const agent = request.headers.get("user-agent") ?? "";
   const prefetch = /prefetch|prerender/i.test(request.headers.get("sec-purpose") ?? request.headers.get("purpose") ?? "");

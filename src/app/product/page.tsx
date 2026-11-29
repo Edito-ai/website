@@ -55,11 +55,10 @@ const LINEUP: {
     downloads: [APP_INSTALLERS[0]],
   },
   {
-    id: "mac", n: "02", platform: "MAC APP", name: "Broll for Mac", live: true,
+    id: "mac", n: "02", platform: "MAC APP", name: "Broll for Mac", live: false,
     desc: "The same agent, native on macOS. Built for large local libraries and fast turnarounds, including vertical and square cuts.",
     specs: [["RUNS ON", "Apple Silicon"], ["FOOTAGE", "Local libraries"], ["OUTPUT", "MP4 or timeline XML"]],
-    req: "Version 1.0.2 · Apple Silicon (M1 or later) · 463 MB",
-    downloads: [APP_INSTALLERS[1]],
+    req: "Apple Silicon (M1 or later) · Coming soon",
   },
   {
     id: "resolve", n: "03", platform: "PLUGIN · MAC + WINDOWS", name: "Broll for DaVinci Resolve", live: true,
@@ -77,7 +76,7 @@ const LINEUP: {
 ];
 
 const COMPARE = [
-  { k: "STATUS", c: "Live now", w: "Live now", m: "Live now", r: "Live now" },
+  { k: "STATUS", c: "Live now", w: "Live now", m: "Coming soon", r: "Live now" },
   { k: "RUNS ON", c: "Any browser", w: "Windows 64-bit", m: "Apple Silicon Macs", r: "Mac and Windows" },
   { k: "WHAT IT IS", c: "Web app", w: "Desktop app", m: "Desktop app", r: "Panel inside DaVinci Resolve Studio" },
   { k: "THE AGENT", c: "Full agent", w: "Full agent", m: "Full agent", r: "Full agent" },
@@ -105,7 +104,7 @@ const CAPS = [
 
 const JUMP = [
   { href: "#windows", label: "Windows app · Live", dot: true },
-  { href: "#mac", label: "Mac app · Live", dot: true },
+  { href: "#mac", label: "Mac app · Soon", dot: true },
   { href: "#resolve", label: "DaVinci Resolve plugin · Live", dot: true },
   { href: "#chat", label: "Chat · Live", dot: true },
 ];
@@ -146,8 +145,8 @@ export default function ProductPage() {
           <SectionHead
             id="lineup-title"
             eyebrow="THE LINEUP"
-            title="Desktop, Resolve and web are live."
-            lede="Download the desktop app for Windows or Mac, or the DaVinci Resolve plugin for both. The same agent also runs in your browser."
+            title="Windows, Resolve and web are live."
+            lede="Download the Windows app, or the DaVinci Resolve plugin for Mac and Windows. The Mac desktop app is coming soon. The same agent also runs in your browser."
           />
           {LINEUP.map((p, i) => (
             <article
@@ -256,9 +255,18 @@ export default function ProductPage() {
                   <th scope="row" className="px-6 py-5 text-left font-mono text-xs font-medium text-muted">GET IT</th>
                   {(["windows", "mac", "resolve"] as const).map((id) => (
                     <td key={id} className={id === "windows" ? "bg-[rgba(190,30,52,0.06)] px-6 py-5" : "px-6 py-5"}>
-                      <a href={`#${id}`} className="btn btn-primary min-h-11 px-4 text-sm">
-                        Download
-                      </a>
+                      {id === "mac" ? (
+                        <div className="flex flex-col items-start gap-2">
+                          <span className="text-sm text-soft">Coming soon</span>
+                          <a href={CHAT_URL} className="btn btn-ghost min-h-11 px-4 text-sm">
+                            Use Chat
+                          </a>
+                        </div>
+                      ) : (
+                        <a href={`#${id}`} className="btn btn-primary min-h-11 px-4 text-sm">
+                          Download
+                        </a>
+                      )}
                     </td>
                   ))}
                   <td className="px-6 py-5">

@@ -4,9 +4,9 @@ import { ArrowLink, ArrowRight, CHAT_URL, Wrap } from "@/components/v2/ui";
 import { APP_INSTALLERS, RESOLVE_INSTALLERS, type Installer } from "@/lib/downloads";
 import { breadcrumbJsonLd, webPageJsonLd } from "@/lib/site";
 
-const TITLE = "Download Broll — Windows, Mac and DaVinci Resolve";
+const TITLE = "Download Broll — Windows and DaVinci Resolve";
 const DESCRIPTION =
-  "Download Broll for Windows, Apple Silicon Macs, or the DaVinci Resolve Studio plugin for Mac and Windows. All installers on one page.";
+  "Download Broll for Windows, or the DaVinci Resolve Studio plugin for Mac and Windows. The Mac desktop app is coming soon.";
 
 export const metadata: Metadata = {
   title: { absolute: TITLE },
@@ -42,14 +42,34 @@ function InstallerCard({ item }: { item: Installer }) {
       <div className="flex flex-col gap-2">
         <h3 className="m-0 text-[22px] font-semibold tracking-[-0.02em]">{item.name}</h3>
         <span className="mono-label">
-          v{item.version} · {item.requires} · {item.size}
+          {item.comingSoon ? item.requires : `v${item.version} · ${item.requires} · ${item.size}`}
         </span>
       </div>
-      <a href={item.href} rel="nofollow" className="btn btn-primary min-h-12 self-stretch px-[22px] text-[15px] sm:self-start">
-        {item.label}
-        <ArrowRight />
-      </a>
-      <p className="m-0 mt-auto text-sm leading-relaxed text-soft">{item.note}</p>
+      {item.comingSoon ? (
+        <>
+          <div className="flex flex-wrap gap-2.5">
+            <span
+              aria-disabled="true"
+              className="inline-flex min-h-12 flex-1 items-center justify-center rounded-full border border-dashed border-line-3 px-[22px] text-[15px] font-medium text-soft sm:flex-none"
+            >
+              Coming soon
+            </span>
+            <a href={CHAT_URL} className="btn btn-primary min-h-12 flex-1 px-[22px] text-[15px] sm:flex-none">
+              Use Chat now
+              <ArrowRight />
+            </a>
+          </div>
+          <p className="m-0 mt-auto text-sm leading-relaxed text-soft">Until then, Broll Chat runs in the browser on your Mac.</p>
+        </>
+      ) : (
+        <>
+          <a href={item.href} rel="nofollow" className="btn btn-primary min-h-12 self-stretch px-[22px] text-[15px] sm:self-start">
+            {item.label}
+            <ArrowRight />
+          </a>
+          <p className="m-0 mt-auto text-sm leading-relaxed text-soft">{item.note}</p>
+        </>
+      )}
     </li>
   );
 }

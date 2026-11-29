@@ -129,7 +129,7 @@ export default function AboutPage() {
               <span className="font-mono text-[13px] text-muted">06 · AVAILABLE ON</span>
               <h2 className="m-0 text-[28px] font-semibold tracking-[-0.03em]">On the web, desktop and Resolve.</h2>
               <p className="m-0 text-base leading-[1.65] text-soft">
-                Desktop apps for Windows and Apple Silicon Macs are available to download, along with a DaVinci Resolve plugin for Mac and Windows. Broll Chat is also live on the web.
+                The Windows desktop app is available to download, along with a DaVinci Resolve plugin for Mac and Windows. The Mac desktop app is coming soon. Broll Chat is also live on the web.
               </p>
               <div className="mt-auto flex flex-wrap gap-2">
                 <span className="chip">Windows</span>

@@ -7,7 +7,7 @@ import { PRICING_FAQS } from "@/lib/faqs";
 
 const TITLE = "Pricing — Broll AI Video Editor";
 const DESCRIPTION =
-  "Broll pricing will be announced soon. The desktop app for Windows and Mac is available to download today.";
+  "Broll pricing will be announced soon. The Windows desktop app is available to download today.";
 
 export const metadata: Metadata = {
   title: { absolute: TITLE },
@@ -105,7 +105,7 @@ export default function PricingPage() {
         </div>
         <div className="mt-5 flex flex-wrap justify-center gap-x-8 gap-y-3 rounded-2xl border border-line px-6 py-[18px] font-mono text-[13px] text-soft">
           <span>✓ All capabilities for every team</span>
-          <span>✓ Windows and Mac apps are live</span>
+          <span>✓ The Windows app is live</span>
           <span>✓ Pricing announced soon</span>
         </div>
       </section>
@@ -127,12 +127,12 @@ export default function PricingPage() {
             </h2>
             <p className="m-0 text-[17px] leading-[1.7] text-soft">
               Plans for creator teams, production houses and agencies are being finalized and will be announced soon.
-              The desktop app is available to download, so you can try it on your own footage now.
+              The Windows app is available to download, so you can try it on your own footage now.
             </p>
           </div>
           <div className="relative flex flex-[1_1_280px] flex-col gap-2.5 font-mono text-[13px]">
             <div className={STATUS_ROW}>
-              <span>Windows · Mac · Resolve</span>
+              <span>Windows · Resolve</span>
               <span className="inline-flex items-center gap-1.5 text-red">
                 <span className="size-[7px] rounded-full bg-red" />
                 LIVE

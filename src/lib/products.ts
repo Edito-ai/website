@@ -26,9 +26,9 @@ export const PRODUCTS: Product[] = [
     kind: "mac",
     short: "Mac",
     platform: "MAC APP",
-    status: "LIVE NOW",
+    status: "COMING SOON",
     name: "Broll for Mac",
-    live: true,
+    live: false,
     desc: "Broll native on macOS, built for large local libraries and fast turnarounds on social formats.",
     bullets: [
       "Works on large local footage libraries",

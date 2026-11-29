@@ -44,7 +44,7 @@ export default function HeroPrompt({ examples: EXAMPLES = DEFAULT_EXAMPLES }: { 
           <ArrowRight />
         </a>
       </div>
-      <span className="font-mono text-xs text-muted">Windows 64-bit · Mac (Apple Silicon) · DaVinci Resolve plugin</span>
+      <span className="font-mono text-xs text-muted">Windows 64-bit · DaVinci Resolve plugin · Mac app coming soon</span>
       <Link href={DOWNLOAD_CTA.href} className="text-sm text-soft underline underline-offset-4 transition-colors hover:text-ink">
         or download Broll
       </Link>
