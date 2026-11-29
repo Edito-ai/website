@@ -2,7 +2,9 @@
 // changed in one place.
 
 const RELEASES = "https://github.com/Edito-ai/broll-downloads";
-const APP_RELEASE = `${RELEASES}/releases/download/v1.0.2`;
+const WINDOWS_RELEASE = `${RELEASES}/releases/download/v1.0.3`;
+// No 1.0.3 build for Mac: its button stays on the last release that has a .dmg.
+const MAC_RELEASE = `${RELEASES}/releases/download/v1.0.2`;
 
 export interface Installer {
   id: "windows" | "mac" | "resolve-windows" | "resolve-mac";
@@ -29,8 +31,8 @@ export const APP_INSTALLERS: Installer[] = tracked([
     id: "windows",
     name: "Broll for Windows",
     label: "Download for Windows",
-    file: `${APP_RELEASE}/Broll-1.0.2-win-x64.exe`,
-    version: "1.0.2",
+    file: `${WINDOWS_RELEASE}/Broll-1.0.3-win-x64.exe`,
+    version: "1.0.3",
     requires: "Windows 64-bit",
     size: "360 MB",
     note: "Windows may show a SmartScreen notice. Click More info, then Run anyway.",
@@ -39,7 +41,7 @@ export const APP_INSTALLERS: Installer[] = tracked([
     id: "mac",
     name: "Broll for Mac",
     label: "Download for Mac",
-    file: `${APP_RELEASE}/Broll-1.0.2-mac-arm64.dmg`,
+    file: `${MAC_RELEASE}/Broll-1.0.2-mac-arm64.dmg`,
     version: "1.0.2",
     requires: "Apple Silicon (M1 or later)",
     size: "463 MB",
