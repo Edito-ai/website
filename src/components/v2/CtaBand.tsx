@@ -1,4 +1,4 @@
-import { Btn, CHAT_CTA, DOWNLOAD_CTA, DownloadIcon } from "@/components/v2/ui";
+import { Btn, ByDevice, MainCtas } from "@/components/v2/ui";
 
 export default function CtaBand({
   heading = "Your next first cut is minutes away.",
@@ -39,16 +39,11 @@ export default function CtaBand({
           {heading}
         </h2>
         <p data-reveal className="relative m-0 max-w-[540px] text-lg leading-relaxed text-soft">
-          Download Broll, add your footage, describe the edit, and get a first cut back.
+          <ByDevice windows="Download Broll" other="Open Broll Chat" />, add your footage, describe the edit, and get a first cut
+          back.
         </p>
         <div data-reveal className="relative mb-6 flex flex-wrap justify-center gap-3">
-          <Btn href={DOWNLOAD_CTA.href} className="min-h-14 px-[30px] shadow-[0_12px_40px_-8px_rgba(190,30,52,0.6)]">
-            <DownloadIcon />
-            {DOWNLOAD_CTA.label}
-          </Btn>
-          <Btn href={CHAT_CTA.href} variant="ghost">
-            {CHAT_CTA.label}
-          </Btn>
+          <MainCtas className="min-h-14 px-[30px] shadow-[0_12px_40px_-8px_rgba(190,30,52,0.6)]" />
           <Btn href={secondaryHref} variant="ghost">
             {secondaryLabel}
           </Btn>

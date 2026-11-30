@@ -4,7 +4,7 @@ import { useEffect, useRef, useState } from "react";
 import Link from "next/link";
 import { usePathname } from "next/navigation";
 import { cn } from "@/lib/utils";
-import { CHAT_URL, DownloadIcon } from "@/components/v2/ui";
+import { ByDevice, CHAT_URL, DownloadIcon } from "@/components/v2/ui";
 import BrandLockup from "@/components/v2/BrandLockup";
 
 const links = [
@@ -97,14 +97,23 @@ export default function Navbar() {
         </div>
 
         <div className="ml-auto flex items-center gap-1.5 justify-self-end sm:gap-2 md:ml-0">
-          <Link
-            href="/download"
-            aria-current={pathname === "/download" ? "page" : undefined}
-            className="btn btn-primary btn-sm min-h-10 gap-1.5 px-3 text-sm shadow-[0_0_0_4px_rgba(190,30,52,0.18),0_10px_30px_-8px_rgba(190,30,52,0.85)] sm:min-h-11 sm:gap-2 sm:px-[22px] sm:text-[15px]"
-          >
-            <DownloadIcon />
-            Download
-          </Link>
+          <ByDevice
+            windows={
+              <Link
+                href="/download"
+                aria-current={pathname === "/download" ? "page" : undefined}
+                className="btn btn-primary btn-sm min-h-10 gap-1.5 px-3 text-sm shadow-[0_0_0_4px_rgba(190,30,52,0.18),0_10px_30px_-8px_rgba(190,30,52,0.85)] sm:min-h-11 sm:gap-2 sm:px-[22px] sm:text-[15px]"
+              >
+                <DownloadIcon />
+                Download
+              </Link>
+            }
+            other={
+              <a href={CHAT_URL} className="btn btn-primary btn-sm min-h-10 gap-1.5 px-3 text-sm shadow-[0_0_0_4px_rgba(190,30,52,0.18),0_10px_30px_-8px_rgba(190,30,52,0.85)] sm:min-h-11 sm:gap-2 sm:px-[22px] sm:text-[15px]">
+                Open Chat
+              </a>
+            }
+          />
           <button
             type="button"
             aria-label={open ? "Close menu" : "Open menu"}
@@ -140,13 +149,33 @@ export default function Navbar() {
                 {l.label}
               </Link>
             ))}
-            <a href={CHAT_URL} className="flex min-h-12 items-center border-b border-line-2 text-lg font-medium text-ink">
-              Chat
-            </a>
-            <Link href="/download" onClick={() => setOpen(false)} className="btn btn-primary mt-4 gap-2">
-              <DownloadIcon />
-              Download Broll
-            </Link>
+            <ByDevice
+              windows={
+                <>
+                  <a href={CHAT_URL} className="flex min-h-12 items-center border-b border-line-2 text-lg font-medium text-ink">
+                    Chat
+                  </a>
+                  <Link href="/download" onClick={() => setOpen(false)} className="btn btn-primary mt-4 gap-2">
+                    <DownloadIcon />
+                    Download Broll
+                  </Link>
+                </>
+              }
+              other={
+                <>
+                  <Link
+                    href="/download"
+                    onClick={() => setOpen(false)}
+                    className="flex min-h-12 items-center border-b border-line-2 text-lg font-medium text-ink"
+                  >
+                    Download
+                  </Link>
+                  <a href={CHAT_URL} className="btn btn-primary mt-4 gap-2">
+                    Open Chat
+                  </a>
+                </>
+              }
+            />
           </div>
         )}
       </nav>

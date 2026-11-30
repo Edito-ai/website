@@ -1,6 +1,6 @@
 import type { Metadata } from "next";
 import PageShell from "@/components/v2/PageShell";
-import { ArrowLink, ArrowRight, CHAT_URL, Wrap } from "@/components/v2/ui";
+import { ArrowLink, ArrowRight, ByDevice, CHAT_URL, Wrap } from "@/components/v2/ui";
 import { APP_INSTALLERS, RESOLVE_INSTALLERS, type Installer } from "@/lib/downloads";
 import { breadcrumbJsonLd, webPageJsonLd } from "@/lib/site";
 
@@ -88,6 +88,22 @@ export default function DownloadPage() {
             Every installer in one place. Pick your platform and the download starts.
           </p>
         </div>
+
+        <ByDevice
+          windows={null}
+          other={
+            <div className="flex flex-col gap-3 rounded-[20px] border border-crimson bg-surface-2 p-6 md:p-8">
+              <h2 className="m-0 text-[22px] font-semibold tracking-[-0.02em]">On a phone or a Mac? Use Chat.</h2>
+              <p className="m-0 text-[15px] text-soft">
+                Broll Chat runs in your browser, with nothing to install. The desktop app below is for Windows.
+              </p>
+              <a href={CHAT_URL} className="btn btn-primary min-h-12 self-stretch text-[15px] sm:self-start">
+                Start in Chat
+                <ArrowRight />
+              </a>
+            </div>
+          }
+        />
 
         {GROUPS.map((g) => (
           <section key={g.id} aria-labelledby={`${g.id}-title`} className="flex flex-col gap-4">

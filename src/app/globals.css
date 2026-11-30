@@ -269,6 +269,20 @@ body {
    (#ff5c70) for accent text, Geist + Geist Mono. Section eyebrows are
    timecodes and a ruler with a crimson playhead runs between sections. */
 
+/* The device's main button (ByDevice in components/v2/ui). `contents` leaves the parent's layout as it was. */
+.on-windows {
+  display: none;
+}
+.off-windows {
+  display: contents;
+}
+html[data-os="windows"] .on-windows {
+  display: contents;
+}
+html[data-os="windows"] .off-windows {
+  display: none;
+}
+
 @layer components {
   .eyebrow {
     font-family: var(--font-mono);

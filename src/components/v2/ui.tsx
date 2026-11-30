@@ -4,10 +4,61 @@ import { cn } from "@/lib/utils";
 
 export const CHAT_URL = "https://chat.trybroll.com";
 
-/** The site's main call to action: every big button leads here. */
+/** The two calls to action. Both are always offered; which one leads depends on the device (ByDevice). */
 export const DOWNLOAD_CTA = { href: "/download", label: "Download Broll" };
-/** Chat is the second choice: always an outline button or a text link beside Download. */
 export const CHAT_CTA = { href: CHAT_URL, label: "Chat with Broll" };
+
+/**
+ * `windows` shows on a Windows computer, which can run the desktop app: Download leads there. `other` shows everywhere else
+ * (phones, Macs, and the server's HTML): Chat leads. Both are in the page and CSS picks one (globals.css, OsFlag).
+ */
+export function ByDevice({ windows, other }: { windows: ReactNode; other: ReactNode }) {
+  return (
+    <>
+      <span className="on-windows">{windows}</span>
+      <span className="off-windows">{other}</span>
+    </>
+  );
+}
+
+/** The pair of big buttons: this device's main one filled, the other outlined. `className` goes on the main one. */
+export function MainCtas({
+  chatLabel = CHAT_CTA.label,
+  downloadLabel = DOWNLOAD_CTA.label,
+  className,
+}: {
+  chatLabel?: string;
+  downloadLabel?: string;
+  className?: string;
+}) {
+  return (
+    <ByDevice
+      windows={
+        <>
+          <Btn href={DOWNLOAD_CTA.href} className={className}>
+            <DownloadIcon />
+            {downloadLabel}
+          </Btn>
+          <Btn href={CHAT_URL} variant="ghost">
+            {chatLabel}
+          </Btn>
+        </>
+      }
+      other={
+        <>
+          <Btn href={CHAT_URL} className={className}>
+            {chatLabel}
+            <ArrowRight />
+          </Btn>
+          <Btn href={DOWNLOAD_CTA.href} variant="ghost">
+            <DownloadIcon />
+            {downloadLabel}
+          </Btn>
+        </>
+      }
+    />
+  );
+}
 
 export function DownloadIcon({ size = 16 }: { size?: number }) {
   return (
@@ -190,17 +241,8 @@ export function PageIntro({
       {lede && <p className="m-0 max-w-[680px] text-lg leading-[1.55] text-soft md:text-[19px]">{lede}</p>}
       {(primary || secondary) && (
         <div data-reveal className={cn("flex flex-wrap gap-3", center && "justify-center")}>
-          {primary && (
-            <Btn href={primary.href}>
-              {primary.href === DOWNLOAD_CTA.href && <DownloadIcon />}
-              {primary.label}
-            </Btn>
-          )}
-          {primary?.href === DOWNLOAD_CTA.href && (
-            <Btn href={CHAT_CTA.href} variant="ghost">
-              {CHAT_CTA.label}
-            </Btn>
-          )}
+          {primary &&
+            (primary.href === DOWNLOAD_CTA.href ? <MainCtas /> : <Btn href={primary.href}>{primary.label}</Btn>)}
           {secondary && (
             <Btn href={secondary.href} variant="ghost">
               {secondary.play && <PlayIcon />}

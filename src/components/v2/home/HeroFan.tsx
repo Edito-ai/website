@@ -1,7 +1,7 @@
 import Image from "next/image";
 import { CLIPS } from "@/components/v2/Shot";
 import Link from "next/link";
-import { CHAT_URL, DOWNLOAD_CTA, DownloadIcon } from "@/components/v2/ui";
+import { ArrowRight, ByDevice, CHAT_URL, DOWNLOAD_CTA, DownloadIcon } from "@/components/v2/ui";
 
 /**
  * Phone hero: a fanned hand of three captioned 9:16 clips floating under the
@@ -50,13 +50,31 @@ export default function HeroFan() {
       </div>
 
       <div data-reveal className="flex w-full flex-col items-center gap-3">
-        <Link href={DOWNLOAD_CTA.href} className="btn btn-primary w-full gap-2 shadow-[0_12px_40px_-8px_rgba(190,30,52,0.6)]">
-          <DownloadIcon />
-          {DOWNLOAD_CTA.label}
-        </Link>
-        <a href={CHAT_URL} className="inline-flex min-h-9 items-center text-sm text-soft underline underline-offset-4">
-          or start in Chat
-        </a>
+        <ByDevice
+          windows={
+            <>
+              <Link href={DOWNLOAD_CTA.href} className="btn btn-primary w-full gap-2 shadow-[0_12px_40px_-8px_rgba(190,30,52,0.6)]">
+                <DownloadIcon />
+                {DOWNLOAD_CTA.label}
+              </Link>
+              <a href={CHAT_URL} className="inline-flex min-h-9 items-center text-sm text-soft underline underline-offset-4">
+                or start in Chat
+              </a>
+            </>
+          }
+          other={
+            <>
+              <a href={CHAT_URL} className="btn btn-primary w-full gap-2 shadow-[0_12px_40px_-8px_rgba(190,30,52,0.6)]">
+                Start in Chat
+                <ArrowRight />
+              </a>
+              <span className="text-[13px] text-soft">Runs in your browser. Nothing to install.</span>
+              <Link href={DOWNLOAD_CTA.href} className="inline-flex min-h-9 items-center text-sm text-soft underline underline-offset-4">
+                or get the Windows app
+              </Link>
+            </>
+          }
+        />
         <span className="inline-flex items-center gap-1.5 text-[13px] text-muted">
           <span className="size-[6px] rounded-full bg-red" />
           Available for Windows · Mac coming soon

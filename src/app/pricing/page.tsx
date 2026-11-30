@@ -1,7 +1,8 @@
 import type { Metadata } from "next";
 import PageShell from "@/components/v2/PageShell";
 import Faq from "@/components/v2/Faq";
-import { Btn, CHAT_URL, CheckList, DOWNLOAD_CTA, PageIntro } from "@/components/v2/ui";
+import Link from "next/link";
+import { Btn, ByDevice, CHAT_URL, CheckList, DOWNLOAD_CTA, PageIntro } from "@/components/v2/ui";
 import { breadcrumbJsonLd, faqPageJsonLd, webPageJsonLd } from "@/lib/site";
 import { PRICING_FAQS } from "@/lib/faqs";
 
@@ -93,12 +94,28 @@ export default function PricingPage() {
               </div>
               <CheckList items={p.features} />
               <div className="mt-auto flex flex-col gap-3">
-                <Btn href={DOWNLOAD_CTA.href} variant={p.featured ? "primary" : "ghost"} className="font-semibold">
-                  {DOWNLOAD_CTA.label}
-                </Btn>
-                <a href={CHAT_URL} className="self-center text-sm text-soft underline underline-offset-4 hover:text-ink">
-                  or start in Chat
-                </a>
+                <ByDevice
+                  windows={
+                    <>
+                      <Btn href={DOWNLOAD_CTA.href} variant={p.featured ? "primary" : "ghost"} className="font-semibold">
+                        {DOWNLOAD_CTA.label}
+                      </Btn>
+                      <a href={CHAT_URL} className="self-center text-sm text-soft underline underline-offset-4 hover:text-ink">
+                        or start in Chat
+                      </a>
+                    </>
+                  }
+                  other={
+                    <>
+                      <Btn href={CHAT_URL} variant={p.featured ? "primary" : "ghost"} className="font-semibold">
+                        Start in Chat
+                      </Btn>
+                      <Link href={DOWNLOAD_CTA.href} className="self-center text-sm text-soft underline underline-offset-4 hover:text-ink">
+                        or download Broll
+                      </Link>
+                    </>
+                  }
+                />
               </div>
             </article>
           ))}
@@ -146,12 +163,28 @@ export default function PricingPage() {
               <span>Broll Chat (web)</span>
               <span className="text-soft">LIVE</span>
             </div>
-            <Btn href={DOWNLOAD_CTA.href} className="mt-1.5 font-sans">
-              {DOWNLOAD_CTA.label}
-            </Btn>
-            <a href={CHAT_URL} className="self-center font-sans text-sm text-soft underline underline-offset-4 hover:text-ink">
-              or start in Chat
-            </a>
+            <ByDevice
+              windows={
+                <>
+                  <Btn href={DOWNLOAD_CTA.href} className="mt-1.5 font-sans">
+                    {DOWNLOAD_CTA.label}
+                  </Btn>
+                  <a href={CHAT_URL} className="self-center font-sans text-sm text-soft underline underline-offset-4 hover:text-ink">
+                    or start in Chat
+                  </a>
+                </>
+              }
+              other={
+                <>
+                  <Btn href={CHAT_URL} className="mt-1.5 font-sans">
+                    Start in Chat
+                  </Btn>
+                  <Link href={DOWNLOAD_CTA.href} className="self-center font-sans text-sm text-soft underline underline-offset-4 hover:text-ink">
+                    or download Broll
+                  </Link>
+                </>
+              }
+            />
           </div>
         </div>
       </section>

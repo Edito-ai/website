@@ -5,6 +5,7 @@ import "./globals.css";
 import SmoothScroll from "@/components/providers/SmoothScroll";
 import ScrollFx from "@/components/providers/ScrollFx";
 import FirebaseAnalytics from "@/components/analytics/FirebaseAnalytics";
+import OsFlag from "@/components/providers/OsFlag";
 import { SITE_DESCRIPTION, SITE_NAME, SITE_URL } from "@/lib/site";
 
 const geistSans = Geist({
@@ -101,9 +102,11 @@ export default function RootLayout({
   return (
     <html
       lang="en"
+      suppressHydrationWarning // OsFlag adds data-os before React starts
       className={`${geistSans.variable} ${geistMono.variable} ${instrumentSerif.variable} antialiased`}
     >
       <body className="font-sans">
+        <OsFlag />
         <Suspense fallback={null}>
           <FirebaseAnalytics />
         </Suspense>

@@ -3,7 +3,7 @@ import type { ReactNode } from "react";
 import PageShell from "@/components/v2/PageShell";
 import Faq from "@/components/v2/Faq";
 import CtaBand from "@/components/v2/CtaBand";
-import { ArrowLink, CHAT_URL, PageIntro } from "@/components/v2/ui";
+import { ArrowLink, ByDevice, CHAT_URL, PageIntro } from "@/components/v2/ui";
 import { breadcrumbJsonLd, faqPageJsonLd, webPageJsonLd } from "@/lib/site";
 import { ABOUT_FAQS } from "@/lib/faqs";
 
@@ -121,8 +121,20 @@ export default function AboutPage() {
                 trybroll.com is the only official Broll site. Get the Broll installers here.
               </p>
               <div className="mt-auto flex flex-wrap gap-5">
-                <ArrowLink href="/download">Download Broll</ArrowLink>
-                <ArrowLink href={CHAT_URL}>Chat with Broll</ArrowLink>
+                <ByDevice
+                  windows={
+                    <>
+                      <ArrowLink href="/download">Download Broll</ArrowLink>
+                      <ArrowLink href={CHAT_URL}>Chat with Broll</ArrowLink>
+                    </>
+                  }
+                  other={
+                    <>
+                      <ArrowLink href={CHAT_URL}>Chat with Broll</ArrowLink>
+                      <ArrowLink href="/download">Download Broll</ArrowLink>
+                    </>
+                  }
+                />
               </div>
             </div>
             <div className="flex flex-col gap-3.5 rounded-3xl border border-line bg-surface p-9">
