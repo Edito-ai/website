@@ -2,7 +2,7 @@
 
 import { useEffect, useState } from "react";
 import Link from "next/link";
-import { ArrowRight, ByDevice, CHAT_URL, DOWNLOAD_CTA, DownloadIcon } from "@/components/v2/ui";
+import { ArrowRight, CHAT_URL, DOWNLOAD_CTA } from "@/components/v2/ui";
 
 const DEFAULT_EXAMPLES = [
   "Cut a 60s reel in the style of my last video",
@@ -11,13 +11,9 @@ const DEFAULT_EXAMPLES = [
   "Make a 9:16 version with bold captions and a warm grade",
 ];
 
-const BOX_BTN =
-  "inline-flex min-h-12 shrink-0 items-center gap-2 rounded-xl bg-crimson px-[22px] text-[15px] font-semibold text-white transition-colors hover:bg-[#d22640] max-sm:w-full max-sm:justify-center sm:min-h-[52px] sm:rounded-[14px] sm:text-base";
-const UNDER_LINK = "text-sm text-soft underline underline-offset-4 transition-colors hover:text-ink";
-
 /**
  * Hero prompt box: shows what you can ask Broll for, one example every 3s, with
- * this device's main button where a send button would be (ByDevice).
+ * the Chat button where a send button would be.
  */
 export default function HeroPrompt({ examples: EXAMPLES = DEFAULT_EXAMPLES }: { examples?: string[] }) {
   const [i, setI] = useState(0);
@@ -40,34 +36,18 @@ export default function HeroPrompt({ examples: EXAMPLES = DEFAULT_EXAMPLES }: { 
             {EXAMPLES[i % EXAMPLES.length]}
           </span>
         </p>
-        <ByDevice
-          windows={
-            <Link href={DOWNLOAD_CTA.href} className={BOX_BTN}>
-              <DownloadIcon />
-              {DOWNLOAD_CTA.label}
-            </Link>
-          }
-          other={
-            <a href={CHAT_URL} className={BOX_BTN}>
-              Start in Chat
-              <ArrowRight />
-            </a>
-          }
-        />
+        <a
+          href={CHAT_URL}
+          className="inline-flex min-h-12 shrink-0 items-center gap-2 rounded-xl bg-crimson px-[22px] text-[15px] font-semibold text-white transition-colors hover:bg-[#d22640] max-sm:w-full max-sm:justify-center sm:min-h-[52px] sm:rounded-[14px] sm:text-base"
+        >
+          Start in Chat
+          <ArrowRight />
+        </a>
       </div>
       <span className="font-mono text-xs text-muted">Windows 64-bit · DaVinci Resolve plugin · Mac app coming soon</span>
-      <ByDevice
-        windows={
-          <a href={CHAT_URL} className={UNDER_LINK}>
-            or start in Chat
-          </a>
-        }
-        other={
-          <Link href={DOWNLOAD_CTA.href} className={UNDER_LINK}>
-            or download Broll
-          </Link>
-        }
-      />
+      <Link href={DOWNLOAD_CTA.href} className="text-sm text-soft underline underline-offset-4 transition-colors hover:text-ink">
+        or download Broll
+      </Link>
       <div aria-hidden className="flex justify-center gap-1.5 max-sm:hidden">
         {EXAMPLES.map((_, n) => (
           <span
