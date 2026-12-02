@@ -11,7 +11,7 @@ export const FAQS: Faq[] = [
   { q: "Can Broll edit in the style of an existing video?", a: "Yes. Share a reference video and Broll applies the same template to your new footage: pacing, caption style, layout and look." },
   { q: "Can Broll clip YouTube videos and streams?", a: "Yes. Paste a YouTube link and Broll finds the strongest moments and cuts them into captioned short clips. Use it for videos you own or have the rights to use." },
   { q: "Which editors can I export to?", a: "A finished MP4, or a timeline XML that opens in Premiere Pro, DaVinci Resolve and Final Cut Pro." },
-  { q: "Does it do captions and lip sync?", a: "Yes. Styled auto-captions that stay synced as the edit changes, and AI lip sync for dubbing into other languages." },
+  { q: "Does it do captions and lip sync?", a: "Yes. Styled auto-captions that stay synced as the edit changes, and AI lip sync for dubbing into other languages. Broll is multilingual: it captions your videos in every language." },
   { q: "Who is Broll for?", a: "Production houses, creator teams, podcasts, real estate, and brands and agencies shipping video every week." },
   { q: "How do I get started?", a: "Download Broll for Windows from trybroll.com/download, then sign in with your email. You can also use Chat at chat.trybroll.com in your browser." },
   { q: "Which platforms does Broll run on?", a: "There is a desktop app for Windows (64-bit) and a DaVinci Resolve plugin for Mac and Windows. The Mac desktop app is coming soon. Broll Chat is also live on the web." },

@@ -20,7 +20,7 @@ ${SITE_DESCRIPTION}
 ${SITE_NAME} is an agentic AI video editor and AI video editing software at
 ${SITE_URL}. You upload raw footage and describe the video you want;
 ${SITE_NAME} watches and indexes every frame, finds the moments, builds the
-story, cuts the edit, writes captions, grades color, lip syncs across
+story, cuts the edit, writes captions (Broll is multilingual and captions in every language), grades color, lip syncs across
 languages, and exports a publish-ready video — without manual timeline work.
 An eight-hour edit becomes about twelve minutes.
 
