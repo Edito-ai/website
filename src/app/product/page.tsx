@@ -51,7 +51,7 @@ const LINEUP: {
     id: "windows", n: "01", platform: "WINDOWS APP", name: "Broll for Windows", live: true,
     desc: "Broll as a desktop app for Windows. Point it at your footage, describe the edit, and review the first cut on your PC.",
     specs: [["RUNS ON", "Windows"], ["FOOTAGE", "Local drives"], ["OUTPUT", "MP4 or timeline XML"]],
-    req: "Version 1.0.4 · Windows 64-bit · 360 MB",
+    req: "Version 1.0.5 · Windows 64-bit · 360 MB",
     downloads: [APP_INSTALLERS[0]],
   },
   {
@@ -64,7 +64,7 @@ const LINEUP: {
     id: "resolve", n: "03", platform: "PLUGIN · MAC + WINDOWS", name: "Broll for DaVinci Resolve", live: true,
     desc: "A Broll chat panel docked inside DaVinci Resolve Studio. Ask for an edit without leaving Resolve, then keep grading and finishing where you already are.",
     specs: [["RUNS ON", "Mac + Windows"], ["LIVES IN", "Resolve Studio"], ["WORKFLOW", "Chat panel"]],
-    req: "Version 0.3.1 · DaVinci Resolve Studio",
+    req: "Version 0.4.0 · DaVinci Resolve Studio",
     downloads: RESOLVE_INSTALLERS,
   },
   {
