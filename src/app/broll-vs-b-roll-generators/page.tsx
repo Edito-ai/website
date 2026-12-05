@@ -6,7 +6,7 @@ import { ArrowLink, Band, PageIntro, SectionHead, Wrap } from "@/components/v2/u
 import { breadcrumbJsonLd, faqPageJsonLd, webPageJsonLd } from "@/lib/site";
 import { COMPARISON_FAQS } from "@/lib/faqs";
 
-const TITLE = "Broll vs. B-Roll Generators: What's the Difference — Broll";
+const TITLE = "Broll AI vs. B-Roll Generators: The Difference";
 const DESCRIPTION =
   "Broll is an agentic AI video editor, not a B-roll generator. See how a full raw-footage-to-finished-video editor differs from tools that just add supplementary clips.";
 

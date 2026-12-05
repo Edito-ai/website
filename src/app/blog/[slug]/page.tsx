@@ -20,7 +20,7 @@ export async function generateMetadata({
   if (!post) return {};
 
   return {
-    title: { absolute: `${post.title} — Broll` },
+    title: { absolute: `${post.title} — Broll AI` },
     description: post.description,
     alternates: { canonical: `/blog/${post.slug}` },
     openGraph: {

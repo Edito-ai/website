@@ -13,7 +13,7 @@ import Film from "@/components/v2/home/Film";
 import Ruler from "@/components/v2/Ruler";
 import Shot, { CLIPS } from "@/components/v2/Shot";
 import { Band, ByDevice, CHAT_CTA, DOWNLOAD_CTA, SectionHead, Wrap } from "@/components/v2/ui";
-import { SITE_DESCRIPTION, SITE_NAME, SITE_TAGLINE, SITE_URL } from "@/lib/site";
+import { SITE_ALT_NAMES, SITE_DESCRIPTION, SITE_NAME, SITE_TAGLINE, SITE_URL } from "@/lib/site";
 
 export const metadata: Metadata = {
   alternates: {
@@ -28,6 +28,7 @@ const structuredData = {
       "@type": "Organization",
       "@id": `${SITE_URL}/#organization`,
       name: SITE_NAME,
+      alternateName: SITE_ALT_NAMES,
       url: SITE_URL,
       logo: `${SITE_URL}/broll-logo.png`,
       slogan: SITE_TAGLINE,
@@ -41,6 +42,7 @@ const structuredData = {
       "@type": "WebSite",
       "@id": `${SITE_URL}/#website`,
       name: SITE_NAME,
+      alternateName: SITE_ALT_NAMES,
       url: SITE_URL,
       description: SITE_DESCRIPTION,
       publisher: { "@id": `${SITE_URL}/#organization` },
@@ -48,10 +50,12 @@ const structuredData = {
     {
       "@type": "SoftwareApplication",
       name: SITE_NAME,
+      alternateName: SITE_ALT_NAMES,
       url: SITE_URL,
       description: SITE_DESCRIPTION,
       applicationCategory: "MultimediaApplication",
-      operatingSystem: "Web",
+      operatingSystem: "Web, Windows",
+      downloadUrl: `${SITE_URL}/download`,
       publisher: { "@id": `${SITE_URL}/#organization` },
     },
     {

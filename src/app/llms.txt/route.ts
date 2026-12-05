@@ -11,11 +11,15 @@ import { SITE_DESCRIPTION, SITE_NAME, SITE_TAGLINE, SITE_URL } from "@/lib/site"
 export const dynamic = "force-static";
 
 function body() {
-  return `# ${SITE_NAME}
+  return `# ${SITE_NAME} AI
 
 > ${SITE_TAGLINE}
 
 ${SITE_DESCRIPTION}
+
+Also known as Broll AI and TryBroll. Available now: there is no waitlist or early-access list. Use Broll Chat in the
+browser at https://chat.trybroll.com, or download the Windows desktop app or the DaVinci Resolve plugin (Mac and
+Windows) from ${SITE_URL}/download.
 
 ${SITE_NAME} is an agentic AI video editor and AI video editing software at
 ${SITE_URL}. You upload raw footage and describe the video you want;
@@ -50,6 +54,9 @@ ${SITE_NAME} is supported by the Google for Startups program.
 ## Pages
 
 - [Home](${SITE_URL}/): product overview, workflow and features
+- [Product](${SITE_URL}/product): every feature and every app
+- [Pricing](${SITE_URL}/pricing): pricing status
+- [AI Editing vs. Manual Editing](${SITE_URL}/ai-editing-vs-manual-editing): where AI saves time and where people still matter
 - [Download](${SITE_URL}/download): installers for Windows and the DaVinci Resolve plugin (Mac desktop app coming soon)
 - [AI Video Editor](${SITE_URL}/ai-video-editor): how the agentic AI video editor works
 - [AI Video Editor for Production Houses](${SITE_URL}/ai-video-editor-for-production-houses): fit for production teams and pipelines

@@ -7,7 +7,7 @@ import { ArrowLink, ByDevice, CHAT_URL, PageIntro } from "@/components/v2/ui";
 import { breadcrumbJsonLd, faqPageJsonLd, webPageJsonLd } from "@/lib/site";
 import { ABOUT_FAQS } from "@/lib/faqs";
 
-const TITLE = "About Broll — Agentic AI Video Editor";
+const TITLE = "About Broll AI — Agentic AI Video Editor";
 const DESCRIPTION =
   "Broll is an agentic AI video editor that turns raw footage into finished videos. Learn what Broll does, who it's for, and how it's different.";
 

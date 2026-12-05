@@ -4,7 +4,7 @@ import { ArrowLink, ArrowRight, ByDevice, CHAT_URL, Wrap } from "@/components/v2
 import { APP_INSTALLERS, RESOLVE_INSTALLERS, type Installer } from "@/lib/downloads";
 import { breadcrumbJsonLd, webPageJsonLd } from "@/lib/site";
 
-const TITLE = "Download Broll — Windows and DaVinci Resolve";
+const TITLE = "Download Broll AI — Windows and DaVinci Resolve";
 const DESCRIPTION =
   "Download Broll for Windows, or the DaVinci Resolve Studio plugin for Mac and Windows. The Mac desktop app is coming soon.";
 

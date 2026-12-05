@@ -6,7 +6,7 @@ import { ArrowLink, Band, PageIntro, SectionHead, Wrap } from "@/components/v2/u
 import { breadcrumbJsonLd, faqPageJsonLd, webPageJsonLd } from "@/lib/site";
 import { AI_VS_MANUAL_FAQS } from "@/lib/faqs";
 
-const TITLE = "AI Editing vs. Manual Editing: An Honest Comparison — Broll";
+const TITLE = "AI vs. Manual Video Editing: A Comparison — Broll AI";
 const DESCRIPTION =
   "Where AI video editing actually saves time, where human judgment still matters, and how agentic AI and manual editing combine in a real workflow.";
 

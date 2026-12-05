@@ -5,6 +5,9 @@ export const SITE_URL =
 
 export const SITE_NAME = "Broll";
 
+/** Other names people (and answer engines) use for the product, for JSON-LD. */
+export const SITE_ALT_NAMES = ["Broll AI", "TryBroll"];
+
 export const SITE_TAGLINE =
   "The AI editor that finishes videos before you do.";
 

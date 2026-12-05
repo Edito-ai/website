@@ -35,7 +35,7 @@ export const metadata: Metadata = {
   metadataBase: new URL(SITE_URL),
   title: {
     default: "Broll AI | Agentic AI Video Editor (Official Site)",
-    template: "%s — Broll",
+    template: "%s — Broll AI",
   },
   description: SITE_DESCRIPTION,
   applicationName: SITE_NAME,

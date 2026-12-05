@@ -9,7 +9,7 @@ export const metadata: Metadata = {
     canonical: "/terms",
   },
   openGraph: {
-    title: "Terms of Service — Broll",
+    title: "Terms of Service — Broll AI",
     description:
       "The terms that govern your use of the Broll website and service.",
     url: "/terms",

@@ -9,7 +9,7 @@ export const metadata: Metadata = {
     canonical: "/privacy",
   },
   openGraph: {
-    title: "Privacy Policy — Broll",
+    title: "Privacy Policy — Broll AI",
     description: "How Broll collects, uses, and protects your information.",
     url: "/privacy",
     images: ["/opengraph-image.png"],

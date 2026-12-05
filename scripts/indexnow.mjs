@@ -23,9 +23,13 @@ const SITE_URL = (
 
 const host = new URL(SITE_URL).host;
 
-const urlList = ["/", "/early-access", "/privacy", "/terms"].map(
-  (path) => `${SITE_URL}${path === "/" ? "" : path}`,
-);
+// Every page in the live sitemap, so new pages are never missed.
+const sitemap = await fetch(`${SITE_URL}/sitemap.xml`);
+if (!sitemap.ok) {
+  console.error(`✗ Sitemap unreachable: HTTP ${sitemap.status}`);
+  process.exit(1);
+}
+const urlList = [...(await sitemap.text()).matchAll(/<loc>(.*?)<\/loc>/g)].map((m) => m[1]);
 
 const keyLocation = `${SITE_URL}/${KEY}.txt`;
 
