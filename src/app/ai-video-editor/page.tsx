@@ -6,7 +6,7 @@ import { ArrowLink, Btn, MainCtas, PlayIcon } from "@/components/v2/ui";
 import { breadcrumbJsonLd, faqPageJsonLd, webPageJsonLd } from "@/lib/site";
 import { AI_VIDEO_EDITOR_FAQS } from "@/lib/faqs";
 
-const TITLE = "AI Video Editor & Video Editing Software — Broll AI";
+const TITLE = "AI Video Editor — Raw Footage to Finished Video | Broll AI";
 const DESCRIPTION =
   "Broll AI is an agentic AI video editor: it understands raw footage, finds the moments, builds the story, edits the timeline and exports a finished video.";
 

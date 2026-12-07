@@ -48,7 +48,7 @@ export default function HeroScrub() {
       <div className="relative aspect-[4/3] overflow-hidden rounded-[28px] border border-line-strong bg-[#0B0D17] sm:aspect-video" style={{ ["--pos" as string]: `${pos}%` }}>
         {/* CUT: graded, captioned, b-roll on top */}
         <div className="absolute inset-0">
-          <Image src={CLIPS.interview} alt="" fill priority sizes="(min-width: 1024px) 640px, 92vw" className="object-cover" />
+          <Image src={CLIPS.interview} alt="Broll AI video editor: interview footage after the AI edit, with B-roll and captions" fill priority sizes="(min-width: 1024px) 640px, 92vw" className="object-cover" />
           <div aria-hidden className="absolute inset-0 bg-[linear-gradient(180deg,rgba(8,9,15,0)_55%,rgba(8,9,15,0.7)_100%)]" />
           <div className="absolute right-[4%] bottom-[22%] aspect-video w-[34%] overflow-hidden rounded-xl border-2 border-white/90 shadow-[0_16px_40px_-10px_rgba(0,0,0,0.8)]">
             <Image src={CLIPS.city} alt="" fill sizes="220px" className="object-cover" />

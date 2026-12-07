@@ -5,7 +5,9 @@ import type { Faq } from "@/lib/faqs";
 export type FeatureSlug = "multicam-editing" | "ai-broll" | "ai-captions" | "ai-content-writing";
 
 export interface Feature {
-  slug: FeatureSlug;
+  slug: string;
+  /** Which mock to show; defaults to the slug when it is a FeatureSlug. */
+  visual?: FeatureSlug;
   /** Short name for nav, footer and cross-links. */
   name: string;
   /** Primary keyword the page targets. */
@@ -146,6 +148,104 @@ export const FEATURES: Feature[] = [
 
 export function getFeature(slug: string): Feature | undefined {
   return FEATURES.find((f) => f.slug === slug);
+}
+
+// /ai-video-editor-for/[slug]: audience landing pages that target "AI video editor for X".
+export const USE_CASE_PAGES: Feature[] = [
+  {
+    slug: "youtubers",
+    visual: "ai-broll",
+    name: "AI video editor for YouTubers",
+    keyword: "AI video editor for YouTubers",
+    title: "AI Video Editor for YouTubers — Edit Faster | Broll AI",
+    description:
+      "Broll AI is an AI video editor for YouTubers: upload your raw footage and get a finished cut with B-roll, captions and grade, then export to Premiere Pro, DaVinci Resolve or Final Cut Pro.",
+    h1: "The AI video editor for YouTubers.",
+    lede: "Upload the footage from your shoot and describe the video. Broll cuts the story, places B-roll, adds captions and grades it, so you spend your time on the next video.",
+    role: "FOR YOUTUBERS",
+    does: [
+      { title: "Cuts the story", body: "Finds the strongest moments in a long shoot and builds the video around them." },
+      { title: "Adds B-roll and captions", body: "B-roll comes from your own footage and captions stay synced as the cut changes." },
+      { title: "Keeps your format", body: "Share a reference video and Broll copies its pacing, caption style and look." },
+      { title: "Exports where you finish", body: "Download an MP4, or send timeline XML to Premiere Pro, DaVinci Resolve or Final Cut Pro." },
+    ],
+    steps: [
+      { title: "Upload your footage", body: "Drop the files from the shoot or paste a link." },
+      { title: "Describe the video", body: "Say the length, the style and what the video is about." },
+      { title: "Review the cut", body: "Ask for changes in plain language until it feels right." },
+      { title: "Export and publish", body: "Download the video, then post it." },
+    ],
+    faqs: [
+      { q: "What is the best AI video editor for YouTubers?", a: "Broll is an agentic AI video editor built for creators. It turns raw footage into a finished cut with B-roll, captions and grade, and exports to Premiere Pro, DaVinci Resolve or Final Cut Pro." },
+      { q: "Can Broll edit long YouTube videos?", a: "Yes. Broll edits full-length videos as well as shorts, and it can clip a long video into short captioned clips." },
+      { q: "Can I keep the same style on every video?", a: "Yes. Share a reference video and Broll applies the same pacing, caption style and look to new footage." },
+    ],
+    ctaHeading: "Edit your next YouTube video with Broll.",
+  },
+  {
+    slug: "podcasters",
+    visual: "multicam-editing",
+    name: "AI video editor for podcasts",
+    keyword: "AI podcast video editor",
+    title: "AI Podcast Video Editor — Multicam Episodes in Minutes | Broll AI",
+    description:
+      "Broll AI is an AI video editor for podcasts: it syncs every camera, cuts to whoever is speaking, adds captions and exports the full episode or short clips.",
+    h1: "The AI video editor for podcasts.",
+    lede: "Drop in every camera and the audio. Broll syncs the angles, follows the conversation and cuts the episode, then pulls captioned clips for social.",
+    role: "FOR PODCASTERS",
+    does: [
+      { title: "Multicam, synced", body: "Every camera is lined up and cut to the speaker automatically." },
+      { title: "Full episode and clips", body: "Get the long episode and short captioned clips from the same footage." },
+      { title: "Captions in every language", body: "Styled captions that stay synced when you trim the cut." },
+      { title: "Hand off to your editor", body: "Export timeline XML for Premiere Pro, DaVinci Resolve or Final Cut Pro." },
+    ],
+    steps: [
+      { title: "Add every angle", body: "Upload the camera files and the audio." },
+      { title: "Say what you want", body: "A full episode, a trailer or a set of clips." },
+      { title: "Review", body: "Ask for any change in plain language." },
+      { title: "Export", body: "MP4 or timeline XML." },
+    ],
+    faqs: [
+      { q: "Can Broll edit a multicam podcast?", a: "Yes. Broll syncs the cameras and cuts between angles to follow who is speaking." },
+      { q: "Can Broll make clips from a long podcast episode?", a: "Yes. It finds the strongest moments and cuts them into captioned short clips." },
+      { q: "Does it caption in other languages?", a: "Yes. Broll is multilingual and captions your videos in every language." },
+    ],
+    ctaHeading: "Turn your next episode into a finished video.",
+  },
+  {
+    slug: "short-form-creators",
+    visual: "ai-captions",
+    name: "AI video editor for Shorts and Reels",
+    keyword: "AI video editor for Shorts and Reels",
+    title: "AI Video Editor for Shorts, Reels & TikTok | Broll AI",
+    description:
+      "Broll AI is an AI video editor for Shorts, Reels and TikTok: vertical cuts with bold captions from long videos or raw footage, ready to post.",
+    h1: "The AI video editor for Shorts and Reels.",
+    lede: "Turn a long video or a pile of raw footage into vertical cuts with bold captions. Broll picks the moments and formats them for 9:16.",
+    role: "FOR SHORT-FORM",
+    does: [
+      { title: "Finds the moments", body: "Scans long videos and streams for the strongest clips." },
+      { title: "Vertical and captioned", body: "Reframes to 9:16 with bold, synced captions." },
+      { title: "Every format from one video", body: "Cut 16:9 and 9:16 versions from the same footage." },
+      { title: "Your look, every time", body: "Match the style of a reference video." },
+    ],
+    steps: [
+      { title: "Add a video or link", body: "Upload footage or paste a YouTube link." },
+      { title: "Pick the format", body: "Say how many clips and which style." },
+      { title: "Review", body: "Swap any clip or change captions in plain language." },
+      { title: "Export", body: "Download and post." },
+    ],
+    faqs: [
+      { q: "Can Broll make Shorts and Reels from a long video?", a: "Yes. Broll finds the strongest moments and cuts them into vertical captioned clips. Use it for videos you own or have the rights to use." },
+      { q: "Can I make both vertical and horizontal versions?", a: "Yes. Broll cuts versions for every aspect ratio from the same footage." },
+      { q: "Does it add captions automatically?", a: "Yes. Captions are styled, synced and available in every language." },
+    ],
+    ctaHeading: "Make your next Short with Broll.",
+  },
+];
+
+export function getUseCasePage(slug: string): Feature | undefined {
+  return USE_CASE_PAGES.find((f) => f.slug === slug);
 }
 
 export const AGENTIC_FAQS: Faq[] = [

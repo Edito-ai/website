@@ -119,9 +119,9 @@ const COST = [
 ];
 
 const USE_CASES = [
-  { title: "YouTubers", desc: "Upload the shoot. Get the video.", src: CLIPS.interview, href: "/ai-video-editor" },
-  { title: "Podcasters", desc: "Full episodes and clips, captioned.", src: CLIPS.podcast, href: "/features/multicam-editing" },
-  { title: "Shorts and Reels", desc: "Vertical cuts from long videos.", src: CLIPS.creator, href: "/features/ai-captions" },
+  { title: "YouTubers", desc: "Upload the shoot. Get the video.", src: CLIPS.interview, href: "/ai-video-editor-for/youtubers" },
+  { title: "Podcasters", desc: "Full episodes and clips, captioned.", src: CLIPS.podcast, href: "/ai-video-editor-for/podcasters" },
+  { title: "Shorts and Reels", desc: "Vertical cuts from long videos.", src: CLIPS.creator, href: "/ai-video-editor-for/short-form-creators" },
   { title: "Production houses", desc: "Many projects, one consistent style.", src: CLIPS.set, href: "/ai-video-editor-for-production-houses" },
 ];
 

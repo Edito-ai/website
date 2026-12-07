@@ -11,7 +11,7 @@ import { PRODUCT_FAQS } from "@/lib/faqs";
 import { APP_INSTALLERS, RESOLVE_INSTALLERS, type Installer } from "@/lib/downloads";
 import type { MockKind } from "@/components/v2/ProductMock";
 
-const TITLE = "Broll AI Product — Agentic AI Video Editor";
+const TITLE = "Broll AI — AI Video Editor Features: Multicam, B-Roll, Captions";
 const DESCRIPTION =
   "What Broll AI does: prompt-based editing, reference-style edits, YouTube clipping, footage search, captions, color grading, lip sync and XML export.";
 

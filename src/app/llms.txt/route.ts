@@ -1,6 +1,6 @@
 import { FAQS } from "@/lib/faqs";
 import { BLOG_POSTS } from "@/lib/blogPosts";
-import { FEATURES } from "@/lib/features";
+import { FEATURES, USE_CASE_PAGES } from "@/lib/features";
 import { SITE_DESCRIPTION, SITE_NAME, SITE_TAGLINE, SITE_URL } from "@/lib/site";
 
 /**
@@ -76,6 +76,7 @@ ${SITE_NAME} is supported by the Google for Startups program.
 - [Download](${SITE_URL}/download): installers for Windows and the DaVinci Resolve plugin (Mac desktop app coming soon)
 - [Agentic Video Editing](${SITE_URL}/agentic-video-editing): what agentic editing is and the crew roles the agent covers
 ${FEATURES.map((f) => `- [${f.name}](${SITE_URL}/features/${f.slug}): ${f.description}`).join("\n")}
+${USE_CASE_PAGES.map((f) => `- [${f.name}](${SITE_URL}/ai-video-editor-for/${f.slug}): ${f.description}`).join("\n")}
 - [AI Video Editor](${SITE_URL}/ai-video-editor): how the agentic AI video editor works
 - [AI Video Editor for Production Houses](${SITE_URL}/ai-video-editor-for-production-houses): fit for production teams and pipelines
 - [Broll vs. B-Roll Generators](${SITE_URL}/broll-vs-b-roll-generators): disambiguation from B-roll generator tools

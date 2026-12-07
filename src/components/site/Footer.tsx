@@ -26,6 +26,9 @@ const COLUMNS = [
       { label: "AI B-Roll", href: "/features/ai-broll" },
       { label: "AI Captions", href: "/features/ai-captions" },
       { label: "AI Content Writing", href: "/features/ai-content-writing" },
+      { label: "For YouTubers", href: "/ai-video-editor-for/youtubers" },
+      { label: "For Podcasts", href: "/ai-video-editor-for/podcasters" },
+      { label: "For Shorts and Reels", href: "/ai-video-editor-for/short-form-creators" },
     ],
   },
   {

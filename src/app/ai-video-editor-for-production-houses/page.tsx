@@ -8,7 +8,7 @@ import { ArrowLink, Band, PageIntro, Wrap } from "@/components/v2/ui";
 import { breadcrumbJsonLd, faqPageJsonLd, webPageJsonLd } from "@/lib/site";
 import { PRODUCTION_HOUSES_FAQS } from "@/lib/faqs";
 
-const TITLE = "AI Video Editor for Production Houses — Broll AI";
+const TITLE = "AI Video Editor for Production Houses & Agencies | Broll AI";
 const DESCRIPTION =
   "Broll AI helps production houses turn raw footage into client-ready cuts, with captions, color grading, lip sync and XML export to your editor.";
 

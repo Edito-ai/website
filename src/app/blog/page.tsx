@@ -4,7 +4,7 @@ import BlogIndex from "@/components/v2/BlogIndex";
 import { breadcrumbJsonLd, webPageJsonLd } from "@/lib/site";
 import { BLOG_POSTS, readingMinutes } from "@/lib/blogPosts";
 
-const TITLE = "AI Video Editing Blog — Broll AI";
+const TITLE = "AI Video Editor Blog: Guides on AI Video Editing | Broll AI";
 const DESCRIPTION =
   "Guides on agentic AI video editing, video search and production workflows — from the team building Broll.";
 

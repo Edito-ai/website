@@ -1,4 +1,4 @@
-import { AGENTIC_FAQS, FEATURES } from "@/lib/features";
+import { AGENTIC_FAQS, FEATURES, USE_CASE_PAGES } from "@/lib/features";
 import { FAQS } from "@/lib/faqs";
 import { BLOG_POSTS } from "@/lib/blogPosts";
 import { SITE_DESCRIPTION, SITE_NAME, SITE_URL } from "@/lib/site";
@@ -23,9 +23,9 @@ ${AGENTIC_FAQS.map((f) => `### ${f.q}\n\n${f.a}`).join("\n\n")}
 
 ## Features
 
-${FEATURES.map(
+${[...FEATURES, ...USE_CASE_PAGES].map(
   (f) =>
-    `### ${f.name} (${f.keyword})\n\n${f.lede}\n\nPage: ${SITE_URL}/features/${f.slug}\n\nWhat it does:\n${f.does.map((d) => `- ${d.title}: ${d.body}`).join("\n")}\n\nHow it works:\n${f.steps.map((s, i) => `${i + 1}. ${s.title}: ${s.body}`).join("\n")}`,
+    `### ${f.name} (${f.keyword})\n\n${f.lede}\n\nPage: ${SITE_URL}${FEATURES.includes(f) ? "/features/" : "/ai-video-editor-for/"}${f.slug}\n\nWhat it does:\n${f.does.map((d) => `- ${d.title}: ${d.body}`).join("\n")}\n\nHow it works:\n${f.steps.map((s, i) => `${i + 1}. ${s.title}: ${s.body}`).join("\n")}`,
 ).join("\n\n")}
 
 ## Frequently asked questions

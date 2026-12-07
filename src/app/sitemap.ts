@@ -1,7 +1,7 @@
 import type { MetadataRoute } from "next";
 import { SITE_URL } from "@/lib/site";
 import { BLOG_POSTS } from "@/lib/blogPosts";
-import { FEATURES } from "@/lib/features";
+import { FEATURES, USE_CASE_PAGES } from "@/lib/features";
 
 // The day the marketing pages last changed. Move it when their content changes: a date that is "now" on every
 // request teaches search engines to ignore it.
@@ -47,6 +47,12 @@ export default function sitemap(): MetadataRoute.Sitemap {
     },
     ...FEATURES.map((f) => ({
       url: `${SITE_URL}/features/${f.slug}`,
+      lastModified: PAGES_UPDATED,
+      changeFrequency: "monthly" as const,
+      priority: 0.85,
+    })),
+    ...USE_CASE_PAGES.map((f) => ({
+      url: `${SITE_URL}/ai-video-editor-for/${f.slug}`,
       lastModified: PAGES_UPDATED,
       changeFrequency: "monthly" as const,
       priority: 0.85,
