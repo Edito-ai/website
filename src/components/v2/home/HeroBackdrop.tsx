@@ -5,17 +5,18 @@ import Image from "next/image";
 import { CLIPS } from "@/components/v2/Shot";
 
 /**
- * Desktop hero backdrop: a wide, softly lit fan of captioned clips behind the
+ * Desktop hero backdrop: a wide, softly lit fan of long-form and vertical frames behind the
  * headline, floating and leaning toward the cursor. A dark halo keeps the
  * headline readable. Hidden on phones (they get HeroFan instead).
  */
 
+// Landscape long-form frames and vertical shorts side by side: Broll edits every format.
 const CARDS = [
-  { src: CLIPS.set, x: -560, y: 40, r: -16, s: 0.78, o: 0.32, d: 0.35, delay: -1 },
-  { src: CLIPS.podcast, x: -310, y: 0, r: -8, s: 0.9, o: 0.42, d: 0.6, delay: -3, cap: <>he <span className="text-red">did it</span></> },
-  { src: CLIPS.streamer, x: 0, y: -20, r: 0, s: 1, o: 0.55, d: 1, delay: 0, cap: <>no <span className="text-red">way</span></>, hot: true },
-  { src: CLIPS.creator, x: 310, y: 0, r: 8, s: 0.9, o: 0.42, d: 0.6, delay: -2, cap: <><span className="text-red">listen</span></> },
-  { src: CLIPS.interview, x: 560, y: 40, r: 16, s: 0.78, o: 0.32, d: 0.35, delay: -4, pos: "45% 30%" },
+  { src: CLIPS.set, x: -600, y: 20, r: -12, s: 0.8, o: 0.6, d: 0.35, delay: -1, wide: true, tag: "16:9" },
+  { src: CLIPS.podcast, x: -300, y: 0, r: -7, s: 0.9, o: 0.85, d: 0.6, delay: -3, tag: "9:16" },
+  { src: CLIPS.interview, x: 0, y: 0, r: 0, s: 1, o: 1, d: 1, delay: 0, hot: true, wide: true, tag: "16:9", pos: "50% 30%" },
+  { src: CLIPS.creator, x: 300, y: 0, r: 7, s: 0.9, o: 0.85, d: 0.6, delay: -2, tag: "9:16" },
+  { src: CLIPS.city, x: 600, y: 20, r: 12, s: 0.8, o: 0.6, d: 0.35, delay: -4, wide: true, tag: "16:9" },
 ];
 
 export default function HeroBackdrop() {
@@ -55,15 +56,15 @@ export default function HeroBackdrop() {
     <div
       aria-hidden
       data-fx="drift"
-      className="pointer-events-none absolute inset-x-0 top-0 -z-10 h-[640px] max-sm:hidden md:top-6"
+      className="pointer-events-none relative z-0 mt-2 h-[360px] w-full max-sm:hidden"
     >
       <div ref={ref} className="hero-backdrop absolute inset-0">
         {/* light behind the fan */}
-        <div className="absolute top-[52%] left-1/2 h-[520px] w-[1100px] max-w-[140%] -translate-x-1/2 -translate-y-1/2 bg-[radial-gradient(closest-side,rgba(190,30,52,0.42),rgba(190,30,52,0.12)_55%,transparent)]" />
+        <div className="absolute top-[50%] left-1/2 h-[520px] w-[1100px] max-w-[140%] -translate-x-1/2 -translate-y-1/2 bg-[radial-gradient(closest-side,rgba(190,30,52,0.42),rgba(190,30,52,0.12)_55%,transparent)]" />
         {CARDS.map((c, i) => (
           <div
             key={i}
-            className="bd-card absolute top-[52%] left-1/2"
+            className="bd-card absolute top-[50%] left-1/2"
             style={
               {
                 "--x": `${c.x}px`,
@@ -79,25 +80,19 @@ export default function HeroBackdrop() {
           >
             <div
               className={
-                "relative aspect-[9/16] w-[clamp(170px,15vw,230px)] overflow-hidden rounded-3xl bg-surface " +
+                "relative overflow-hidden rounded-2xl bg-surface " +
+                (c.wide ? "aspect-video w-[clamp(240px,22vw,320px)] " : "aspect-[9/16] w-[clamp(130px,11.5vw,170px)] ") +
                 (c.hot
                   ? "border-[1.5px] border-crimson shadow-[0_0_80px_10px_rgba(190,30,52,0.55)]"
                   : "border border-line-strong shadow-[0_30px_80px_-30px_rgba(0,0,0,0.9)]")
               }
             >
-              <Image src={c.src} alt="" fill sizes="230px" priority={c.hot} className="object-cover" style={{ objectPosition: c.pos ?? "center" }} />
+              <Image src={c.src} alt="" fill sizes="320px" priority={c.hot} className="object-cover" style={{ objectPosition: c.pos ?? "center" }} />
               <span className="absolute inset-0 bg-[linear-gradient(180deg,rgba(8,9,15,0.2)_0%,transparent_35%,rgba(8,9,15,0.55)_100%)]" />
-              {c.cap && (
-                <span className="absolute top-[66%] left-1/2 -translate-x-1/2 rounded-md bg-bg px-2 py-1 text-base font-bold whitespace-nowrap">
-                  {c.cap}
-                </span>
-              )}
+              <span className="absolute top-3 right-3 rounded bg-bg/70 px-1.5 py-0.5 font-mono text-[10px] text-ink-2 backdrop-blur">{c.tag}</span>
             </div>
           </div>
         ))}
-        {/* halo that keeps the headline legible, plus a fade into the page */}
-        <div className="absolute top-[46%] left-1/2 h-[420px] w-[1000px] max-w-full -translate-x-1/2 -translate-y-1/2 bg-[radial-gradient(closest-side,rgba(8,9,15,0.88),rgba(8,9,15,0.6)_55%,transparent)]" />
-        <div className="absolute inset-x-0 bottom-0 h-40 bg-gradient-to-b from-transparent to-bg" />
       </div>
     </div>
   );

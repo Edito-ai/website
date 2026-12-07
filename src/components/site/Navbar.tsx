@@ -9,6 +9,8 @@ import BrandLockup from "@/components/v2/BrandLockup";
 
 const links = [
   { href: "/product", label: "Products" },
+  { href: "/agentic-video-editing", label: "Agentic editing" },
+  { href: "/ai-video-editor-for-production-houses", label: "For teams" },
   { href: "/pricing", label: "Pricing" },
   { href: "/blog", label: "Blog" },
   { href: "/about", label: "About" },
@@ -99,18 +101,14 @@ export default function Navbar() {
         <div className="ml-auto flex items-center gap-1.5 justify-self-end sm:gap-2 md:ml-0">
           <ByDevice
             windows={
-              <Link
-                href="/download"
-                aria-current={pathname === "/download" ? "page" : undefined}
-                className="btn btn-primary btn-sm min-h-10 gap-1.5 px-3 text-sm shadow-[0_0_0_4px_rgba(190,30,52,0.18),0_10px_30px_-8px_rgba(190,30,52,0.85)] sm:min-h-11 sm:gap-2 sm:px-[22px] sm:text-[15px]"
-              >
+              <Link href="/download" aria-current={pathname === "/download" ? "page" : undefined} className="btn btn-primary btn-sm min-h-10 gap-1.5 px-3 text-sm shadow-[0_0_0_4px_rgba(190,30,52,0.18),0_10px_30px_-8px_rgba(190,30,52,0.85)] sm:min-h-11 sm:gap-2 sm:px-[22px] sm:text-[15px]">
                 <DownloadIcon />
                 Download
               </Link>
             }
             other={
               <a href={CHAT_URL} className="btn btn-primary btn-sm min-h-10 gap-1.5 px-3 text-sm shadow-[0_0_0_4px_rgba(190,30,52,0.18),0_10px_30px_-8px_rgba(190,30,52,0.85)] sm:min-h-11 sm:gap-2 sm:px-[22px] sm:text-[15px]">
-                Open Chat
+                Try Broll
               </a>
             }
           />

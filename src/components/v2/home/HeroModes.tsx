@@ -18,9 +18,8 @@ const MODES: {
 }[] = [
   {
     id: "clip",
-    title: "AI Clipping",
-    sub: "Long video → viral shorts",
-    isNew: true,
+    title: "Clips & Shorts",
+    sub: "Long video → short clips",
     examples: [
       "Turn this stream into 6 captioned Shorts",
       "Turn this 2-hour podcast into clips for Reels and TikTok",
@@ -31,7 +30,7 @@ const MODES: {
   {
     id: "edit",
     title: "AI Editing",
-    sub: "Raw footage → finished video",
+    sub: "Raw footage → finished edit",
     examples: [
       "Cut a 60s reel in the style of my last video",
       "Turn 3 hours of multi-cam footage into a finished episode",
@@ -66,7 +65,7 @@ function FilmIcon() {
  * as they pick a tab or touch the prompt.
  */
 export default function HeroModes({ children }: { children?: React.ReactNode }) {
-  const [mode, setMode] = useState<Mode>("clip");
+  const [mode, setMode] = useState<Mode>("edit");
   const [auto, setAuto] = useState(true);
 
   useEffect(() => {
@@ -87,7 +86,7 @@ export default function HeroModes({ children }: { children?: React.ReactNode }) 
         aria-label="What Broll does"
         className="grid w-full max-sm:hidden max-w-[560px] grid-cols-2 gap-1.5 rounded-[18px] border border-line bg-surface/80 p-1.5 backdrop-blur"
       >
-        {MODES.map((m) => {
+        {[...MODES].reverse().map((m) => {
           const on = m.id === mode;
           return (
             <button
@@ -103,13 +102,13 @@ export default function HeroModes({ children }: { children?: React.ReactNode }) 
               className={cn(
                 "relative flex min-h-12 cursor-pointer items-center justify-center gap-2 overflow-hidden rounded-[13px] px-2.5 py-2.5 text-left sm:justify-start transition-[background-color,color,box-shadow] duration-300 sm:gap-3 sm:px-4 sm:py-3",
                 on
-                  ? m.id === "clip"
+                  ? m.id === "edit"
                     ? "bg-crimson text-white shadow-[0_10px_40px_-10px_rgba(190,30,52,0.8)]"
                     : "bg-ink text-bg"
                   : "text-ink-2 hover:bg-[#181A27]",
               )}
             >
-              <span className={cn("shrink-0", on ? "" : m.id === "clip" ? "text-red" : "text-soft")}>
+              <span className={cn("shrink-0", on ? "" : m.id === "edit" ? "text-red" : "text-soft")}>
                 {m.id === "clip" ? <ScissorsIcon /> : <FilmIcon />}
               </span>
               <span className="flex min-w-0 flex-col">

@@ -10,7 +10,8 @@ Upload raw footage and describe the video you want. Broll's agent understands
 the footage, finds the moments, builds the story, edits the timeline, writes
 captions, grades colour, lip syncs and exports — without manual timeline work.
 It is built for production houses and creator teams, is backed by Google for
-Startups, and currently powers 200M+ monthly views.
+Startups, and works with 2,000+ creators and 20+ production houses generating
+300M+ monthly views.
 
 ## What the site does
 

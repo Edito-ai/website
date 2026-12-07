@@ -19,6 +19,16 @@ const COLUMNS = [
     ],
   },
   {
+    title: "FEATURES",
+    links: [
+      { label: "Agentic Video Editing", href: "/agentic-video-editing" },
+      { label: "AI Multicam Editing", href: "/features/multicam-editing" },
+      { label: "AI B-Roll", href: "/features/ai-broll" },
+      { label: "AI Captions", href: "/features/ai-captions" },
+      { label: "AI Content Writing", href: "/features/ai-content-writing" },
+    ],
+  },
+  {
     title: "COMPARE",
     links: [
       { label: "Broll vs. B-Roll Generators", href: "/broll-vs-b-roll-generators" },

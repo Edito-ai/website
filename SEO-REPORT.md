@@ -278,3 +278,25 @@ homepage's money keywords directly and have the least competition; add `Article`
    queries that *can* be won: "trybroll", "broll ai", "broll ai editor",
    "trybroll.com". Rank for those first; treat "broll" as a long-term goal
    that follows brand volume, not something on-page SEO can force.
+
+---
+
+## Dec 2026 update: creators-first repositioning (SEO, AEO, GEO)
+
+Primary conversion order: download Broll, then try Broll Chat. Audience order: creators and YouTubers, then production houses. Keyword volumes are qualitative estimates; validate in Ahrefs or Keyword Planner.
+
+| Page | Primary keyword | Secondary |
+| --- | --- | --- |
+| `/` | AI video editor | AI video editor for YouTubers, AI video editing software, edit videos with AI, automated video editing |
+| `/agentic-video-editing` | agentic video editing | AI assistant editor, AI post-production, AI rough cut |
+| `/features/multicam-editing` | AI multicam editing | multicam podcast editor, auto multicam cut |
+| `/features/ai-broll` | AI b-roll | find b-roll in my footage, b-roll finder |
+| `/features/ai-captions` | AI captions | auto captions every language, AI dubbing lip sync |
+| `/features/ai-content-writing` | AI content writing for video | AI video titles and descriptions |
+| `/ai-video-editor-for-production-houses` | AI video editor for production houses | AI video editing for agencies |
+
+- **AEO:** home carries a visible FAQ with FAQPage JSON-LD, plus HowTo JSON-LD for the three steps. Feature pages carry FAQPage and HowTo. Answers are direct, quotable sentences.
+- **GEO:** `llms.txt` has a Quick facts block (category, platforms, output, scale, cost estimate). `llms-full.txt` lists every feature, step and FAQ in prose. `robots.ts` already allows the named AI crawlers.
+- **Entity signals:** SoftwareApplication JSON-LD now has featureList, audience and sub-category.
+- **Claims:** the "up to 81x" cost figure is Broll's own estimate and always appears with that disclaimer. Keep the disclaimer.
+- **Still needed:** two or three real creator case studies with numbers, and a `/vs/opus-clip` comparison page.

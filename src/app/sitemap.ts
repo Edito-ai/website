@@ -1,10 +1,11 @@
 import type { MetadataRoute } from "next";
 import { SITE_URL } from "@/lib/site";
 import { BLOG_POSTS } from "@/lib/blogPosts";
+import { FEATURES } from "@/lib/features";
 
 // The day the marketing pages last changed. Move it when their content changes: a date that is "now" on every
 // request teaches search engines to ignore it.
-const PAGES_UPDATED = new Date("2026-12-05");
+const PAGES_UPDATED = new Date("2026-12-07");
 
 export default function sitemap(): MetadataRoute.Sitemap {
   return [
@@ -38,6 +39,18 @@ export default function sitemap(): MetadataRoute.Sitemap {
       changeFrequency: "monthly",
       priority: 0.9,
     },
+    {
+      url: `${SITE_URL}/agentic-video-editing`,
+      lastModified: PAGES_UPDATED,
+      changeFrequency: "monthly",
+      priority: 0.9,
+    },
+    ...FEATURES.map((f) => ({
+      url: `${SITE_URL}/features/${f.slug}`,
+      lastModified: PAGES_UPDATED,
+      changeFrequency: "monthly" as const,
+      priority: 0.85,
+    })),
     {
       url: `${SITE_URL}/broll-vs-b-roll-generators`,
       lastModified: PAGES_UPDATED,

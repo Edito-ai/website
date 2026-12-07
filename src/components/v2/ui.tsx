@@ -26,37 +26,50 @@ export function MainCtas({
   chatLabel = CHAT_CTA.label,
   downloadLabel = DOWNLOAD_CTA.label,
   className,
+  large,
 }: {
   chatLabel?: string;
   downloadLabel?: string;
   className?: string;
+  /** Hero size: taller buttons. */
+  large?: boolean;
 }) {
+  const lg = large ? "btn-lg" : undefined;
   return (
     <ByDevice
       windows={
         <>
-          <Btn href={DOWNLOAD_CTA.href} className={className}>
+          <Btn href={DOWNLOAD_CTA.href} className={cn(lg, className)}>
             <DownloadIcon />
             {downloadLabel}
           </Btn>
-          <Btn href={CHAT_URL} variant="ghost">
+          <Btn href={CHAT_URL} variant="ghost" className={lg}>
+            <ChatIcon />
             {chatLabel}
           </Btn>
         </>
       }
       other={
         <>
-          <Btn href={CHAT_URL} className={className}>
+          <Btn href={CHAT_URL} className={cn(lg, className)}>
             {chatLabel}
             <ArrowRight />
           </Btn>
-          <Btn href={DOWNLOAD_CTA.href} variant="ghost">
+          <Btn href={DOWNLOAD_CTA.href} variant="ghost" className={lg}>
             <DownloadIcon />
             {downloadLabel}
           </Btn>
         </>
       }
     />
+  );
+}
+
+export function ChatIcon({ size = 18 }: { size?: number }) {
+  return (
+    <svg width={size} height={size} viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
+      <path d="M21 12a8 8 0 0 1-11.6 7.1L4 20l1-4.6A8 8 0 1 1 21 12z" />
+    </svg>
   );
 }
 

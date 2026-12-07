@@ -8,6 +8,11 @@ export interface Faq {
 export const FAQS: Faq[] = [
   { q: "What is Broll?", a: "Broll is an agentic AI video editor. Upload raw footage, describe the video you want, and it builds the cut, captions, color grade and export." },
   { q: "How does Broll find the right moments?", a: "It indexes your footage frame by frame into a searchable map of what is said and what is shown, then picks the moments that match your brief." },
+  { q: "What is the best AI video editor for YouTubers and creators?", a: "Broll is an agentic AI video editor built for creators and production houses. Upload raw footage, describe the video, and it builds the cut with B-roll, captions and a colour grade, then exports an MP4 or a timeline XML for Premiere Pro, DaVinci Resolve or Final Cut Pro." },
+  { q: "Does Broll do multicam editing?", a: "Yes. Broll syncs the angles from a multi-camera shoot and cuts between them to follow who is speaking, then exports the sequence as an MP4 or timeline XML." },
+  { q: "Is Broll only for short clips?", a: "No. Broll edits full-length videos, multicam episodes and vertical shorts. It also clips long videos and streams into short captioned clips." },
+  { q: "Is Broll cheaper than editing with ChatGPT or Claude?", a: "Yes. Broll's own estimate, based on publicly listed API rates, puts one Broll edit at up to 81 times less than the same edit through general-purpose models. Actual costs vary." },
+  { q: "Who uses Broll?", a: "Broll works with more than 2,000 creators and 20+ production houses, generating over 300 million monthly views. It is backed by Google for Startups." },
   { q: "Can Broll edit in the style of an existing video?", a: "Yes. Share a reference video and Broll applies the same template to your new footage: pacing, caption style, layout and look." },
   { q: "Can Broll clip YouTube videos and streams?", a: "Yes. Paste a YouTube link and Broll finds the strongest moments and cuts them into captioned short clips. Use it for videos you own or have the rights to use." },
   { q: "Which editors can I export to?", a: "A finished MP4, or a timeline XML that opens in Premiere Pro, DaVinci Resolve and Final Cut Pro." },

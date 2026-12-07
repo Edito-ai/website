@@ -9,10 +9,10 @@ export const SITE_NAME = "Broll";
 export const SITE_ALT_NAMES = ["Broll AI", "TryBroll"];
 
 export const SITE_TAGLINE =
-  "The AI editor that finishes videos before you do.";
+  "Edit your video in minutes, not days.";
 
 export const SITE_DESCRIPTION =
-  "Transform raw footage into publish-ready videos automatically with Broll AI. Try the official timeline-free agentic AI video editor today.";
+  "Broll AI is the agentic AI video editor for production houses and creators: story cut, multicam, B-roll, captions, copy and grade from raw footage. Trusted by 2,000+ creators and 20+ production houses.";
 
 /** BreadcrumbList JSON-LD for a subpage (Home → page). */
 export function breadcrumbJsonLd(name: string, path: string) {

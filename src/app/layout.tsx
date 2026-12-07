@@ -1,7 +1,7 @@
 import type { Metadata, Viewport } from "next";
 import { Suspense } from "react";
 import Script from "next/script";
-import { Geist, Geist_Mono, Instrument_Serif } from "next/font/google";
+import { Bricolage_Grotesque, Geist, Geist_Mono, Instrument_Serif } from "next/font/google";
 import "./globals.css";
 import SmoothScroll from "@/components/providers/SmoothScroll";
 import ScrollFx from "@/components/providers/ScrollFx";
@@ -12,6 +12,12 @@ import { SITE_DESCRIPTION, SITE_NAME, SITE_URL } from "@/lib/site";
 const geistSans = Geist({
   variable: "--font-geist-sans",
   subsets: ["latin"],
+});
+
+const bricolage = Bricolage_Grotesque({
+  variable: "--font-bricolage",
+  subsets: ["latin"],
+  display: "swap",
 });
 
 const geistMono = Geist_Mono({
@@ -27,14 +33,14 @@ const instrumentSerif = Instrument_Serif({
 });
 
 // Link-preview copy (WhatsApp, X, LinkedIn). Search results use `title` and `description` below.
-const SHARE_TITLE = "Broll — Videos clipped & edited before you do";
+const SHARE_TITLE = "Broll — Edit your video in minutes, not days";
 const SHARE_DESCRIPTION =
-  "Drop in raw footage or a link. Broll's AI agent cuts, captions and colour grades it into videos that are ready to post.";
+  "Raw footage in, finished edit out. Broll's AI agent handles the story cut, multicam, B-roll, captions and grade for production houses and creators.";
 
 export const metadata: Metadata = {
   metadataBase: new URL(SITE_URL),
   title: {
-    default: "Broll AI | Agentic AI Video Editor (Official Site)",
+    default: "Broll AI | AI Video Editor for Creators & Production Houses (Official Site)",
     template: "%s — Broll AI",
   },
   description: SITE_DESCRIPTION,
@@ -55,6 +61,14 @@ export const metadata: Metadata = {
     "AI clip finder",
     "search inside videos",
     "AI b-roll",
+    "AI multicam editing",
+    "AI assistant editor",
+    "AI video editing for production houses",
+    "AI video editing for agencies",
+    "automated video editing",
+    "AI rough cut",
+    "Premiere Pro AI plugin",
+    "DaVinci Resolve AI plugin",
   ],
   category: "technology",
   openGraph: {
@@ -104,7 +118,7 @@ export default function RootLayout({
     <html
       lang="en"
       suppressHydrationWarning // OsFlag adds data-os before React starts
-      className={`${geistSans.variable} ${geistMono.variable} ${instrumentSerif.variable} antialiased`}
+      className={`${geistSans.variable} ${bricolage.variable} ${geistMono.variable} ${instrumentSerif.variable} antialiased`}
     >
       <body className="font-sans">
         <Script id="meta-pixel" strategy="afterInteractive">
