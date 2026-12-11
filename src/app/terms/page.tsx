@@ -4,14 +4,14 @@ import { breadcrumbJsonLd } from "@/lib/site";
 
 export const metadata: Metadata = {
   title: "Terms of Service",
-  description: "The terms that govern your use of the Broll website and service.",
+  description: "The terms that govern your use of the Broll AI website and service.",
   alternates: {
     canonical: "/terms",
   },
   openGraph: {
     title: "Terms of Service — Broll AI",
     description:
-      "The terms that govern your use of the Broll website and service.",
+      "The terms that govern your use of the Broll AI website and service.",
     url: "/terms",
     images: ["/opengraph-image.png"],
   },
@@ -34,7 +34,7 @@ export default function TermsPage() {
     >
       <LegalSection title="Agreement">
         <p>
-          These terms govern your use of the Broll website and the Broll video
+          These terms govern your use of the Broll AI website and the Broll AI video
           editing service. By using the website, requesting early access, or working
           with us on your footage, you agree to these terms. If you are
           accepting on behalf of a studio or company, you confirm you have the
@@ -44,7 +44,7 @@ export default function TermsPage() {
 
       <LegalSection title="The service">
         <p>
-          Broll turns your raw footage into finished videos. The specifics of
+          Broll AI turns your raw footage into finished videos. The specifics of
           what we deliver — formats, volume, turnaround, and pricing — are
           agreed with your team when we set you up after your early-access request.
           Details described on this website are illustrative and may evolve as
@@ -79,7 +79,7 @@ export default function TermsPage() {
 
       <LegalSection title="Our property">
         <p>
-          The Broll name, logo, website, and the technology behind the service
+          The Broll AI name, logo, website, and the technology behind the service
           belong to us. These terms don&apos;t give you any rights to them
           beyond using the service as intended.
         </p>
@@ -97,7 +97,7 @@ export default function TermsPage() {
 
       <LegalSection title="Limitation of liability">
         <p>
-          To the fullest extent permitted by law, Broll is not liable for
+          To the fullest extent permitted by law, Broll AI is not liable for
           indirect, incidental, or consequential damages arising from your use
           of the website or service. Our total liability for any claim is
           limited to the amount you paid us for the work giving rise to that

@@ -54,7 +54,7 @@ export default function ProductionHousesPage() {
             An AI video editor built for <span className="text-red">production houses.</span>
           </>
         }
-        lede="Multiple cameras, long shoots, parallel projects. Broll handles the volume and hands your editors a structured story to finish."
+        lede="Multiple cameras, long shoots, parallel projects. Broll AI handles the volume and hands your editors a structured story to finish."
       >
         <div aria-hidden className="mt-8 grid grid-cols-1 gap-3 rounded-3xl border border-line bg-surface-2 p-5 sm:grid-cols-2 lg:grid-cols-4">
           {CAMS.map((c) => (
@@ -84,7 +84,7 @@ export default function ProductionHousesPage() {
             <span className="eyebrow">TC 00:01 — BUILT FOR TEAMS</span>
             <h2 className="h-section">Built for teams, not just individual creators.</h2>
             <p className="m-0 text-[17px] leading-[1.65] text-soft">
-              Hours of multi-camera footage, mismatched audio, several projects at once. Broll&apos;s agent starts there, so
+              Hours of multi-camera footage, mismatched audio, several projects at once. Broll AI&apos;s agent starts there, so
               your team skips manual logging and pre-sorting bins.
             </p>
           </div>
@@ -92,8 +92,8 @@ export default function ProductionHousesPage() {
             <span className="mono-label">TC 00:02</span>
             <h3 className="m-0 text-2xl font-semibold tracking-[-0.02em]">From raw footage to client-ready cuts</h3>
             <p className="m-0 text-[15px] leading-[1.65] text-soft">
-              Upload and describe the edit. Broll finds the key moments, builds the story, cuts the timeline, and adds
-              captions, grading and multilingual lip sync. Share a client’s past video and Broll matches their house
+              Upload and describe the edit. Broll AI finds the key moments, builds the story, cuts the timeline, and adds
+              captions, grading and multilingual lip sync. Share a client’s past video and Broll AI matches their house
               style. Your team reviews, refines and exports.
             </p>
           </div>
@@ -101,7 +101,7 @@ export default function ProductionHousesPage() {
             <span className="mono-label">TC 00:03</span>
             <h3 className="m-0 text-2xl font-semibold tracking-[-0.02em]">Handoff without lock-in</h3>
             <p className="m-0 text-[15px] leading-[1.65] text-soft">
-              Edits export as standard timeline XML for Premiere Pro, DaVinci Resolve or Final Cut Pro. Broll does the first
+              Edits export as standard timeline XML for Premiere Pro, DaVinci Resolve or Final Cut Pro. Broll AI does the first
               pass; your editors keep control of the final version.
             </p>
             <div className="mt-auto">
@@ -112,17 +112,17 @@ export default function ProductionHousesPage() {
             <span className="font-mono text-xs">TC 00:04 — SCALE</span>
             <h3 className="m-0 text-2xl font-semibold tracking-[-0.02em]">Scale output without scaling headcount</h3>
             <p className="m-0 text-[15px] leading-relaxed">
-              Broll does the watching, logging and first assembly, so the same team can take on more projects at once.
+              Broll AI does the watching, logging and first assembly, so the same team can take on more projects at once.
             </p>
             <Link href="/about" className="mt-auto inline-flex min-h-11 items-center text-[15px] font-semibold text-white underline">
-              Learn more about Broll
+              Learn more about Broll AI
             </Link>
           </div>
         </Wrap>
       </Band>
 
       <Faq eyebrow="TC 00:05 — FAQ" heading="Production houses, answered." items={PRODUCTION_HOUSES_FAQS} />
-      <CtaBand heading="Put your next shoot through Broll." secondaryLabel="See pricing" secondaryHref="/pricing" />
+      <CtaBand heading="Put your next shoot through Broll AI." secondaryLabel="See pricing" secondaryHref="/pricing" />
     </PageShell>
   );
 }

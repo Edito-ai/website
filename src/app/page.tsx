@@ -74,9 +74,9 @@ const structuredData = {
     },
     {
       "@type": "HowTo",
-      name: "How to edit a video with Broll",
+      name: "How to edit a video with Broll AI",
       step: [
-        { "@type": "HowToStep", name: "Add your footage", text: "Drop raw files or paste a link into Broll." },
+        { "@type": "HowToStep", name: "Add your footage", text: "Drop raw files or paste a link into Broll AI." },
         { "@type": "HowToStep", name: "Say what you want", text: "Describe the video in plain language, for example a 10-minute cut with B-roll and bold captions." },
         { "@type": "HowToStep", name: "Review and export", text: "Change anything in plain language, then export an MP4 or timeline XML for Premiere Pro, DaVinci Resolve or Final Cut Pro." },
       ],
@@ -84,9 +84,9 @@ const structuredData = {
     faqPageJsonLd(FAQS, "/"),
     {
       "@type": "VideoObject",
-      name: "Broll — 300 clips, 12 minutes",
+      name: "Broll AI — 300 clips, 12 minutes",
       description:
-        "Watch Broll turn a full shoot into a first cut — before anyone opens a timeline.",
+        "Watch Broll AI turn a full shoot into a first cut — before anyone opens a timeline.",
       thumbnailUrl: `${SITE_URL}/film/film-poster.webp`,
       contentUrl: `${SITE_URL}/film/broll-film.mp4`,
       uploadDate: "2026-10-08",
@@ -110,9 +110,9 @@ const COMPARE = [
   { step: "Handoff", manual: "Re-conform for the finishing editor", broll: "Timeline XML for Premiere, Resolve or FCP" },
 ];
 
-// Relative cost per edit — Broll's own estimate from publicly listed API rates.
+// Relative cost per edit — Broll AI's own estimate from publicly listed API rates.
 const COST = [
-  { name: "Broll", mult: 1 },
+  { name: "Broll AI", mult: 1 },
   { name: "Sonnet 5.5 · GPT 6.1", mult: 17 },
   { name: "Opus 5.5 · GPT Astra", mult: 32 },
   { name: "Fable 5.1", mult: 81 },
@@ -214,7 +214,7 @@ export default function Home() {
                 The same edit. <span className="text-grad">A fraction of the cost.</span>
               </h2>
               <p className="m-0 max-w-[520px] text-[17px] leading-relaxed text-soft">
-                Prompting GPT or Claude yourself to edit a video burns tokens on every attempt. Broll is built for editing, so one
+                Prompting GPT or Claude yourself to edit a video burns tokens on every attempt. Broll AI is built for editing, so one
                 edit costs far less.
               </p>
               <div className="flex items-baseline gap-3">
@@ -244,7 +244,7 @@ export default function Home() {
                 </div>
               ))}
               <p className="m-0 text-[13px] text-muted">
-                Illustrative estimates from Broll&apos;s own comparison, based on publicly listed API rates. Actual costs vary.
+                Illustrative estimates from Broll AI&apos;s own comparison, based on publicly listed API rates. Actual costs vary.
               </p>
             </div>
           </div>
@@ -262,7 +262,7 @@ export default function Home() {
 
         {/* WHY TEAMS SWITCH */}
         <section className="mx-auto box-border flex max-w-[1440px] flex-col gap-10 px-6 lg:px-10 pt-4 pb-16 sm:pt-10 sm:pb-24 md:pb-[120px]">
-          <SectionHead eyebrow="TC 00:07 — WHY TEAMS SWITCH" title="Manual editing vs. Broll." />
+          <SectionHead eyebrow="TC 00:07 — WHY TEAMS SWITCH" title="Manual editing vs. Broll AI." />
           <ul data-stagger className="m-0 flex list-none flex-col gap-2 p-0 sm:hidden">
             {COMPARE.map((r) => (
               <li key={r.step} className="flex flex-col gap-1 rounded-2xl border border-line bg-surface px-4 py-3.5">
@@ -285,7 +285,7 @@ export default function Home() {
                 <tr className="bg-surface">
                   <th scope="col" className="px-6 py-[18px] text-left font-mono text-xs font-medium text-muted">STEP</th>
                   <th scope="col" className="px-6 py-[18px] text-left font-mono text-xs font-medium text-muted">MANUAL EDITING</th>
-                  <th scope="col" className="px-6 py-[18px] text-left font-mono text-xs font-medium text-red">BROLL</th>
+                  <th scope="col" className="px-6 py-[18px] text-left font-mono text-xs font-medium text-red">BROLL AI</th>
                 </tr>
               </thead>
               <tbody>
@@ -334,8 +334,8 @@ export default function Home() {
               center
               id="products-title"
               eyebrow="TC 00:02 — PRODUCTS"
-              title={<>The <span className="text-grad">Broll</span> ecosystem.</>}
-              lede="Download Broll for Windows or DaVinci Resolve, with the same agent inside. It also runs in your browser. The Mac app is coming soon."
+              title={<>The <span className="text-grad">Broll AI</span> ecosystem.</>}
+              lede="Download Broll AI for Windows or DaVinci Resolve, with the same agent inside. It also runs in your browser. The Mac app is coming soon."
             />
             <ProductTabs />
           </Wrap>

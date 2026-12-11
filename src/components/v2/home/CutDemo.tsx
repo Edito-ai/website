@@ -47,7 +47,7 @@ export default function CutDemo() {
             <span className="text-grad">A finished cut comes out.</span>
           </h2>
           <p className="m-0 max-w-[560px] text-[17px] leading-relaxed text-soft">
-            Broll watches every clip, picks the best moments and builds the timeline for you.
+            Broll AI watches every clip, picks the best moments and builds the timeline for you.
           </p>
         </div>
 

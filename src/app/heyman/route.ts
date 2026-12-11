@@ -44,7 +44,7 @@ function page(body: string, status = 200) {
   return new NextResponse(
     `<!doctype html><html lang="en"><head><meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<meta name="robots" content="noindex,nofollow"><title>Broll leads</title>
+<meta name="robots" content="noindex,nofollow"><title>Broll AI leads</title>
 <style>
 :root{color-scheme:light dark;--bg:#f5f6f4;--fg:#17201c;--mut:#5d6a64;--line:#dde2de;--card:#fff;--acc:#0d6b52}
 @media(prefers-color-scheme:dark){:root{--bg:#101512;--fg:#e7ede9;--mut:#95a39b;--line:#2a342e;--card:#171d19;--acc:#4fc59e}}
@@ -70,7 +70,7 @@ form.l{display:flex;gap:8px;flex-wrap:wrap;max-width:420px}form.l input{flex:1 1
 
 function loginPage(error = "", status = 200) {
   return page(
-    `<h1>Broll leads</h1><p class="m">Enter the password to continue.</p>
+    `<h1>Broll AI leads</h1><p class="m">Enter the password to continue.</p>
 <form class="l" method="post" action="/heyman">
 <input type="password" name="password" placeholder="Password" autocomplete="current-password" autofocus required>
 <button type="submit">Open</button></form>${error ? `<p class="e">${esc(error)}</p>` : ""}`,
@@ -103,7 +103,7 @@ const FLAGS = ["Lead", "Duplicate", "Test", "Spam"];
 
 export async function GET(request: NextRequest) {
   const password = process.env.HEYMAN_PASSWORD;
-  if (!password) return page(`<h1>Broll leads</h1><p class="m">Disabled: HEYMAN_PASSWORD is not set.</p>`, 503);
+  if (!password) return page(`<h1>Broll AI leads</h1><p class="m">Disabled: HEYMAN_PASSWORD is not set.</p>`, 503);
   if (!authed(request, password)) return loginPage();
 
   let rows: LeadRow[];
@@ -111,7 +111,7 @@ export async function GET(request: NextRequest) {
     rows = await listAllLeads();
   } catch (err) {
     console.error("Failed to load submissions for /heyman:", err);
-    return page(`<h1>Broll leads</h1><p class="e">Could not read the database.</p>`, 500);
+    return page(`<h1>Broll AI leads</h1><p class="e">Could not read the database.</p>`, 500);
   }
 
   if (request.nextUrl.searchParams.get("download") === "csv") {
@@ -136,7 +136,7 @@ export async function GET(request: NextRequest) {
     )
     .join("");
 
-  return page(`<div class="top"><div><h1>Broll leads</h1>
+  return page(`<div class="top"><div><h1>Broll AI leads</h1>
 <p class="m" style="margin:0">Live from the database, newest first. Times are UTC.</p></div>
 <a class="b" href="/heyman?download=csv">Download for Excel</a></div>
 <p class="st"><span><b>${rows.length}</b> total</span><span><b>${count("Lead")}</b> real leads</span><span><b>${count("Duplicate")}</b> duplicates</span><span><b>${count("Test") + count("Spam")}</b> test / spam</span></p>
@@ -151,7 +151,7 @@ q.addEventListener('input',go);f.addEventListener('change',go);})();</script>`);
 
 export async function POST(request: NextRequest) {
   const password = process.env.HEYMAN_PASSWORD;
-  if (!password) return page(`<h1>Broll leads</h1><p class="m">Disabled: HEYMAN_PASSWORD is not set.</p>`, 503);
+  if (!password) return page(`<h1>Broll AI leads</h1><p class="m">Disabled: HEYMAN_PASSWORD is not set.</p>`, 503);
 
   const form = await request.formData().catch(() => null);
   const given = typeof form?.get("password") === "string" ? (form!.get("password") as string) : "";

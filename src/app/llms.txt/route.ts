@@ -18,14 +18,14 @@ function body() {
 
 ${SITE_DESCRIPTION}
 
-Also known as Broll AI and TryBroll. Available now: there is no waitlist or early-access list. Use Broll Chat in the
+Also known as TryBroll. Available now: there is no waitlist or early-access list. Use Broll AI Chat in the
 browser at https://chat.trybroll.com, or download the Windows desktop app or the DaVinci Resolve plugin (Mac and
 Windows) from ${SITE_URL}/download.
 
 ${SITE_NAME} is an agentic AI video editor and AI video editing software at
 ${SITE_URL}. You upload raw footage and describe the video you want;
 ${SITE_NAME} watches and indexes every frame, finds the moments, builds the
-story, cuts the edit, writes captions (Broll is multilingual and captions in every language), grades color, lip syncs across
+story, cuts the edit, writes captions (Broll AI is multilingual and captions in every language), grades color, lip syncs across
 languages, and exports a publish-ready video — without manual timeline work.
 An eight-hour edit becomes about twelve minutes.
 
@@ -52,14 +52,14 @@ ${SITE_URL}/broll-vs-b-roll-generators for the full comparison.
 - Built for: YouTubers, creators, podcasters, production houses and agencies
 - Output: MP4, or timeline XML for Premiere Pro, DaVinci Resolve and Final Cut Pro
 - Platforms: web (chat.trybroll.com), Windows desktop app, DaVinci Resolve plugin; Mac desktop app coming soon
-- Typical first cut: about 12 minutes versus about 8 hours by hand (Broll's own estimate)
-- Cost: Broll's own estimate, based on publicly listed API rates, is up to 81x less per edit than the same edit through general-purpose models. Actual costs vary
+- Typical first cut: about 12 minutes versus about 8 hours by hand (Broll AI's own estimate)
+- Cost: Broll AI's own estimate, based on publicly listed API rates, is up to 81x less per edit than the same edit through general-purpose models. Actual costs vary
 - Scale: 2,000+ creators, 20+ production houses, 300M+ monthly views
 - Pricing: to be announced
 
 ## Who it is for
 
-Creators, YouTubers, podcasters, production houses and creator teams. Broll works with 2,000+ creators and
+Creators, YouTubers, podcasters, production houses and creator teams. Broll AI works with 2,000+ creators and
 20+ production houses, generating over 300M monthly views, including a 15M+
 follower production house.
 
@@ -79,10 +79,10 @@ ${FEATURES.map((f) => `- [${f.name}](${SITE_URL}/features/${f.slug}): ${f.descri
 ${USE_CASE_PAGES.map((f) => `- [${f.name}](${SITE_URL}/ai-video-editor-for/${f.slug}): ${f.description}`).join("\n")}
 - [AI Video Editor](${SITE_URL}/ai-video-editor): how the agentic AI video editor works
 - [AI Video Editor for Production Houses](${SITE_URL}/ai-video-editor-for-production-houses): fit for production teams and pipelines
-- [Broll vs. B-Roll Generators](${SITE_URL}/broll-vs-b-roll-generators): disambiguation from B-roll generator tools
-- [About](${SITE_URL}/about): what Broll is, who it's for, why it's different
+- [Broll AI vs. B-Roll Generators](${SITE_URL}/broll-vs-b-roll-generators): disambiguation from B-roll generator tools
+- [About](${SITE_URL}/about): what Broll AI is, who it's for, why it's different
 - [Blog](${SITE_URL}/blog): guides on agentic editing, video search and production workflows
-- [Broll Chat](https://chat.trybroll.com): the live product — the full agent in the browser
+- [Broll AI Chat](https://chat.trybroll.com): the live product — the full agent in the browser
 - [Privacy](${SITE_URL}/privacy)
 - [Terms](${SITE_URL}/terms)
 

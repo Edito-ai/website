@@ -48,28 +48,28 @@ const LINEUP: {
   downloads?: Installer[];
 }[] = [
   {
-    id: "windows", n: "01", platform: "WINDOWS APP", name: "Broll for Windows", live: true,
-    desc: "Broll as a desktop app for Windows. Point it at your footage, describe the edit, and review the first cut on your PC.",
+    id: "windows", n: "01", platform: "WINDOWS APP", name: "Broll AI for Windows", live: true,
+    desc: "Broll AI as a desktop app for Windows. Point it at your footage, describe the edit, and review the first cut on your PC.",
     specs: [["RUNS ON", "Windows"], ["FOOTAGE", "Local drives"], ["OUTPUT", "MP4 or timeline XML"]],
     req: "Version 1.0.8 · Windows 64-bit · 360 MB",
     downloads: [APP_INSTALLERS[0]],
   },
   {
-    id: "mac", n: "02", platform: "MAC APP", name: "Broll for Mac", live: false,
+    id: "mac", n: "02", platform: "MAC APP", name: "Broll AI for Mac", live: false,
     desc: "The same agent, native on macOS. Built for large local libraries and fast turnarounds, including vertical and square cuts.",
     specs: [["RUNS ON", "Apple Silicon"], ["FOOTAGE", "Local libraries"], ["OUTPUT", "MP4 or timeline XML"]],
     req: "Apple Silicon (M1 or later) · Coming soon",
   },
   {
-    id: "resolve", n: "03", platform: "PLUGIN · MAC + WINDOWS", name: "Broll for DaVinci Resolve", live: true,
-    desc: "A Broll chat panel docked inside DaVinci Resolve Studio. Ask for an edit without leaving Resolve, then keep grading and finishing where you already are.",
+    id: "resolve", n: "03", platform: "PLUGIN · MAC + WINDOWS", name: "Broll AI for DaVinci Resolve", live: true,
+    desc: "A Broll AI chat panel docked inside DaVinci Resolve Studio. Ask for an edit without leaving Resolve, then keep grading and finishing where you already are.",
     specs: [["RUNS ON", "Mac + Windows"], ["LIVES IN", "Resolve Studio"], ["WORKFLOW", "Chat panel"]],
     req: "Version 0.4.0 · DaVinci Resolve Studio",
     downloads: RESOLVE_INSTALLERS,
   },
   {
-    id: "chat", n: "04", platform: "WEB APP", name: "Broll Chat", live: true,
-    desc: "The full Broll agent in your browser. Upload footage or paste a YouTube link, describe the edit or share a reference, and review the first cut in minutes.",
+    id: "chat", n: "04", platform: "WEB APP", name: "Broll AI Chat", live: true,
+    desc: "The full Broll AI agent in your browser. Upload footage or paste a YouTube link, describe the edit or share a reference, and review the first cut in minutes.",
     specs: [["RUNS IN", "Any browser"], ["FOOTAGE", "Uploads + YouTube"], ["OUTPUT", "MP4 or timeline XML"]],
     req: "chat.trybroll.com",
   },
@@ -86,7 +86,7 @@ const COMPARE = [
 
 const STAGES = [
   { title: "Ingest & index", desc: "Upload footage or paste a YouTube link. Everything is indexed frame by frame." },
-  { title: "Understand", desc: "Broll builds a searchable semantic map of your footage." },
+  { title: "Understand", desc: "Broll AI builds a searchable semantic map of your footage." },
   { title: "Generate the edit", desc: "Selects moments, removes silences and assembles the timeline from a prompt or a reference video." },
   { title: "Refine & deliver", desc: "Captions, color and lip sync, then export as a video or XML." },
 ];
@@ -116,7 +116,7 @@ export default function ProductPage() {
         eyebrow="PRODUCTS · OVERVIEW"
         title={
           <>
-            Everything Broll does, from raw footage to <span className="text-red">finished video.</span>
+            Everything Broll AI does, from raw footage to <span className="text-red">finished video.</span>
           </>
         }
         lede="An agentic AI video editor. It searches your footage or a YouTube link, cuts the edit, follows a reference style when you give one, and adds captions, grading and lip sync. You get a finished video or an XML timeline."
@@ -227,7 +227,7 @@ export default function ProductPage() {
       {/* COMPARE */}
       <Band id="compare" className="scroll-mt-20">
         <Wrap className="flex flex-col gap-10 py-24 md:py-28">
-          <SectionHead eyebrow="COMPARE" title="Which Broll is right for you?" />
+          <SectionHead eyebrow="COMPARE" title="Which Broll AI is right for you?" />
           <div className="overflow-x-auto rounded-[20px] border border-line bg-bg">
             <table className="w-full min-w-[860px] border-collapse text-[15px]">
               <thead>
@@ -352,7 +352,7 @@ export default function ProductPage() {
             <span className="eyebrow">TC 00:04 — PRODUCTION TEAMS</span>
             <h2 className="m-0 text-[34px] leading-[1.1] font-semibold tracking-[-0.03em]">Built for production teams.</h2>
             <p className="m-0 text-base leading-[1.65] text-soft">
-              Multiple cameras, long shoots and parallel projects are the starting point, not an edge case. Broll handles
+              Multiple cameras, long shoots and parallel projects are the starting point, not an edge case. Broll AI handles
               the volume so your editors start from a built story.
             </p>
             <div className="flex flex-wrap gap-2">
@@ -383,14 +383,14 @@ export default function ProductPage() {
               ))}
             </div>
             <div className="mt-auto flex flex-wrap gap-5">
-              <ArrowLink href="/about">About Broll</ArrowLink>
+              <ArrowLink href="/about">About Broll AI</ArrowLink>
               <ArrowLink href="/ai-video-editor">How the editor works</ArrowLink>
             </div>
           </div>
         </Wrap>
       </Band>
 
-      <Faq eyebrow="TC 00:06 — FAQ" heading="Broll, in full." items={PRODUCT_FAQS} />
+      <Faq eyebrow="TC 00:06 — FAQ" heading="Broll AI, in full." items={PRODUCT_FAQS} />
       <CtaBand heading="Raw footage in. A first cut out." secondaryLabel="Read how it works" secondaryHref="/ai-video-editor" />
     </PageShell>
   );

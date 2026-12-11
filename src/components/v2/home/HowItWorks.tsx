@@ -69,7 +69,7 @@ export default function HowItWorks() {
               <>
                 <Btn href={DOWNLOAD_CTA.href} className="btn-lg">
                   <DownloadIcon />
-                  Download Broll
+                  Download Broll AI
                 </Btn>
                 <a href={CHAT_URL} className="btn btn-ghost btn-lg">
                   Try in your browser
@@ -79,7 +79,7 @@ export default function HowItWorks() {
             other={
               <>
                 <Btn href={CHAT_URL} className="btn-lg">
-                  Try Broll in your browser
+                  Try Broll AI in your browser
                   <ArrowRight />
                 </Btn>
                 <Link href={DOWNLOAD_CTA.href} className="btn btn-ghost btn-lg">

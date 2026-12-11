@@ -47,7 +47,7 @@ const MANUAL_BAR: [string, string, string][] = [
   ["1", "#32374D", "assemble"],
 ];
 const FLOW = [
-  { k: "BROLL", t: "Builds the story", d: "Moments, cut, captions, grade.", hot: true },
+  { k: "BROLL AI", t: "Builds the story", d: "Moments, cut, captions, grade.", hot: true },
   { k: "TIMELINE XML", t: "Hands off", d: "Premiere Pro, Resolve, Final Cut Pro." },
   { k: "YOUR EDITOR", t: "Reviews and signs off", d: "Tone, brand voice, final call." },
 ];
@@ -75,7 +75,7 @@ export default function AiVsManualPage() {
               leaves tone, brand voice and sign-off to a person.
             </p>
           </div>
-          <div className="flex flex-col gap-4" aria-label="Manual first cut takes about 8 hours; Broll's first pass about 12 minutes">
+          <div className="flex flex-col gap-4" aria-label="Manual first cut takes about 8 hours; Broll AI's first pass about 12 minutes">
             <div className="flex flex-col gap-2">
               <div className="flex justify-between font-mono text-[13px] text-soft">
                 <span>MANUAL FIRST CUT</span>
@@ -95,7 +95,7 @@ export default function AiVsManualPage() {
             </div>
             <div className="flex flex-col gap-2">
               <div className="flex justify-between font-mono text-[13px] text-red">
-                <span>BROLL FIRST PASS</span>
+                <span>BROLL AI FIRST PASS</span>
                 <span>~12m</span>
               </div>
               <div className="flex h-9">
@@ -162,13 +162,13 @@ export default function AiVsManualPage() {
           ))}
         </div>
         <div className="flex flex-wrap gap-5">
-          <ArrowLink href="/ai-video-editor-for-production-houses">Broll for production houses</ArrowLink>
+          <ArrowLink href="/ai-video-editor-for-production-houses">Broll AI for production houses</ArrowLink>
           <ArrowLink href="/ai-video-editor">The AI video editor</ArrowLink>
         </div>
       </section>
 
       <Faq eyebrow="TC 00:05 — FAQ" heading="AI editing vs. manual editing, answered." items={AI_VS_MANUAL_FAQS} />
-      <CtaBand heading="Keep the judgment. Lose the hours." secondaryLabel="Broll vs. B-roll generators" secondaryHref="/broll-vs-b-roll-generators" />
+      <CtaBand heading="Keep the judgment. Lose the hours." secondaryLabel="Broll AI vs. B-roll generators" secondaryHref="/broll-vs-b-roll-generators" />
     </PageShell>
   );
 }

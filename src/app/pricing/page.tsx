@@ -8,7 +8,7 @@ import { PRICING_FAQS } from "@/lib/faqs";
 
 const TITLE = "Pricing — Broll AI Video Editor";
 const DESCRIPTION =
-  "Broll pricing will be announced soon. The Windows desktop app is available to download today.";
+  "Broll AI pricing will be announced soon. The Windows desktop app is available to download today.";
 
 export const metadata: Metadata = {
   title: { absolute: TITLE },
@@ -65,7 +65,7 @@ export default function PricingPage() {
             Pricing is <span className="text-grad">coming soon.</span>
           </>
         }
-        lede="Pricing will be announced soon. You can download Broll today and start right away."
+        lede="Pricing will be announced soon. You can download Broll AI today and start right away."
       />
 
       <section aria-label="Plans" className="mx-auto box-border max-w-[1440px] px-6 lg:px-10 pt-0">
@@ -111,7 +111,7 @@ export default function PricingPage() {
                         Start in Chat
                       </Btn>
                       <Link href={DOWNLOAD_CTA.href} className="self-center text-sm text-soft underline underline-offset-4 hover:text-ink">
-                        or download Broll
+                        or download Broll AI
                       </Link>
                     </>
                   }
@@ -160,7 +160,7 @@ export default function PricingPage() {
               <span className="text-soft">TBD</span>
             </div>
             <div className={STATUS_ROW}>
-              <span>Broll Chat (web)</span>
+              <span>Broll AI Chat (web)</span>
               <span className="text-soft">LIVE</span>
             </div>
             <ByDevice
@@ -180,7 +180,7 @@ export default function PricingPage() {
                     Start in Chat
                   </Btn>
                   <Link href={DOWNLOAD_CTA.href} className="self-center font-sans text-sm text-soft underline underline-offset-4 hover:text-ink">
-                    or download Broll
+                    or download Broll AI
                   </Link>
                 </>
               }
@@ -200,7 +200,7 @@ export default function PricingPage() {
               The AI video editor
             </Btn>
             <Btn href="/about" variant="ghost" size="sm">
-              About Broll
+              About Broll AI
             </Btn>
           </div>
         </div>

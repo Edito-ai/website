@@ -6,7 +6,7 @@ import { CLIPS } from "@/components/v2/Shot";
 
 /**
  * Hero demo: one frame, two states. Left of the handle is what the camera
- * recorded; right is what Broll cut. Drag (or use arrow keys) to compare.
+ * recorded; right is what Broll AI cut. Drag (or use arrow keys) to compare.
  * A native range input sits on top, so touch, mouse and keyboard all work.
  * It sweeps once on load to show it is draggable, then hands over to the user.
  */
@@ -57,7 +57,7 @@ export default function HeroScrub() {
             that&apos;s when <span className="text-red">everything</span> changed
           </span>
           <span className="absolute top-3 right-3 rounded-full bg-crimson px-3 py-1 font-mono text-[11px] font-semibold text-white sm:top-4 sm:right-4 sm:text-xs">
-            BROLL CUT · 11:48
+            BROLL AI CUT · 11:48
           </span>
           <span className="absolute bottom-3 left-3 font-mono text-[10px] text-white/80 sm:bottom-4 sm:left-4 sm:text-xs">00:04:12:18</span>
         </div>
@@ -94,7 +94,7 @@ export default function HeroScrub() {
           max={100}
           step={0.5}
           value={pos}
-          aria-label="Drag to compare the raw footage with Broll's finished cut"
+          aria-label="Drag to compare the raw footage with Broll AI's finished cut"
           onChange={(e) => {
             touched.current = true;
             setPos(Number(e.target.value));
@@ -109,7 +109,7 @@ export default function HeroScrub() {
 
       <p className="relative mt-8 mb-0 flex items-center justify-center gap-3 text-center text-[14px] text-soft sm:mt-10 lg:justify-start lg:text-left">
         <span aria-hidden className="inline-block h-px w-6 bg-line-strong max-sm:hidden" />
-        Drag. Left is what you shot, right is what Broll cut.
+        Drag. Left is what you shot, right is what Broll AI cut.
       </p>
     </div>
   );

@@ -3,10 +3,10 @@
 export const SITE_URL =
   process.env.NEXT_PUBLIC_SITE_URL ?? "https://www.trybroll.com";
 
-export const SITE_NAME = "Broll";
+export const SITE_NAME = "Broll AI";
 
 /** Other names people (and answer engines) use for the product, for JSON-LD. */
-export const SITE_ALT_NAMES = ["Broll AI", "TryBroll"];
+export const SITE_ALT_NAMES = ["TryBroll"];
 
 export const SITE_TAGLINE =
   "Edit your video in minutes, not days.";

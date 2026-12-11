@@ -9,7 +9,7 @@ import { breadcrumbJsonLd, faqPageJsonLd, webPageJsonLd } from "@/lib/site";
 const PATH = "/agentic-video-editing";
 const TITLE = "Agentic Video Editing — The AI Post-Production Team | Broll AI";
 const DESCRIPTION =
-  "Agentic video editing means an AI agent makes the editorial decisions: story, multicam, B-roll, captions, copy and grade. See how Broll does it for production houses and creators.";
+  "Agentic video editing means an AI agent makes the editorial decisions: story, multicam, B-roll, captions, copy and grade. See how Broll AI does it for production houses and creators.";
 
 export const metadata: Metadata = {
   title: { absolute: TITLE },
@@ -52,10 +52,10 @@ export default function AgenticVideoEditingPage() {
         </h1>
         <p className="m-0 max-w-[680px] text-[clamp(17px,1.6vw,20px)] leading-[1.55] text-soft">
           Agentic video editing is an AI that makes the editorial calls: which moments to use, how to pace the story, where
-          the B-roll goes. Broll takes raw footage to a finished first cut for production houses and creator teams.
+          the B-roll goes. Broll AI takes raw footage to a finished first cut for production houses and creator teams.
         </p>
         <div className="flex flex-wrap gap-3">
-          <MainCtas chatLabel="Try Broll in Chat" />
+          <MainCtas chatLabel="Try Broll AI in Chat" />
         </div>
       </section>
 
@@ -97,13 +97,13 @@ export default function AgenticVideoEditingPage() {
           <div className="flex max-w-[620px] flex-col gap-3">
             <h2 className={h2}>Not a clipping tool.</h2>
             <p className="m-0 text-[17px] leading-[1.7] text-soft">
-              Clipping tools cut highlights out of a finished video. Broll starts earlier, from raw footage, and delivers the
+              Clipping tools cut highlights out of a finished video. Broll AI starts earlier, from raw footage, and delivers the
               whole edit. It still clips long videos and streams when that is the job.
             </p>
           </div>
           <div className="flex flex-col gap-2">
             <ArrowLink href="/ai-editing-vs-manual-editing">AI editing vs. manual editing</ArrowLink>
-            <ArrowLink href="/broll-vs-b-roll-generators">Broll vs. B-roll generators</ArrowLink>
+            <ArrowLink href="/broll-vs-b-roll-generators">Broll AI vs. B-roll generators</ArrowLink>
             <ArrowLink href="/ai-video-editor-for-production-houses">For production houses</ArrowLink>
           </div>
         </div>

@@ -6,7 +6,7 @@ import { SITE_DESCRIPTION, SITE_NAME, SITE_URL } from "@/lib/site";
 /**
  * /llms-full.txt: the long-form companion to /llms.txt for AI answer engines.
  * It spells out every feature, step and FAQ in plain prose so a model can quote
- * Broll accurately without crawling each page. Built from the same data as the site.
+ * Broll AI accurately without crawling each page. Built from the same data as the site.
  */
 export const dynamic = "force-static";
 

@@ -14,12 +14,12 @@ export default function BrandLockup({ icon = 28 }: { icon?: number }) {
         style={{ width: icon, height: icon, borderRadius: icon / 4 }}
       />
       <Image
-        src="/brand/broll-wordmark.png"
+        src="/brand/broll-ai-wordmark.png"
         alt=""
-        width={Math.round(wordH * 3.65)}
+        width={Math.round((wordH * 570) / 127)}
         height={wordH}
         priority
-        style={{ width: Math.round(wordH * 3.65), height: wordH }}
+        style={{ width: Math.round((wordH * 570) / 127), height: wordH }}
       />
     </span>
   );

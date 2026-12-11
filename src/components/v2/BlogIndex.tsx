@@ -29,7 +29,7 @@ export default function BlogIndex({ posts }: { posts: PostCard[] }) {
             Guides on agentic editing.
           </h1>
           <p className="m-0 text-lg leading-relaxed text-soft">
-            How AI finds moments, builds stories and finishes edits. Written by the team building Broll.
+            How AI finds moments, builds stories and finishes edits. Written by the team building Broll AI.
           </p>
         </div>
         <div role="group" aria-label="Filter by category" className="flex flex-wrap gap-2">

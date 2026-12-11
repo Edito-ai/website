@@ -44,7 +44,7 @@ export const BLOG_POSTS: BlogPost[] = [
       {
         heading: "What an agentic editor actually does",
         paragraphs: [
-          "In practice, an agentic AI video editor like Broll indexes every frame of your raw footage so it can be searched the way you'd search text, finds the moments that match the story you describe, sequences them into a timeline, and finishes the pass with captions, color grading and lip sync — before you've touched a timeline yourself.",
+          "In practice, an agentic AI video editor like Broll AI indexes every frame of your raw footage so it can be searched the way you'd search text, finds the moments that match the story you describe, sequences them into a timeline, and finishes the pass with captions, color grading and lip sync — before you've touched a timeline yourself.",
         ],
         list: [
           "Understands raw, unlogged footage — no manual pre-selection required",
@@ -109,9 +109,9 @@ export const BLOG_POSTS: BlogPost[] = [
         ],
       },
       {
-        heading: "How Broll uses it",
+        heading: "How Broll AI uses it",
         paragraphs: [
-          "Broll watches and indexes every frame of your raw footage on import, so both the agent and, eventually, you can search it like text — surfacing the best takes, finding footage that matches a specific beat in the story, and placing the right clip in the right place without manual logging.",
+          "Broll AI watches and indexes every frame of your raw footage on import, so both the agent and, eventually, you can search it like text — surfacing the best takes, finding footage that matches a specific beat in the story, and placing the right clip in the right place without manual logging.",
         ],
       },
     ],
@@ -120,7 +120,7 @@ export const BLOG_POSTS: BlogPost[] = [
     slug: "find-b-roll-with-ai",
     title: "Finding B-Roll With AI (and How It's Different From an AI Editor)",
     description:
-      "AI can help you find b-roll footage fast — but finding supplementary clips is a different job from editing a whole video. Here's the distinction, and how Broll's agentic editor relates to both.",
+      "AI can help you find b-roll footage fast — but finding supplementary clips is a different job from editing a whole video. Here's the distinction, and how Broll AI's agentic editor relates to both.",
     eyebrow: "Video Search",
     publishedAt: "2026-08-23",
     sections: [
@@ -134,13 +134,13 @@ export const BLOG_POSTS: BlogPost[] = [
       {
         heading: "Where the two overlap",
         paragraphs: [
-          "An agentic editor's footage-understanding step naturally does b-roll-finding as part of a larger pass — when Broll indexes your raw footage and builds a story, it's already surfacing the clips that match each beat, including the supplementary shots a separate b-roll tool would search for on its own. You don't need a second tool for that layer if the editor already does the whole edit.",
+          "An agentic editor's footage-understanding step naturally does b-roll-finding as part of a larger pass — when Broll AI indexes your raw footage and builds a story, it's already surfacing the clips that match each beat, including the supplementary shots a separate b-roll tool would search for on its own. You don't need a second tool for that layer if the editor already does the whole edit.",
         ],
       },
       {
         heading: "If you're searching for one and landing on the other",
         paragraphs: [
-          "This naming overlap — \"b-roll\" the footage term vs. \"Broll\" the product — is common enough that it's worth stating directly: if you're looking for a full agentic video editor and keep finding tools that only insert supplementary clips, see the full breakdown on the Broll vs. B-roll generators page.",
+          "This naming overlap — \"b-roll\" the footage term vs. \"Broll AI\" the product — is common enough that it's worth stating directly: if you're looking for a full agentic video editor and keep finding tools that only insert supplementary clips, see the full breakdown on the Broll AI vs. B-roll generators page.",
         ],
       },
     ],
@@ -169,9 +169,9 @@ export const BLOG_POSTS: BlogPost[] = [
         ],
       },
       {
-        heading: "How Broll approaches it",
+        heading: "How Broll AI approaches it",
         paragraphs: [
-          "Broll indexes every frame of your raw footage on import — objects, actions, dialogue, on-screen text — so you can search it the way you'd search a document, and the agent can find the moments it needs to build your edit without anyone logging footage by hand first.",
+          "Broll AI indexes every frame of your raw footage on import — objects, actions, dialogue, on-screen text — so you can search it the way you'd search a document, and the agent can find the moments it needs to build your edit without anyone logging footage by hand first.",
         ],
       },
     ],
@@ -201,7 +201,7 @@ export const BLOG_POSTS: BlogPost[] = [
       {
         heading: "Clip finding vs. full editing",
         paragraphs: [
-          "A clip finder answers \"where is this moment\" and stops there — you still assemble what it returns. An agentic video editor like Broll does clip finding as one step inside a larger pass: it finds the moments, sequences them into a story, and finishes the edit with captions, color and sound, so you're not doing the assembly work the clip finder left behind.",
+          "A clip finder answers \"where is this moment\" and stops there — you still assemble what it returns. An agentic video editor like Broll AI does clip finding as one step inside a larger pass: it finds the moments, sequences them into a story, and finishes the edit with captions, color and sound, so you're not doing the assembly work the clip finder left behind.",
         ],
       },
     ],
@@ -236,7 +236,7 @@ export const BLOG_POSTS: BlogPost[] = [
       {
         heading: "Why indexing happens before editing, not during",
         paragraphs: [
-          "If a system re-analyzed footage every time you searched it, search would be slow and editing would stall waiting on it. Indexing happens once, on import, so every later search — by you or by an AI agent building an edit — is instant. This is also why Broll indexes raw footage as soon as it's uploaded: the editorial work that follows, finding moments and building a story, depends on the index already being there.",
+          "If a system re-analyzed footage every time you searched it, search would be slow and editing would stall waiting on it. Indexing happens once, on import, so every later search — by you or by an AI agent building an edit — is instant. This is also why Broll AI indexes raw footage as soon as it's uploaded: the editorial work that follows, finding moments and building a story, depends on the index already being there.",
         ],
       },
     ],
@@ -264,9 +264,9 @@ export const BLOG_POSTS: BlogPost[] = [
         ],
       },
       {
-        heading: "Where this shows up in Broll",
+        heading: "Where this shows up in Broll AI",
         paragraphs: [
-          "Broll indexes footage for meaning on import, so a plain-language description is enough to find the right moment — no tagging system to maintain, and no need to remember what something was called when it was shot.",
+          "Broll AI indexes footage for meaning on import, so a plain-language description is enough to find the right moment — no tagging system to maintain, and no need to remember what something was called when it was shot.",
         ],
       },
     ],
@@ -294,9 +294,9 @@ export const BLOG_POSTS: BlogPost[] = [
         ],
       },
       {
-        heading: "How Broll handles it",
+        heading: "How Broll AI handles it",
         paragraphs: [
-          "Broll indexes both dialogue and visual content for every clip, so a search or an editorial decision can draw on either signal — or both together — without you having to know in advance which one holds the moment you need.",
+          "Broll AI indexes both dialogue and visual content for every clip, so a search or an editorial decision can draw on either signal — or both together — without you having to know in advance which one holds the moment you need.",
         ],
       },
     ],
@@ -326,7 +326,7 @@ export const BLOG_POSTS: BlogPost[] = [
       {
         heading: "Where this fits into an AI editor",
         paragraphs: [
-          "Embeddings are the mechanism, not the product — they're what sits underneath a search bar or an agent's decision-making, not something you interact with directly. When Broll indexes your raw footage, it's building this kind of representation for every frame, which is what lets both you and the editing agent find and use the right moment later.",
+          "Embeddings are the mechanism, not the product — they're what sits underneath a search bar or an agent's decision-making, not something you interact with directly. When Broll AI indexes your raw footage, it's building this kind of representation for every frame, which is what lets both you and the editing agent find and use the right moment later.",
         ],
       },
     ],
@@ -384,7 +384,7 @@ export const BLOG_POSTS: BlogPost[] = [
       {
         heading: "How this differs from a template with fill-in-the-blanks",
         paragraphs: [
-          "Some tools marketed as \"prompt-based\" are really templates with a text field attached — the structure is fixed, and the prompt only swaps in specific words or clips. Genuine prompt-based editing, the kind Broll does, doesn't start from a fixed structure: the agent decides the structure itself, based on the raw footage available and the story you described.",
+          "Some tools marketed as \"prompt-based\" are really templates with a text field attached — the structure is fixed, and the prompt only swaps in specific words or clips. Genuine prompt-based editing, the kind Broll AI does, doesn't start from a fixed structure: the agent decides the structure itself, based on the raw footage available and the story you described.",
         ],
       },
     ],
@@ -417,7 +417,7 @@ export const BLOG_POSTS: BlogPost[] = [
       {
         heading: "How this fits into a full edit, not a separate step",
         paragraphs: [
-          "Treating captions as an isolated add-on step — export video, then run it through a separate captioning tool — is where a lot of the mismatch happens, because that tool has no context on the footage beyond the audio. Broll generates captions as part of the same pass that builds the edit, with access to the full footage and story context, not just an isolated audio file.",
+          "Treating captions as an isolated add-on step — export video, then run it through a separate captioning tool — is where a lot of the mismatch happens, because that tool has no context on the footage beyond the audio. Broll AI generates captions as part of the same pass that builds the edit, with access to the full footage and story context, not just an isolated audio file.",
         ],
       },
     ],
@@ -440,7 +440,7 @@ export const BLOG_POSTS: BlogPost[] = [
       {
         heading: "What changes when an agent does the first pass",
         paragraphs: [
-          "An agentic editor removes the upstream hours specifically, because it can watch and index footage far faster than a human review pass, and it can make first-draft editorial decisions about what belongs in the story. In practice, teams using Broll take an edit that took about eight hours by hand down to around twelve minutes of the agent's time, before a human review pass.",
+          "An agentic editor removes the upstream hours specifically, because it can watch and index footage far faster than a human review pass, and it can make first-draft editorial decisions about what belongs in the story. In practice, teams using Broll AI take an edit that took about eight hours by hand down to around twelve minutes of the agent's time, before a human review pass.",
         ],
       },
       {

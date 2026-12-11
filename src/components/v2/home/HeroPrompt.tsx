@@ -12,7 +12,7 @@ const DEFAULT_EXAMPLES = [
 ];
 
 /**
- * Hero prompt box: shows what you can ask Broll for, one example every 3s, with
+ * Hero prompt box: shows what you can ask Broll AI for, one example every 3s, with
  * the Chat button where a send button would be.
  */
 export default function HeroPrompt({ examples: EXAMPLES = DEFAULT_EXAMPLES }: { examples?: string[] }) {
@@ -46,7 +46,7 @@ export default function HeroPrompt({ examples: EXAMPLES = DEFAULT_EXAMPLES }: { 
       </div>
       <span className="font-mono text-xs text-muted">Windows 64-bit · DaVinci Resolve plugin · Mac app coming soon</span>
       <Link href={DOWNLOAD_CTA.href} className="text-sm text-soft underline underline-offset-4 transition-colors hover:text-ink">
-        or download Broll
+        or download Broll AI
       </Link>
       <div aria-hidden className="flex justify-center gap-1.5 max-sm:hidden">
         {EXAMPLES.map((_, n) => (

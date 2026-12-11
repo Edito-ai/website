@@ -60,7 +60,7 @@ function FilmIcon() {
 }
 
 /**
- * Hero switch between Broll's two jobs — clipping long videos and editing raw
+ * Hero switch between Broll AI's two jobs — clipping long videos and editing raw
  * footage. Auto-advances so a first-time visitor sees both, and stops as soon
  * as they pick a tab or touch the prompt.
  */
@@ -83,7 +83,7 @@ export default function HeroModes({ children }: { children?: React.ReactNode }) 
       <div
         data-reveal
         role="tablist"
-        aria-label="What Broll does"
+        aria-label="What Broll AI does"
         className="grid w-full max-sm:hidden max-w-[560px] grid-cols-2 gap-1.5 rounded-[18px] border border-line bg-surface/80 p-1.5 backdrop-blur"
       >
         {[...MODES].reverse().map((m) => {

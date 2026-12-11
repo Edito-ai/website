@@ -8,7 +8,7 @@ import { COMPARISON_FAQS } from "@/lib/faqs";
 
 const TITLE = "Broll AI vs. B-Roll Generators: The Difference";
 const DESCRIPTION =
-  "Broll is an agentic AI video editor, not a B-roll generator. See how a full raw-footage-to-finished-video editor differs from tools that just add supplementary clips.";
+  "Broll AI is an agentic AI video editor, not a B-roll generator. See how a full raw-footage-to-finished-video editor differs from tools that just add supplementary clips.";
 
 export const metadata: Metadata = {
   title: { absolute: TITLE },
@@ -26,7 +26,7 @@ const structuredData = {
   "@context": "https://schema.org",
   "@graph": [
     webPageJsonLd({ path: "/broll-vs-b-roll-generators", name: TITLE, description: DESCRIPTION }),
-    breadcrumbJsonLd("Broll vs. B-Roll Generators", "/broll-vs-b-roll-generators"),
+    breadcrumbJsonLd("Broll AI vs. B-Roll Generators", "/broll-vs-b-roll-generators"),
     faqPageJsonLd(COMPARISON_FAQS, "/broll-vs-b-roll-generators"),
   ],
 };
@@ -47,7 +47,7 @@ export default function BrollVsGeneratorsPage() {
         eyebrow="COMPARE"
         title={
           <>
-            Broll is{" "}
+            Broll AI is{" "}
             <span className="text-muted line-through decoration-red decoration-[6px]">not</span> a B-roll generator.
           </>
         }
@@ -66,7 +66,7 @@ export default function BrollVsGeneratorsPage() {
           <span className="mono-label">your cut + one inserted clip</span>
         </div>
         <div className="flex flex-col gap-4 rounded-3xl border-[1.5px] border-red bg-surface p-9">
-          <span className="font-mono text-xs text-red">BROLL</span>
+          <span className="font-mono text-xs text-red">BROLL AI</span>
           <span className="text-[26px] font-semibold tracking-[-0.02em]">The full editor, from raw footage to finished video.</span>
           <div aria-hidden className="mt-2 flex flex-col gap-1">
             <div className="flex h-3.5 gap-1">
@@ -97,7 +97,7 @@ export default function BrollVsGeneratorsPage() {
                 <tr className="bg-surface">
                   <th scope="col" className="px-6 py-[18px] text-left font-mono text-xs font-medium text-muted">DIMENSION</th>
                   <th scope="col" className="px-6 py-[18px] text-left font-mono text-xs font-medium text-muted">B-ROLL GENERATORS</th>
-                  <th scope="col" className="px-6 py-[18px] text-left font-mono text-xs font-medium text-red">BROLL</th>
+                  <th scope="col" className="px-6 py-[18px] text-left font-mono text-xs font-medium text-red">BROLL AI</th>
                 </tr>
               </thead>
               <tbody>
@@ -124,17 +124,17 @@ export default function BrollVsGeneratorsPage() {
         <div className="flex flex-[2_1_480px] flex-col gap-[18px]">
           <p className="m-0 text-[17px] leading-[1.75] text-soft">
             &quot;B-roll&quot; is a film term for supplementary footage, and several tools use it as the name for that one
-            feature. Broll is a full editor whose name only sounds similar, which is why people sometimes land on the wrong
+            feature. Broll AI is a full editor whose name only sounds similar, which is why people sometimes land on the wrong
             tool.
           </p>
           <div className="flex flex-wrap gap-5">
-            <ArrowLink href="/about">About Broll</ArrowLink>
+            <ArrowLink href="/about">About Broll AI</ArrowLink>
             <ArrowLink href="/ai-video-editor">How the editor works</ArrowLink>
           </div>
         </div>
       </section>
 
-      <Faq eyebrow="TC 00:03 — FAQ" heading="Broll vs. B-roll generators, answered." items={COMPARISON_FAQS} />
+      <Faq eyebrow="TC 00:03 — FAQ" heading="Broll AI vs. B-roll generators, answered." items={COMPARISON_FAQS} />
       <CtaBand
         heading="Skip the generator. Get the whole edit."
         secondaryLabel="AI vs. manual editing"

@@ -4,13 +4,13 @@ import { breadcrumbJsonLd } from "@/lib/site";
 
 export const metadata: Metadata = {
   title: "Privacy Policy",
-  description: "How Broll collects, uses, and protects your information.",
+  description: "How Broll AI collects, uses, and protects your information.",
   alternates: {
     canonical: "/privacy",
   },
   openGraph: {
     title: "Privacy Policy — Broll AI",
-    description: "How Broll collects, uses, and protects your information.",
+    description: "How Broll AI collects, uses, and protects your information.",
     url: "/privacy",
     images: ["/opengraph-image.png"],
   },
@@ -33,9 +33,9 @@ export default function PrivacyPage() {
     >
       <LegalSection title="Overview">
         <p>
-          Broll is an agentic video editing service for production houses and
+          Broll AI is an agentic video editing service for production houses and
           creators. This policy explains what information we collect through
-          this website and the Broll service, how we use it, and the choices
+          this website and the Broll AI service, how we use it, and the choices
           you have. We collect as little as we can, and we never sell your
           data.
         </p>
@@ -49,7 +49,7 @@ export default function PrivacyPage() {
           you heard about us.
         </p>
         <p>
-          <strong>Your footage.</strong> If you use the Broll service, we
+          <strong>Your footage.</strong> If you use the Broll AI service, we
           process the video files and related material you upload solely to
           edit and deliver your videos. Your footage stays yours.
         </p>
@@ -63,7 +63,7 @@ export default function PrivacyPage() {
       <LegalSection title="How we use your information">
         <ul>
           <li>To respond to your early-access request and send you your access link.</li>
-          <li>To provide, operate, and improve the Broll service.</li>
+          <li>To provide, operate, and improve the Broll AI service.</li>
           <li>To communicate with you about your account and our services.</li>
           <li>To keep the website and service secure and prevent abuse.</li>
         </ul>

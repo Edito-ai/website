@@ -6,7 +6,7 @@ import { BLOG_POSTS, readingMinutes } from "@/lib/blogPosts";
 
 const TITLE = "AI Video Editor Blog: Guides on AI Video Editing | Broll AI";
 const DESCRIPTION =
-  "Guides on agentic AI video editing, video search and production workflows — from the team building Broll.";
+  "Guides on agentic AI video editing, video search and production workflows — from the team building Broll AI.";
 
 export const metadata: Metadata = {
   title: { absolute: TITLE },

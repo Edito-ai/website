@@ -15,7 +15,7 @@ export default function ProductTabs() {
       <div
         role="tablist"
         data-reveal
-        aria-label="Broll products"
+        aria-label="Broll AI products"
         className="flex max-w-full flex-nowrap justify-start gap-1.5 overflow-x-auto rounded-[20px] border border-line bg-surface p-1.5 [scrollbar-width:none] sm:flex-wrap sm:justify-center"
       >
         {PRODUCTS.map((p) => {

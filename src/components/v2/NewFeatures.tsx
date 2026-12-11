@@ -29,7 +29,7 @@ function Phone({ file, src, pos, children, hot }: { file: string; src: string; p
   );
 }
 
-export default function NewFeatures({ eyebrow = "NEW IN BROLL" }: { eyebrow?: string }) {
+export default function NewFeatures({ eyebrow = "NEW IN BROLL AI" }: { eyebrow?: string }) {
   return (
     <section id="new" aria-labelledby="new-title" className="w-full scroll-mt-20 bg-bg">
       <div className="mx-auto box-border flex max-w-[1440px] flex-col gap-12 px-6 lg:px-10 pt-20 pb-24 md:pt-24 md:pb-28">
@@ -97,7 +97,7 @@ export default function NewFeatures({ eyebrow = "NEW IN BROLL" }: { eyebrow?: st
               Paste a link. Get the clips.
             </h3>
             <p className="m-hide m-0 text-base leading-[1.7] text-soft">
-              Drop in a YouTube video or a long stream. Broll watches the whole thing, finds the moments worth posting,
+              Drop in a YouTube video or a long stream. Broll AI watches the whole thing, finds the moments worth posting,
               and cuts them into captioned short clips for Shorts, Reels and TikTok.
             </p>
             <ul className="mt-1 mb-0 flex list-none flex-col gap-3 p-0">
@@ -127,7 +127,7 @@ export default function NewFeatures({ eyebrow = "NEW IN BROLL" }: { eyebrow?: st
               Show it a video you love. Get the same edit.
             </h3>
             <p className="m-hide m-0 text-base leading-[1.7] text-soft">
-              Give Broll a reference, like your best-performing reel or a format you want to repeat. It picks up the
+              Give Broll AI a reference, like your best-performing reel or a format you want to repeat. It picks up the
               pacing, caption style, layout and look, then cuts your new footage to the same template.
             </p>
             <ol className="mt-1 mb-0 flex list-none flex-col gap-3 p-0">

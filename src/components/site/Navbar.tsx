@@ -69,7 +69,7 @@ export default function Navbar() {
           scrolled ? "py-2" : "py-3",
         )}
       >
-        <Link href="/" aria-label="Broll home" className="flex min-h-11 items-center justify-self-start">
+        <Link href="/" aria-label="Broll AI home" className="flex min-h-11 items-center justify-self-start">
           <BrandLockup />
         </Link>
 
@@ -108,7 +108,7 @@ export default function Navbar() {
             }
             other={
               <a href={CHAT_URL} className="btn btn-primary btn-sm min-h-10 gap-1.5 px-3 text-sm shadow-[0_0_0_4px_rgba(190,30,52,0.18),0_10px_30px_-8px_rgba(190,30,52,0.85)] sm:min-h-11 sm:gap-2 sm:px-[22px] sm:text-[15px]">
-                Try Broll
+                Try Broll AI
               </a>
             }
           />
@@ -155,7 +155,7 @@ export default function Navbar() {
                   </a>
                   <Link href="/download" onClick={() => setOpen(false)} className="btn btn-primary mt-4 gap-2">
                     <DownloadIcon />
-                    Download Broll
+                    Download Broll AI
                   </Link>
                 </>
               }

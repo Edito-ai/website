@@ -48,7 +48,7 @@ const bubbleMe = "self-end max-w-[92%] rounded-[10px_10px_3px_10px] bg-[#1E2132]
 const bubbleAi = "max-w-[92%] rounded-[10px_10px_10px_3px] border border-line px-[9px] py-[7px] text-[11px] leading-[1.4] text-ink-2";
 const inputBar = "mt-auto flex items-center gap-1.5 rounded-lg border border-line px-2 py-1.5 text-[10px] text-muted";
 
-/** Decorative app window for each Broll surface (Chat, Windows, Mac, Resolve). */
+/** Decorative app window for each Broll AI surface (Chat, Windows, Mac, Resolve). */
 export default function ProductMock({ kind }: { kind: MockKind }) {
   const c = COPY[kind];
   const isApp = kind === "windows" || kind === "mac";
@@ -59,13 +59,13 @@ export default function ProductMock({ kind }: { kind: MockKind }) {
           <span className="size-[11px] rounded-full bg-[#FF5F57]" />
           <span className="size-[11px] rounded-full bg-[#FEBC2E]" />
           <span className="size-[11px] rounded-full bg-[#28C840]" />
-          <span className="absolute left-1/2 -translate-x-1/2 text-xs whitespace-nowrap text-soft">Broll — podcast_ep42</span>
+          <span className="absolute left-1/2 -translate-x-1/2 text-xs whitespace-nowrap text-soft">Broll AI — podcast_ep42</span>
         </div>
       )}
       {kind === "windows" && (
         <div className="flex h-[38px] items-center border-b border-line bg-[#161824] pl-3.5">
           <Icon />
-          <span className="ml-2.5 truncate text-xs text-soft">Broll — interview_day2</span>
+          <span className="ml-2.5 truncate text-xs text-soft">Broll AI — interview_day2</span>
           <span className="ml-auto flex h-full">
             {["M0 5h10", "box", "M0 0l10 10M10 0L0 10"].map((d) => (
               <span key={d} className="flex w-11 items-center justify-center">
@@ -85,7 +85,7 @@ export default function ProductMock({ kind }: { kind: MockKind }) {
         <div className="flex h-[38px] items-center gap-3 border-b border-[#2E2E31] bg-[#1E1E20] px-3.5">
           <span className="text-xs whitespace-nowrap text-[#B4B4B8]">DaVinci Resolve Studio</span>
           <span className="truncate text-xs text-[#8E8E93]">· brand_film_v3</span>
-          <span className="ml-auto rounded-md bg-crimson px-2 py-1 font-mono text-[11px] whitespace-nowrap text-white">Broll plugin</span>
+          <span className="ml-auto rounded-md bg-crimson px-2 py-1 font-mono text-[11px] whitespace-nowrap text-white">Broll AI plugin</span>
         </div>
       )}
       {kind === "chat" && (
@@ -158,10 +158,10 @@ export default function ProductMock({ kind }: { kind: MockKind }) {
             </div>
           </div>
           <div className="box-border flex min-w-0 flex-[0_0_29%] flex-col gap-2 overflow-hidden border-l border-line bg-[#0C0D15] p-3">
-            <span className="font-mono text-[10px] text-muted">BROLL AGENT</span>
+            <span className="font-mono text-[10px] text-muted">BROLL AI AGENT</span>
             <div className={bubbleMe}>{c.ask}</div>
             <div className={bubbleAi}>
-              <span className="font-semibold text-red">Broll · </span>
+              <span className="font-semibold text-red">Broll AI · </span>
               {c.reply}
             </div>
             <div className={inputBar}>
@@ -177,7 +177,7 @@ export default function ProductMock({ kind }: { kind: MockKind }) {
           <div className="box-border flex min-w-0 flex-[0_0_19%] flex-col gap-1.5 overflow-hidden border-r border-line px-2.5 py-3">
             <div className="mb-1.5 flex items-center gap-1.5">
               <Icon size={16} />
-              <span className="text-[11px] font-semibold">Broll</span>
+              <span className="text-[11px] font-semibold">Broll AI</span>
             </div>
             <span className="truncate rounded-md bg-crimson px-2 py-1.5 text-[10px] text-white">+ New edit</span>
             <span className="mt-1.5 font-mono text-[9px] text-muted">RECENT</span>
@@ -195,7 +195,7 @@ export default function ProductMock({ kind }: { kind: MockKind }) {
             </div>
             <div className="flex max-w-[82%] flex-col gap-2">
               <span className="text-[11px] leading-[1.4] text-ink-2">
-                <span className="font-semibold text-red">Broll · </span>
+                <span className="font-semibold text-red">Broll AI · </span>
                 {c.reply}
               </span>
               <div className="flex items-stretch gap-2.5 rounded-[10px] border border-line bg-surface p-2">
@@ -246,12 +246,12 @@ export default function ProductMock({ kind }: { kind: MockKind }) {
           <div className="box-border flex min-w-0 flex-[0_0_31%] flex-col gap-2 overflow-hidden border-l-2 border-crimson bg-surface-2 p-3">
             <div className="flex items-center gap-1.5">
               <Icon />
-              <span className="text-xs font-semibold">Broll</span>
+              <span className="text-xs font-semibold">Broll AI</span>
               <span className="ml-auto font-mono text-[9px] text-muted">PANEL</span>
             </div>
             <div className={bubbleMe}>{c.ask}</div>
             <div className={bubbleAi}>
-              <span className="font-semibold text-red">Broll · </span>
+              <span className="font-semibold text-red">Broll AI · </span>
               {c.reply}
             </div>
             <div className="flex gap-1.5 text-[10px]">
@@ -259,7 +259,7 @@ export default function ProductMock({ kind }: { kind: MockKind }) {
               <span className="rounded-md border border-line-strong px-2 py-[5px] text-ink-2">Undo</span>
             </div>
             <div className={inputBar}>
-              <span className="min-w-0 flex-1 truncate">Ask Broll…</span>
+              <span className="min-w-0 flex-1 truncate">Ask Broll AI…</span>
               <span className="size-[18px] shrink-0 rounded-[5px] bg-crimson" />
             </div>
           </div>

@@ -31,7 +31,7 @@ const tracked = (items: Omit<Installer, "href">[]): Installer[] => items.map((i)
 export const APP_INSTALLERS: Installer[] = tracked([
   {
     id: "windows",
-    name: "Broll for Windows",
+    name: "Broll AI for Windows",
     label: "Download for Windows",
     file: `${WINDOWS_RELEASE}/Broll-1.0.8-win-x64.exe`,
     version: "1.0.8",
@@ -42,7 +42,7 @@ export const APP_INSTALLERS: Installer[] = tracked([
   {
     id: "mac",
     comingSoon: true,
-    name: "Broll for Mac",
+    name: "Broll AI for Mac",
     label: "Download for Mac",
     file: `${MAC_RELEASE}/Broll-1.0.2-mac-arm64.dmg`,
     version: "1.0.2",

@@ -95,7 +95,7 @@ export default async function BlogPostPage({
               year: "numeric",
               timeZone: "UTC",
             })}{" "}
-            · {readingMinutes(post)} min read · Broll team
+            · {readingMinutes(post)} min read · Broll AI team
           </span>
         </header>
         <div className="flex max-w-[760px] flex-col gap-12 py-14">

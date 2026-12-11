@@ -5,8 +5,8 @@ import { cn } from "@/lib/utils";
 export const CHAT_URL = "https://chat.trybroll.com";
 
 /** The two calls to action. Both are always offered; which one leads depends on the device (ByDevice). */
-export const DOWNLOAD_CTA = { href: "/download", label: "Download Broll" };
-export const CHAT_CTA = { href: CHAT_URL, label: "Chat with Broll" };
+export const DOWNLOAD_CTA = { href: "/download", label: "Download Broll AI" };
+export const CHAT_CTA = { href: CHAT_URL, label: "Chat with Broll AI" };
 
 /**
  * `windows` shows on a Windows computer, which can run the desktop app: Download leads there. `other` shows everywhere else

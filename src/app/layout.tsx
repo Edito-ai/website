@@ -33,9 +33,9 @@ const instrumentSerif = Instrument_Serif({
 });
 
 // Link-preview copy (WhatsApp, X, LinkedIn). Search results use `title` and `description` below.
-const SHARE_TITLE = "Broll — Edit your video in minutes, not days";
+const SHARE_TITLE = "Broll AI — Edit your video in minutes, not days";
 const SHARE_DESCRIPTION =
-  "Raw footage in, finished edit out. Broll's AI agent handles the story cut, multicam, B-roll, captions and grade for production houses and creators.";
+  "Raw footage in, finished edit out. Broll AI's AI agent handles the story cut, multicam, B-roll, captions and grade for production houses and creators.";
 
 export const metadata: Metadata = {
   metadataBase: new URL(SITE_URL),

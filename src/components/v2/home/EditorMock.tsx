@@ -3,7 +3,7 @@ import type { CSSProperties, ReactNode } from "react";
 import { CLIPS } from "@/components/v2/Shot";
 
 /**
- * The hero's Broll window: agent chat + found moments on the left, viewer
+ * The hero's Broll AI window: agent chat + found moments on the left, viewer
  * and a real-looking multi-track timeline on the right. Purely decorative.
  */
 
@@ -202,7 +202,7 @@ export default function EditorMock() {
             </div>
 
             <div className="mt-auto hidden items-center gap-2.5 rounded-xl border border-line px-3 py-2.5 text-sm text-muted sm:flex">
-              <span className="flex-1">Ask Broll to change the edit…</span>
+              <span className="flex-1">Ask Broll AI to change the edit…</span>
               <span className="inline-flex size-[30px] items-center justify-center rounded-lg bg-crimson">
                 <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="#fff" strokeWidth="2.5" strokeLinecap="round" strokeLinejoin="round">
                   <path d="M12 19V5M5 12l7-7 7 7" />

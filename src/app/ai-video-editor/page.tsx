@@ -58,10 +58,10 @@ export default function AiVideoEditorPage() {
             An AI video editor built to <span className="text-red">understand raw footage.</span>
           </h1>
           <p className="m-0 max-w-[560px] text-[19px] leading-[1.55] text-soft">
-            Broll analyzes unedited footage, finds the moments that matter and assembles the edit, like a human editor would.
+            Broll AI analyzes unedited footage, finds the moments that matter and assembles the edit, like a human editor would.
           </p>
           <div className="flex flex-wrap gap-3">
-            <MainCtas chatLabel="Try Broll in Chat" />
+            <MainCtas chatLabel="Try Broll AI in Chat" />
             <Btn href="/#film" variant="ghost">
               <PlayIcon />
               Watch the teaser
@@ -102,16 +102,16 @@ export default function AiVideoEditorPage() {
           <article className="flex max-w-[760px] min-w-0 flex-[999_1_560px] flex-col gap-[72px]">
             <div id="how" className="flex scroll-mt-24 flex-col gap-[18px]">
               <span className="eyebrow">TC 00:01</span>
-              <h2 className={h2}>How Broll&apos;s AI video editor works</h2>
+              <h2 className={h2}>How Broll AI&apos;s AI video editor works</h2>
               <p className={p}>
-                Upload raw footage and describe the edit you want. Broll indexes the footage so it can be searched like text,
+                Upload raw footage and describe the edit you want. Broll AI indexes the footage so it can be searched like text,
                 picks the moments that match, cuts the timeline, and handles captions, color grading and lip sync.
               </p>
               <p className={p}>
                 The output is a publish-ready video, or a timeline XML for Premiere Pro, DaVinci Resolve or Final Cut Pro.
               </p>
               <p className={p}>
-                Two shortcuts: share a <span className="font-medium text-ink">reference video</span> and Broll cuts your
+                Two shortcuts: share a <span className="font-medium text-ink">reference video</span> and Broll AI cuts your
                 footage to the same template, or paste a <span className="font-medium text-ink">YouTube link</span> and get
                 the best moments back as short clips.
               </p>
@@ -153,10 +153,10 @@ export default function AiVideoEditorPage() {
             <div id="teams" className="flex scroll-mt-24 flex-col gap-[18px]">
               <span className="eyebrow">TC 00:04</span>
               <h2 className={h2}>Built for professional video teams</h2>
-              <p className={p}>Multiple cameras, long shoots and tight deadlines are where Broll is built to work.</p>
+              <p className={p}>Multiple cameras, long shoots and tight deadlines are where Broll AI is built to work.</p>
               <div className="flex flex-wrap gap-5">
                 <ArrowLink href="/ai-video-editor-for-production-houses">AI video editor for production houses</ArrowLink>
-                <ArrowLink href="/about">About Broll</ArrowLink>
+                <ArrowLink href="/about">About Broll AI</ArrowLink>
               </div>
             </div>
           </article>

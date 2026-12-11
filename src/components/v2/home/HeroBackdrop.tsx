@@ -10,7 +10,7 @@ import { CLIPS } from "@/components/v2/Shot";
  * headline readable. Hidden on phones (they get HeroFan instead).
  */
 
-// Landscape long-form frames and vertical shorts side by side: Broll edits every format.
+// Landscape long-form frames and vertical shorts side by side: Broll AI edits every format.
 const CARDS = [
   { src: CLIPS.set, x: -600, y: 20, r: -12, s: 0.8, o: 0.6, d: 0.35, delay: -1, wide: true, tag: "16:9" },
   { src: CLIPS.podcast, x: -300, y: 0, r: -7, s: 0.9, o: 0.85, d: 0.6, delay: -3, tag: "9:16" },

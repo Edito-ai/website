@@ -9,7 +9,7 @@ const COLUMNS = [
     links: [
       { label: "Overview", href: "/product" },
       { label: "Downloads", href: "/download" },
-      { label: "Broll Chat · Live", href: CHAT_URL },
+      { label: "Broll AI Chat · Live", href: CHAT_URL },
       { label: "Windows app · Live", href: "/product#windows" },
       { label: "Mac app · Soon", href: "/product#mac" },
       { label: "Resolve plugin · Live", href: "/product#resolve" },
@@ -34,7 +34,7 @@ const COLUMNS = [
   {
     title: "COMPARE",
     links: [
-      { label: "Broll vs. B-Roll Generators", href: "/broll-vs-b-roll-generators" },
+      { label: "Broll AI vs. B-Roll Generators", href: "/broll-vs-b-roll-generators" },
       { label: "AI vs. Manual Editing", href: "/ai-editing-vs-manual-editing" },
       { label: "Blog", href: "/blog" },
     ],
@@ -58,7 +58,7 @@ export default function Footer() {
       <div className="mx-auto box-border flex max-w-[1440px] flex-col gap-12 px-6 lg:px-10 pt-16 pb-8">
         <div className="flex flex-wrap gap-12">
           <div className="flex flex-[2_1_280px] flex-col gap-4">
-            <Link href="/" aria-label="Broll home" className="flex min-h-11 items-center">
+            <Link href="/" aria-label="Broll AI home" className="flex min-h-11 items-center">
               <BrandLockup />
             </Link>
             <p className="m-0 max-w-[300px] text-[15px] leading-relaxed text-soft">
@@ -86,15 +86,15 @@ export default function Footer() {
           ))}
         </div>
         <Image
-          src="/brand/broll-wordmark.png"
+          src="/brand/broll-ai-wordmark.png"
           alt=""
           aria-hidden
-          width={1473}
-          height={406}
+          width={570}
+          height={127}
           className="block h-auto w-full opacity-[0.07]"
         />
         <div className="flex flex-wrap justify-between gap-3 border-t border-line-2 pt-5 text-[13px] text-muted">
-          <span>© {new Date().getFullYear()} Broll. All rights reserved.</span>
+          <span>© {new Date().getFullYear()} Broll AI. All rights reserved.</span>
           <span className="font-mono">trybroll.com</span>
         </div>
       </div>

@@ -6,7 +6,7 @@ import { breadcrumbJsonLd, webPageJsonLd } from "@/lib/site";
 
 const TITLE = "Download Broll AI — AI Video Editor for Windows & Resolve";
 const DESCRIPTION =
-  "Download Broll for Windows, or the DaVinci Resolve Studio plugin for Mac and Windows. The Mac desktop app is coming soon.";
+  "Download Broll AI for Windows, or the DaVinci Resolve Studio plugin for Mac and Windows. The Mac desktop app is coming soon.";
 
 export const metadata: Metadata = {
   title: { absolute: TITLE },
@@ -59,7 +59,7 @@ function InstallerCard({ item }: { item: Installer }) {
               <ArrowRight />
             </a>
           </div>
-          <p className="m-0 mt-auto text-sm leading-relaxed text-soft">Until then, Broll Chat runs in the browser on your Mac.</p>
+          <p className="m-0 mt-auto text-sm leading-relaxed text-soft">Until then, Broll AI Chat runs in the browser on your Mac.</p>
         </>
       ) : (
         <>
@@ -82,7 +82,7 @@ export default function DownloadPage() {
         <div className="flex max-w-[720px] flex-col gap-3.5">
           <span className="eyebrow">DOWNLOADS</span>
           <h1 className="h-section">
-            Download <span className="text-red">Broll.</span>
+            Download <span className="text-red">Broll AI.</span>
           </h1>
           <p className="m-0 text-[17px] leading-relaxed text-soft md:text-lg">
             Every installer in one place. Pick your platform and the download starts.
@@ -95,7 +95,7 @@ export default function DownloadPage() {
             <div className="flex flex-col gap-3 rounded-[20px] border border-crimson bg-surface-2 p-6 md:p-8">
               <h2 className="m-0 text-[22px] font-semibold tracking-[-0.02em]">On a phone or a Mac? Use Chat.</h2>
               <p className="m-0 text-[15px] text-soft">
-                Broll Chat runs in your browser, with nothing to install. The desktop app below is for Windows.
+                Broll AI Chat runs in your browser, with nothing to install. The desktop app below is for Windows.
               </p>
               <a href={CHAT_URL} className="btn btn-primary min-h-12 self-stretch text-[15px] sm:self-start">
                 Start in Chat
@@ -121,7 +121,7 @@ export default function DownloadPage() {
         <div className="flex flex-wrap items-center justify-between gap-5 rounded-[20px] border border-wine-line bg-surface-2 p-6 md:p-8">
           <div className="flex flex-col gap-1.5">
             <h2 className="m-0 text-[22px] font-semibold tracking-[-0.02em]">Nothing to install?</h2>
-            <p className="m-0 text-[15px] text-soft">Broll Chat runs the full agent in your browser.</p>
+            <p className="m-0 text-[15px] text-soft">Broll AI Chat runs the full agent in your browser.</p>
           </div>
           <a href={CHAT_URL} className="btn btn-ghost min-h-12 text-[15px]">
             Open Chat

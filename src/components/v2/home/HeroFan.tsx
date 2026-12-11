@@ -10,7 +10,7 @@ import { ArrowRight, ByDevice, CHAT_URL, DOWNLOAD_CTA, DownloadIcon } from "@/co
  */
 
 // One landscape long-form frame in the middle, two vertical shorts either side:
-// Broll cuts every format, not only 9:16.
+// Broll AI cuts every format, not only 9:16.
 const FAN = [
   { src: CLIPS.podcast, cap: <>he <span className="text-red">did it</span></>, tag: "9:16", cls: "fan-l", wide: false, x: -118 },
   { src: CLIPS.creator, cap: <><span className="text-red">listen</span></>, tag: "9:16", cls: "fan-r", wide: false, x: 118 },
@@ -69,7 +69,7 @@ export default function HeroFan() {
           other={
             <>
               <a href={CHAT_URL} className="btn btn-primary btn-lg w-full gap-2">
-                Try Broll in your browser
+                Try Broll AI in your browser
                 <ArrowRight />
               </a>
               <Link href={DOWNLOAD_CTA.href} className="btn btn-ghost w-full gap-2">

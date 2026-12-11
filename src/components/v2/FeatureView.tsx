@@ -118,7 +118,7 @@ export default function FeatureView({ f, path }: { f: Feature; path: string }) {
       faqPageJsonLd(f.faqs, path),
       {
         "@type": "HowTo",
-        name: `How to use ${f.keyword} in Broll`,
+        name: `How to use ${f.keyword} in Broll AI`,
         step: f.steps.map((st) => ({ "@type": "HowToStep", name: st.title, text: st.body })),
       },
     ],
@@ -134,7 +134,7 @@ export default function FeatureView({ f, path }: { f: Feature; path: string }) {
           </h1>
           <p className="m-0 max-w-[560px] text-[clamp(17px,1.5vw,19px)] leading-[1.55] text-soft">{f.lede}</p>
           <div className="flex flex-wrap gap-3">
-            <MainCtas chatLabel="Try Broll in Chat" />
+            <MainCtas chatLabel="Try Broll AI in Chat" />
           </div>
         </div>
         <div aria-hidden className="flex-[1_1_380px] rounded-3xl border border-line bg-surface p-5 sm:p-7">
