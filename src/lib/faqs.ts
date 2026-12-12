@@ -18,8 +18,8 @@ export const FAQS: Faq[] = [
   { q: "Which editors can I export to?", a: "A finished MP4, or a timeline XML that opens in Premiere Pro, DaVinci Resolve and Final Cut Pro." },
   { q: "Does it do captions and lip sync?", a: "Yes. Styled auto-captions that stay synced as the edit changes, and AI lip sync for dubbing into other languages. Broll AI is multilingual: it captions your videos in every language." },
   { q: "Who is Broll AI for?", a: "Production houses, creator teams, podcasts, real estate, and brands and agencies shipping video every week." },
-  { q: "How do I get started?", a: "Download Broll AI for Windows from trybroll.com/download, then sign in with your email. You can also use Chat at chat.trybroll.com in your browser." },
-  { q: "Which platforms does Broll AI run on?", a: "There is a desktop app for Windows (64-bit) and a DaVinci Resolve plugin for Mac and Windows. The Mac desktop app is coming soon. Broll AI Chat is also live on the web." },
+  { q: "How do I get started?", a: "Download Broll AI for Windows or Mac from trybroll.com/download, then sign in with your email. You can also use Chat at chat.trybroll.com in your browser." },
+  { q: "Which platforms does Broll AI run on?", a: "There are desktop apps for Windows (64-bit) and Mac (Apple Silicon and Intel), and a DaVinci Resolve plugin for Mac and Windows. Broll AI Chat is also live on the web." },
   { q: "How is Broll AI different from B-roll generators?", a: "B-roll generators add supplementary clips to an edit you already made. Broll AI is the editor itself, starting from raw footage." },
   { q: "How much does Broll AI cost?", a: "Pricing will be announced soon." },
 ];
@@ -33,15 +33,15 @@ export const PRODUCT_FAQS: Faq[] = [
   { q: "Can AI edit raw, unorganized footage?", a: "Yes. Broll AI needs no manual logging or pre-selection of clips." },
   { q: "How is this different from auto-captioners or template editors?", a: "Those handle one step. Broll AI also finds the moments and builds the story." },
   { q: "Does it export to Premiere Pro, DaVinci Resolve or Final Cut?", a: "Yes, via standard timeline XML." },
-  { q: "Which platforms does Broll AI run on?", a: "There is a desktop app for Windows (64-bit) and a DaVinci Resolve plugin for Mac and Windows. The Mac desktop app is coming soon. Broll AI Chat is also live on the web." },
+  { q: "Which platforms does Broll AI run on?", a: "There are desktop apps for Windows (64-bit) and Mac (Apple Silicon and Intel), and a DaVinci Resolve plugin for Mac and Windows. Broll AI Chat is also live on the web." },
 ];
 
 export const PRICING_FAQS: Faq[] = [
   { q: "How much will Broll AI cost?", a: "Pricing is still being finalized and will be announced soon." },
-  { q: "Can I use Broll AI before pricing is announced?", a: "Yes. Download Broll AI for Windows, or use Chat at chat.trybroll.com, and start right away." },
+  { q: "Can I use Broll AI before pricing is announced?", a: "Yes. Download Broll AI for Windows or Mac, or use Chat at chat.trybroll.com, and start right away." },
   { q: "Will there be plans for different kinds of teams?", a: "We are planning options for creator teams, production houses and agencies. Details are TBD." },
   { q: "Will it be a subscription or usage-based?", a: "TBD. We will share the details when pricing is announced." },
-  { q: "Are the Windows, Mac and Resolve apps available?", a: "The Windows app and the Resolve plugin can be downloaded from the product page. The Mac desktop app is coming soon." },
+  { q: "Are the Windows, Mac and Resolve apps available?", a: "Yes. You can download all three from the product page. The Mac app runs on Apple Silicon and Intel Macs with macOS 12 or later." },
 ];
 
 export const ABOUT_FAQS: Faq[] = [

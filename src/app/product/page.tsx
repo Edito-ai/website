@@ -51,14 +51,15 @@ const LINEUP: {
     id: "windows", n: "01", platform: "WINDOWS APP", name: "Broll AI for Windows", live: true,
     desc: "Broll AI as a desktop app for Windows. Point it at your footage, describe the edit, and review the first cut on your PC.",
     specs: [["RUNS ON", "Windows"], ["FOOTAGE", "Local drives"], ["OUTPUT", "MP4 or timeline XML"]],
-    req: "Version 1.0.10 · Windows 64-bit · 360 MB",
+    req: "Version 1.0.11 · Windows 64-bit · 355 MB",
     downloads: [APP_INSTALLERS[0]],
   },
   {
-    id: "mac", n: "02", platform: "MAC APP", name: "Broll AI for Mac", live: false,
+    id: "mac", n: "02", platform: "MAC APP", name: "Broll AI for Mac", live: true,
     desc: "The same agent, native on macOS. Built for large local libraries and fast turnarounds, including vertical and square cuts.",
-    specs: [["RUNS ON", "Apple Silicon"], ["FOOTAGE", "Local libraries"], ["OUTPUT", "MP4 or timeline XML"]],
-    req: "Apple Silicon (M1 or later) · Coming soon",
+    specs: [["RUNS ON", "Apple Silicon + Intel"], ["FOOTAGE", "Local libraries"], ["OUTPUT", "MP4 or timeline XML"]],
+    req: "Version 1.0.11 · macOS 12 or later · 433 MB (Apple Silicon), 446 MB (Intel)",
+    downloads: [APP_INSTALLERS[1], APP_INSTALLERS[2]],
   },
   {
     id: "resolve", n: "03", platform: "PLUGIN · MAC + WINDOWS", name: "Broll AI for DaVinci Resolve", live: true,
@@ -76,8 +77,8 @@ const LINEUP: {
 ];
 
 const COMPARE = [
-  { k: "STATUS", c: "Live now", w: "Live now", m: "Coming soon", r: "Live now" },
-  { k: "RUNS ON", c: "Any browser", w: "Windows 64-bit", m: "Apple Silicon Macs", r: "Mac and Windows" },
+  { k: "STATUS", c: "Live now", w: "Live now", m: "Live now", r: "Live now" },
+  { k: "RUNS ON", c: "Any browser", w: "Windows 64-bit", m: "Apple Silicon and Intel Macs", r: "Mac and Windows" },
   { k: "WHAT IT IS", c: "Web app", w: "Desktop app", m: "Desktop app", r: "Panel inside DaVinci Resolve Studio" },
   { k: "THE AGENT", c: "Full agent", w: "Full agent", m: "Full agent", r: "Full agent" },
   { k: "OUTPUT", c: "MP4 or timeline XML", w: "MP4 or timeline XML", m: "MP4 or timeline XML", r: "Edits in your Resolve project" },
@@ -104,7 +105,7 @@ const CAPS = [
 
 const JUMP = [
   { href: "#windows", label: "Windows app · Live", dot: true },
-  { href: "#mac", label: "Mac app · Soon", dot: true },
+  { href: "#mac", label: "Mac app · Live", dot: true },
   { href: "#resolve", label: "DaVinci Resolve plugin · Live", dot: true },
   { href: "#chat", label: "Chat · Live", dot: true },
 ];
@@ -145,8 +146,8 @@ export default function ProductPage() {
           <SectionHead
             id="lineup-title"
             eyebrow="THE LINEUP"
-            title="Windows, Resolve and web are live."
-            lede="Download the Windows app, or the DaVinci Resolve plugin for Mac and Windows. The Mac desktop app is coming soon. The same agent also runs in your browser."
+            title="Desktop, Resolve and web are live."
+            lede="Download the desktop app for Windows or Mac, or the DaVinci Resolve plugin for both. The same agent also runs in your browser."
           />
           {LINEUP.map((p, i) => (
             <article
@@ -209,8 +210,8 @@ export default function ProductPage() {
                 </div>
                 {p.downloads && (
                   <ul className="m-0 flex list-none flex-col gap-1 p-0 text-sm text-soft">
-                    {p.downloads.map((d) => (
-                      <li key={d.href}>{d.note}</li>
+                    {[...new Set(p.downloads.map((d) => d.note))].map((note) => (
+                      <li key={note}>{note}</li>
                     ))}
                   </ul>
                 )}
@@ -255,18 +256,9 @@ export default function ProductPage() {
                   <th scope="row" className="px-6 py-5 text-left font-mono text-xs font-medium text-muted">GET IT</th>
                   {(["windows", "mac", "resolve"] as const).map((id) => (
                     <td key={id} className={id === "windows" ? "bg-[rgba(190,30,52,0.06)] px-6 py-5" : "px-6 py-5"}>
-                      {id === "mac" ? (
-                        <div className="flex flex-col items-start gap-2">
-                          <span className="text-sm text-soft">Coming soon</span>
-                          <a href={CHAT_URL} className="btn btn-ghost min-h-11 px-4 text-sm">
-                            Use Chat
-                          </a>
-                        </div>
-                      ) : (
-                        <a href={`#${id}`} className="btn btn-primary min-h-11 px-4 text-sm">
-                          Download
-                        </a>
-                      )}
+                      <a href={`#${id}`} className="btn btn-primary min-h-11 px-4 text-sm">
+                        Download
+                      </a>
                     </td>
                   ))}
                   <td className="px-6 py-5">

@@ -2,12 +2,10 @@
 // changed in one place.
 
 const RELEASES = "https://github.com/Edito-ai/broll-downloads";
-const WINDOWS_RELEASE = `${RELEASES}/releases/download/v1.0.10`;
-// No 1.0.10 build for Mac: its button stays on the last release that has a .dmg.
-const MAC_RELEASE = `${RELEASES}/releases/download/v1.0.2`;
+const APP_RELEASE = `${RELEASES}/releases/download/v1.0.11`;
 
 export interface Installer {
-  id: "windows" | "mac" | "resolve-windows" | "resolve-mac";
+  id: "windows" | "mac" | "mac-intel" | "resolve-windows" | "resolve-mac";
   /** Card heading on /download. */
   name: string;
   /** Button text. */
@@ -28,27 +26,38 @@ export interface Installer {
 /** A button points at /dl/<id> (src/app/dl/[id]/route.ts), which counts the download and redirects to `file`. */
 const tracked = (items: Omit<Installer, "href">[]): Installer[] => items.map((i) => ({ ...i, href: `/dl/${i.id}` }));
 
+const MAC_NOTE = "Not sure which Mac you have? Open Apple menu, then About This Mac: Chip means Apple Silicon, Processor means Intel.";
+
 export const APP_INSTALLERS: Installer[] = tracked([
   {
     id: "windows",
     name: "Broll AI for Windows",
     label: "Download for Windows",
-    file: `${WINDOWS_RELEASE}/Broll-1.0.10-win-x64.exe`,
-    version: "1.0.10",
+    file: `${APP_RELEASE}/Broll-1.0.11-win-x64.exe`,
+    version: "1.0.11",
     requires: "Windows 64-bit",
-    size: "360 MB",
+    size: "355 MB",
     note: "Windows may show a SmartScreen notice. Click More info, then Run anyway.",
   },
   {
     id: "mac",
-    comingSoon: true,
-    name: "Broll AI for Mac",
-    label: "Download for Mac",
-    file: `${MAC_RELEASE}/Broll-1.0.2-mac-arm64.dmg`,
-    version: "1.0.2",
-    requires: "Apple Silicon (M1 or later)",
-    size: "463 MB",
-    note: "If macOS blocks the app, open System Settings, go to Privacy & Security, and click Open Anyway.",
+    name: "Broll AI for Mac (Apple Silicon)",
+    label: "Download for Apple Silicon",
+    file: `${APP_RELEASE}/Broll-1.0.11-mac-arm64.dmg`,
+    version: "1.0.11",
+    requires: "Apple Silicon (M1 or later), macOS 12+",
+    size: "433 MB",
+    note: MAC_NOTE,
+  },
+  {
+    id: "mac-intel",
+    name: "Broll AI for Mac (Intel)",
+    label: "Download for Intel Mac",
+    file: `${APP_RELEASE}/Broll-1.0.11-mac-x64.dmg`,
+    version: "1.0.11",
+    requires: "Intel processor, macOS 12+",
+    size: "446 MB",
+    note: MAC_NOTE,
   },
 ]);
 

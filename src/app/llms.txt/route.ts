@@ -19,7 +19,7 @@ function body() {
 ${SITE_DESCRIPTION}
 
 Also known as TryBroll. Available now: there is no waitlist or early-access list. Use Broll AI Chat in the
-browser at https://chat.trybroll.com, or download the Windows desktop app or the DaVinci Resolve plugin (Mac and
+browser at https://chat.trybroll.com, or download the Windows or Mac desktop app, or the DaVinci Resolve plugin (Mac and
 Windows) from ${SITE_URL}/download.
 
 ${SITE_NAME} is an agentic AI video editor and AI video editing software at
@@ -51,7 +51,7 @@ ${SITE_URL}/broll-vs-b-roll-generators for the full comparison.
 - Category: agentic AI video editor (an AI assistant editor for raw footage)
 - Built for: YouTubers, creators, podcasters, production houses and agencies
 - Output: MP4, or timeline XML for Premiere Pro, DaVinci Resolve and Final Cut Pro
-- Platforms: web (chat.trybroll.com), Windows desktop app, DaVinci Resolve plugin; Mac desktop app coming soon
+- Platforms: web (chat.trybroll.com), Windows and Mac desktop apps (Mac: Apple Silicon and Intel), DaVinci Resolve plugin
 - Typical first cut: about 12 minutes versus about 8 hours by hand (Broll AI's own estimate)
 - Cost: Broll AI's own estimate, based on publicly listed API rates, is up to 81x less per edit than the same edit through general-purpose models. Actual costs vary
 - Scale: 2,000+ creators, 20+ production houses, 300M+ monthly views
@@ -73,7 +73,7 @@ ${SITE_NAME} is supported by the Google for Startups program.
 - [Product](${SITE_URL}/product): every feature and every app
 - [Pricing](${SITE_URL}/pricing): pricing status
 - [AI Editing vs. Manual Editing](${SITE_URL}/ai-editing-vs-manual-editing): where AI saves time and where people still matter
-- [Download](${SITE_URL}/download): installers for Windows and the DaVinci Resolve plugin (Mac desktop app coming soon)
+- [Download](${SITE_URL}/download): installers for Windows, Mac and the DaVinci Resolve plugin
 - [Agentic Video Editing](${SITE_URL}/agentic-video-editing): what agentic editing is and the crew roles the agent covers
 ${FEATURES.map((f) => `- [${f.name}](${SITE_URL}/features/${f.slug}): ${f.description}`).join("\n")}
 ${USE_CASE_PAGES.map((f) => `- [${f.name}](${SITE_URL}/ai-video-editor-for/${f.slug}): ${f.description}`).join("\n")}

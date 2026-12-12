@@ -335,7 +335,7 @@ export default function Home() {
               id="products-title"
               eyebrow="TC 00:02 — PRODUCTS"
               title={<>The <span className="text-grad">Broll AI</span> ecosystem.</>}
-              lede="Download Broll AI for Windows or DaVinci Resolve, with the same agent inside. It also runs in your browser. The Mac app is coming soon."
+              lede="Download Broll AI for Windows, Mac or DaVinci Resolve, with the same agent inside. It also runs in your browser."
             />
             <ProductTabs />
           </Wrap>
