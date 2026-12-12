@@ -90,7 +90,7 @@ export default function DownloadPage() {
         </div>
 
         <ByDevice
-          windows={null}
+          desktop={null}
           other={
             <div className="flex flex-col gap-3 rounded-[20px] border border-crimson bg-surface-2 p-6 md:p-8">
               <h2 className="m-0 text-[22px] font-semibold tracking-[-0.02em]">On a phone? Use Chat.</h2>

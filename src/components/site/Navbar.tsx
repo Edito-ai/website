@@ -100,7 +100,7 @@ export default function Navbar() {
 
         <div className="ml-auto flex items-center gap-1.5 justify-self-end sm:gap-2 md:ml-0">
           <ByDevice
-            windows={
+            desktop={
               <Link href="/download" aria-current={pathname === "/download" ? "page" : undefined} className="btn btn-primary btn-sm min-h-10 gap-1.5 px-3 text-sm shadow-[0_0_0_4px_rgba(190,30,52,0.18),0_10px_30px_-8px_rgba(190,30,52,0.85)] sm:min-h-11 sm:gap-2 sm:px-[22px] sm:text-[15px]">
                 <DownloadIcon />
                 Download
@@ -148,7 +148,7 @@ export default function Navbar() {
               </Link>
             ))}
             <ByDevice
-              windows={
+              desktop={
                 <>
                   <a href={CHAT_URL} className="flex min-h-12 items-center border-b border-line-2 text-lg font-medium text-ink">
                     Chat

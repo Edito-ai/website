@@ -65,7 +65,7 @@ export default function HowItWorks() {
 
         <div className="flex flex-wrap items-center gap-3">
           <ByDevice
-            windows={
+            desktop={
               <>
                 <Btn href={DOWNLOAD_CTA.href} className="btn-lg">
                   <DownloadIcon />
@@ -84,7 +84,7 @@ export default function HowItWorks() {
                 </Btn>
                 <Link href={DOWNLOAD_CTA.href} className="btn btn-ghost btn-lg">
                   <DownloadIcon />
-                  Get the Windows app
+                  Get the desktop app
                 </Link>
               </>
             }

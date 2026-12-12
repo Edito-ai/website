@@ -54,11 +54,11 @@ export default function HeroFan() {
 
       <div data-reveal className="flex w-full flex-col items-center gap-3">
         <ByDevice
-          windows={
+          desktop={
             <>
               <Link href={DOWNLOAD_CTA.href} className="btn btn-primary btn-lg w-full gap-2">
                 <DownloadIcon />
-                Download for Windows
+                Download Broll AI
               </Link>
               <a href={CHAT_URL} className="btn btn-ghost w-full gap-2">
                 Try in your browser
@@ -74,7 +74,7 @@ export default function HeroFan() {
               </a>
               <Link href={DOWNLOAD_CTA.href} className="btn btn-ghost w-full gap-2">
                 <DownloadIcon />
-                Get the Windows app
+                Get the desktop app
               </Link>
             </>
           }

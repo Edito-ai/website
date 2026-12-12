@@ -270,16 +270,16 @@ body {
    timecodes and a ruler with a crimson playhead runs between sections. */
 
 /* The device's main button (ByDevice in components/v2/ui). `contents` leaves the parent's layout as it was. */
-.on-windows {
+.on-desktop {
   display: none;
 }
-.off-windows {
+.off-desktop {
   display: contents;
 }
-html[data-os="windows"] .on-windows {
+html[data-os="desktop"] .on-desktop {
   display: contents;
 }
-html[data-os="windows"] .off-windows {
+html[data-os="desktop"] .off-desktop {
   display: none;
 }
 

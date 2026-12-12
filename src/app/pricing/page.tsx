@@ -95,7 +95,7 @@ export default function PricingPage() {
               <CheckList items={p.features} />
               <div className="mt-auto flex flex-col gap-3">
                 <ByDevice
-                  windows={
+                  desktop={
                     <>
                       <Btn href={DOWNLOAD_CTA.href} variant={p.featured ? "primary" : "ghost"} className="font-semibold">
                         {DOWNLOAD_CTA.label}
@@ -164,7 +164,7 @@ export default function PricingPage() {
               <span className="text-soft">LIVE</span>
             </div>
             <ByDevice
-              windows={
+              desktop={
                 <>
                   <Btn href={DOWNLOAD_CTA.href} className="mt-1.5 font-sans">
                     {DOWNLOAD_CTA.label}

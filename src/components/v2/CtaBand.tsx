@@ -39,7 +39,7 @@ export default function CtaBand({
           {heading}
         </h2>
         <p data-reveal className="relative m-0 max-w-[540px] text-lg leading-relaxed text-soft">
-          <ByDevice windows="Download Broll AI" other="Open Broll AI Chat" />, add your footage, describe the edit, and get a first cut
+          <ByDevice desktop="Download Broll AI" other="Open Broll AI Chat" />, add your footage, describe the edit, and get a first cut
           back.
         </p>
         <div data-reveal className="relative mb-6 flex flex-wrap justify-center gap-3">

@@ -9,14 +9,14 @@ export const DOWNLOAD_CTA = { href: "/download", label: "Download Broll AI" };
 export const CHAT_CTA = { href: CHAT_URL, label: "Chat with Broll AI" };
 
 /**
- * `windows` shows on a Windows computer, which can run the desktop app: Download leads there. `other` shows everywhere else
- * (phones, Macs, and the server's HTML): Chat leads. Both are in the page and CSS picks one (globals.css, OsFlag).
+ * `desktop` shows on a Windows or Mac computer, which can run the desktop app: Download leads there. `other` shows everywhere
+ * else (phones, tablets, Linux and the server's HTML): Chat leads. Both are in the page and CSS picks one (globals.css, OsFlag).
  */
-export function ByDevice({ windows, other }: { windows: ReactNode; other: ReactNode }) {
+export function ByDevice({ desktop, other }: { desktop: ReactNode; other: ReactNode }) {
   return (
     <>
-      <span className="on-windows">{windows}</span>
-      <span className="off-windows">{other}</span>
+      <span className="on-desktop">{desktop}</span>
+      <span className="off-desktop">{other}</span>
     </>
   );
 }
@@ -37,7 +37,7 @@ export function MainCtas({
   const lg = large ? "btn-lg" : undefined;
   return (
     <ByDevice
-      windows={
+      desktop={
         <>
           <Btn href={DOWNLOAD_CTA.href} className={cn(lg, className)}>
             <DownloadIcon />

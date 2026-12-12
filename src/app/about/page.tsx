@@ -122,7 +122,7 @@ export default function AboutPage() {
               </p>
               <div className="mt-auto flex flex-wrap gap-5">
                 <ByDevice
-                  windows={
+                  desktop={
                     <>
                       <ArrowLink href="/download">Download Broll AI</ArrowLink>
                       <ArrowLink href={CHAT_URL}>Chat with Broll AI</ArrowLink>
