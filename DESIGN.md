@@ -41,7 +41,7 @@ product windows built in the DOM).
 
 ## Rules
 
-- No invented prices or tiers: pricing is "coming soon" until announced.
+- No invented prices or tiers: plans live in `src/lib/pricing.ts` and must match `GET https://api.trybroll.com/billing/plans`.
 - Chat is live at chat.trybroll.com; Windows, Mac and Resolve are "coming soon".
 - Max content width 1440px; no horizontal scroll at 390px.
 - `prefers-reduced-motion`: no decorative animation.

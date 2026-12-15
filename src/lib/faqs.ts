@@ -1,5 +1,7 @@
 // Single source for each page's visible FAQ section and its FAQPage JSON-LD —
 // Google requires the structured data to match on-page content exactly.
+import { PRICES_SENTENCE, SALES_EMAIL } from "./pricing";
+
 export interface Faq {
   q: string;
   a: string;
@@ -21,7 +23,7 @@ export const FAQS: Faq[] = [
   { q: "How do I get started?", a: "Download Broll AI for Windows or Mac from trybroll.com/download, then sign in with your email. You can also use Chat at chat.trybroll.com in your browser." },
   { q: "Which platforms does Broll AI run on?", a: "There are desktop apps for Windows (64-bit) and Mac (Apple Silicon and Intel), and a DaVinci Resolve plugin for Mac and Windows. Broll AI Chat is also live on the web." },
   { q: "How is Broll AI different from B-roll generators?", a: "B-roll generators add supplementary clips to an edit you already made. Broll AI is the editor itself, starting from raw footage." },
-  { q: "How much does Broll AI cost?", a: "Pricing will be announced soon." },
+  { q: "How much does Broll AI cost?", a: `${PRICES_SENTENCE}. Larger teams can ask for a custom plan. See trybroll.com/pricing.` },
 ];
 
 export const PRODUCT_FAQS: Faq[] = [
@@ -37,10 +39,11 @@ export const PRODUCT_FAQS: Faq[] = [
 ];
 
 export const PRICING_FAQS: Faq[] = [
-  { q: "How much will Broll AI cost?", a: "Pricing is still being finalized and will be announced soon." },
-  { q: "Can I use Broll AI before pricing is announced?", a: "Yes. Download Broll AI for Windows or Mac, or use Chat at chat.trybroll.com, and start right away." },
-  { q: "Will there be plans for different kinds of teams?", a: "We are planning options for creator teams, production houses and agencies. Details are TBD." },
-  { q: "Will it be a subscription or usage-based?", a: "TBD. We will share the details when pricing is announced." },
+  { q: "How much does Broll AI cost?", a: `${PRICES_SENTENCE}. Enterprise pricing is custom.` },
+  { q: "How do I buy a plan?", a: "Sign in to Broll AI Chat at chat.trybroll.com or the desktop app, open Plans and choose one. Payment goes through Razorpay's secure checkout." },
+  { q: "Are prices the same in every country?", a: "Yes. Every plan is priced in US dollars for everyone." },
+  { q: "Can I cancel any time?", a: "Yes. You can cancel from Plans. Your plan stops right away and you will not be charged again." },
+  { q: "Do you have plans for larger teams?", a: `Yes. Enterprise covers custom volume, seats and invoicing. Write to ${SALES_EMAIL}.` },
   { q: "Are the Windows, Mac and Resolve apps available?", a: "Yes. You can download all three from the product page. The Mac app runs on Apple Silicon and Intel Macs with macOS 12 or later." },
 ];
 

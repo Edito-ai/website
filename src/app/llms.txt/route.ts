@@ -1,3 +1,4 @@
+import { PRICES_SENTENCE } from "@/lib/pricing";
 import { FAQS } from "@/lib/faqs";
 import { BLOG_POSTS } from "@/lib/blogPosts";
 import { FEATURES, USE_CASE_PAGES } from "@/lib/features";
@@ -55,7 +56,7 @@ ${SITE_URL}/broll-vs-b-roll-generators for the full comparison.
 - Typical first cut: about 12 minutes versus about 8 hours by hand (Broll AI's own estimate)
 - Cost: Broll AI's own estimate, based on publicly listed API rates, is up to 81x less per edit than the same edit through general-purpose models. Actual costs vary
 - Scale: 2,000+ creators, 20+ production houses, 300M+ monthly views
-- Pricing: to be announced
+- Pricing: ${PRICES_SENTENCE} (USD). Enterprise: custom
 
 ## Who it is for
 
@@ -71,7 +72,7 @@ ${SITE_NAME} is supported by the Google for Startups program.
 
 - [Home](${SITE_URL}/): product overview, workflow and features
 - [Product](${SITE_URL}/product): every feature and every app
-- [Pricing](${SITE_URL}/pricing): pricing status
+- [Pricing](${SITE_URL}/pricing): monthly plans and prices
 - [AI Editing vs. Manual Editing](${SITE_URL}/ai-editing-vs-manual-editing): where AI saves time and where people still matter
 - [Download](${SITE_URL}/download): installers for Windows, Mac and the DaVinci Resolve plugin
 - [Agentic Video Editing](${SITE_URL}/agentic-video-editing): what agentic editing is and the crew roles the agent covers
