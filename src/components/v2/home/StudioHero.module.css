@@ -110,7 +110,7 @@
   opacity: calc(1 - var(--leave));
   transform: translateY(calc(-80px * var(--leave)));
 }
-.copy a, .copy button { pointer-events: auto; }
+.copy a { pointer-events: auto; }
 .kicker, .note, .deck, .sequence span {
   display: flex;
   align-items: center;
@@ -151,7 +151,7 @@
   text-wrap: pretty;
 }
 .actions { display: flex; gap: 20px; margin-top: 33px; align-items: center; }
-.actions :is(a,button) {
+.actions a {
   cursor: pointer;
   font-size: 15px;
   padding: 0 24px;
@@ -159,17 +159,17 @@
   min-height: 52px;
   font-weight: 570;
 }
-.actions a { color: #fff; background: #e63419; box-shadow: inset 0 1px #ffffff34; }
-.actions a:hover { background: #fa472b; box-shadow: 0 0 34px #f749262e; }
-.actions button, .actions button:hover {
+.actions :global(.btn-primary) { color: #fff; background: #e63419; box-shadow: inset 0 1px #ffffff34; }
+.actions :global(.btn-primary):hover { background: #fa472b; box-shadow: 0 0 34px #f749262e; }
+.actions :global(.btn-ghost), .actions :global(.btn-ghost):hover {
   border: none;
   padding: 0 5px;
   box-shadow: none;
   background: none;
   backdrop-filter: none;
 }
-.actions button svg { width: 34px; height: 34px; padding: 5px; border: 1px solid #ffffff52; border-radius: 50%; transition: .3s; }
-.actions button:hover svg { background: #fff; color: #141414; transform: scale(1.08); }
+.actions :global(.btn-ghost) svg { width: 34px; height: 34px; padding: 7px; border: 1px solid #ffffff52; border-radius: 50%; transition: .3s; }
+.actions :global(.btn-ghost):hover svg { background: #fff; color: #141414; transform: scale(1.08); }
 .kicker,.actions { animation: fadeUp .8s .3s both; }
 .note { position: absolute; right: 5%; bottom: 14%; font-size: 10px; opacity: calc(.78 - var(--leave)); }
 .note span,.sequence span { color: #ff694c; }
@@ -326,7 +326,7 @@
   box-shadow: inset 0 1px #ffffff0d, 0 30px 65px -24px #000c, 0 0 0 6px #ffffff04;
   color: white;
 }
-.editor button, .dialog button { cursor: pointer; }
+.editor button { cursor: pointer; }
 .editor button:disabled { cursor: default; opacity: .62; }
 .editor:fullscreen {
   display: flex;
@@ -478,16 +478,11 @@
   border-radius: 50%;
   background: #e63419;
 }
-.dialog { margin: auto; background: transparent; width: min(92vw, 1100px); }
-.dialog::backdrop { background: #020206e6; backdrop-filter: blur(10px); }
-.dialog video { width: 100%; max-height: 80dvh; border-radius: 14px; background: black; }
-.dialog button { display: block; margin: 0 0 10px auto; width: 42px; height: 42px; background: #ffffff20; border-radius: 50%; font-size: 28px; }
-
 
 @media (max-width: 950px) {
   .actions { gap:12px; }
-  .actions :is(a,button) { font-size:14px; padding-inline:14px; }
-  .actions button { padding:0; }
+  .actions a { font-size:14px; padding-inline:14px; }
+  .actions :global(.btn-ghost) { padding:0; }
   .copy h1 { font-size: 8.8vw; }
   .sampleGrid { grid-template-columns: 1fr; gap: 32px; max-width: 710px; }
   .story p { max-width: 480px; }
@@ -507,7 +502,7 @@
   .copy p { margin: 17px auto 0; max-width: 410px; font-size: clamp(14px, 3.85vw, 17px); }
   .copy .kicker { justify-content: center; margin-bottom: 17px; font-size: 10px; }
   .actions { justify-content: center; margin-top: 20px; }
-  .actions :is(a,button) { font-size: clamp(12px,3.4vw,15px); min-height: 44px; gap: 7px; }
+  .actions a { font-size: clamp(12px,3.4vw,15px); min-height: 44px; gap: 7px; }
   .visual {
     grid-row:2 / 3;
     inset:8px -16% 0;

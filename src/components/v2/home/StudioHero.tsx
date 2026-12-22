@@ -1,16 +1,13 @@
 "use client";
 
-import { useEffect, useRef, useState } from "react";
-import Link from "next/link";
-import { ArrowRight, ByDevice, CHAT_URL, DownloadIcon, PlayIcon } from "../ui";
+import { useEffect, useRef } from "react";
+import { MainCtas, PlayIcon } from "../ui";
 import { mountReel } from "./filmReel";
 import { sequence, shots } from "./alpine";
 import EditDemo from "./EditDemo";
 import styles from "./StudioHero.module.css";
 
 export default function StudioHero() {
-  const dialog = useRef<HTMLDialogElement>(null);
-  const [filmOpen, setFilmOpen] = useState(false);
   const stage = useRef<HTMLElement>(null);
   const canvas = useRef<HTMLCanvasElement>(null);
   const clock = useRef<HTMLSpanElement>(null);
@@ -41,14 +38,7 @@ export default function StudioHero() {
               </h1>
               <p className="is-in">Tell Broll AI what to make. It watches every take, picks the strongest moments and builds a cut with B-roll, captions and color.</p>
               <div className={styles.actions}>
-                <ByDevice
-                  desktop={<Link href="/download" className="btn btn-primary"><DownloadIcon size={19}/>Download Broll AI</Link>}
-                  other={<a href={CHAT_URL} className="btn btn-primary">Try Broll AI <ArrowRight /></a>}
-                />
-                <button className="btn btn-ghost" onClick={() => {
-                  dialog.current?.showModal();
-                  setFilmOpen(true);
-                }}><PlayIcon />Watch demo</button>
+                <MainCtas chatLabel="Chat" />
               </div>
             </div>
             <div className={styles.note} aria-hidden><span>01 / 02</span> &nbsp; AI SHOT DETECTION</div>
@@ -72,12 +62,6 @@ export default function StudioHero() {
             </div>
           </div>
         </div>
-        <dialog ref={dialog} className={styles.dialog} data-lenis-prevent aria-label="Broll AI demo film"
-          onClick={e => {if (e.target === e.currentTarget) dialog.current?.close();}}
-          onClose={() => setFilmOpen(false)}>
-          <button aria-label="Close demo" onClick={() => dialog.current?.close()}>×</button>
-          {filmOpen && <video src="/film/broll-film.mp4" poster="/film/film-poster.webp" playsInline controls autoPlay />}
-        </dialog>
       </section>
       <EditDemo />
     </>
