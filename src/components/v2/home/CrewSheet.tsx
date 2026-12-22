@@ -1,7 +1,10 @@
-import Link from "next/link";
-import { SectionHead, Wrap } from "@/components/v2/ui";
+"use client";
 
-// A call sheet: the crew a post-production job normally staffs, each covered by the agent.
+import Link from "next/link";
+import { useState } from "react";
+import Shot, { CLIPS } from "../Shot";
+import r from "./Reel.module.css";
+
 const CREW = [
   { role: "Assistant editor", job: "Watches every take, builds the story.", href: "/ai-video-editor" },
   { role: "Multicam editor", job: "Syncs angles, cuts to the speaker.", href: "/features/multicam-editing" },
@@ -11,34 +14,44 @@ const CREW = [
   { role: "Colorist", job: "One look across cameras.", href: "/product" },
 ];
 
+const stills = [CLIPS.set, CLIPS.podcast, CLIPS.city, CLIPS.creator, CLIPS.hands, CLIPS.drone];
+const tasks = [
+  "Picking the strongest takes",
+  "Following the active speaker",
+  "Matching city shots to the dialogue",
+  "Syncing words to speech",
+  "Drafting titles from the cut",
+  "Matching color across shots",
+];
+
 export default function CrewSheet() {
+  const [active, setActive] = useState(0);
   return (
-    <section id="crew" aria-labelledby="crew-title" className="border-t border-line-2 bg-bg-2">
-      <Wrap className="flex flex-col gap-10 py-16 sm:py-24 md:py-[120px]">
-        <div className="flex flex-wrap items-end justify-between gap-5">
-          <SectionHead
-            id="crew-title"
-            eyebrow="THE CREW"
-            title="Six roles. One agent run."
-          />
-          <Link href="/agentic-video-editing" className="link-arrow text-base">
-            What is agentic video editing? →
-          </Link>
+    <section id="crew" aria-labelledby="crew-title" className={r.crew} data-reel>
+      <div className={r.wrap}>
+        <div>
+          <span className={r.label}>Broll AI at work</span>
+          <h2 id="crew-title">Six roles. <br /><em>One agent.</em></h2>
+          <div className={r.finder}>
+            <div key={active} aria-hidden><Shot src={stills[active]} sizes="(min-width: 860px) 42vw, 92vw" tint={false} position="center 35%" /></div>
+            <span aria-hidden>Task 0{active + 1} / 06</span>
+            <b aria-live="polite">{tasks[active]}</b>
+            <button type="button" aria-label="Preview next role" onClick={() => setActive(i => (i + 1) % CREW.length)}>→</button>
+          </div>
         </div>
-        <ul className="m-0 grid list-none grid-cols-1 overflow-hidden rounded-[20px] border border-line bg-line p-0 sm:grid-cols-2 lg:grid-cols-3" style={{ gap: 1 }}>
-          {CREW.map((c) => (
-            <li key={c.role} className="bg-surface">
-              <Link
-                href={c.href}
-                className="flex h-full min-h-[132px] flex-col gap-2 px-6 py-6 transition-colors hover:bg-surface-2 focus-visible:bg-surface-2"
-              >
-                <span className="text-lg font-semibold tracking-[-0.02em]">{c.role}</span>
-                <span className="text-[15px] leading-relaxed text-soft">{c.job}</span>
-              </Link>
-            </li>
-          ))}
-        </ul>
-      </Wrap>
+        <div>
+          <ul>
+            {CREW.map((c,i) => (
+              <li key={c.href}>
+                <Link href={c.href} data-active={active === i} onPointerEnter={() => setActive(i)} onFocus={() => setActive(i)}>
+                  <span>0{i+1}</span><div><strong>{c.role}</strong><p>{c.job}</p></div><b>↗</b>
+                </Link>
+              </li>
+            ))}
+          </ul>
+          <Link href="/agentic-video-editing" className={r.link}>How agentic editing works <span>↗</span></Link>
+        </div>
+      </div>
     </section>
   );
 }

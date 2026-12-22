@@ -8,17 +8,27 @@ import { ByDevice, CHAT_URL, DownloadIcon } from "@/components/v2/ui";
 import BrandLockup from "@/components/v2/BrandLockup";
 
 const links = [
-  { href: "/product", label: "Products" },
-  { href: "/agentic-video-editing", label: "Agentic editing" },
-  { href: "/ai-video-editor-for-production-houses", label: "For teams" },
+  { href: "/product", label: "Product" },
+  { label: "Solutions", items: [
+    { href: "/agentic-video-editing", label: "Agentic editing" },
+    { href: "/ai-video-editor-for/youtubers", label: "YouTubers" },
+    { href: "/ai-video-editor-for/podcasters", label: "Podcasters" },
+    { href: "/ai-video-editor-for/short-form-creators", label: "Shorts and Reels" },
+    { href: "/ai-video-editor-for-production-houses", label: "Production teams" },
+  ] },
   { href: "/pricing", label: "Pricing" },
-  { href: "/blog", label: "Blog" },
-  { href: "/about", label: "About" },
+  { label: "Resources", items: [
+    { href: "/blog", label: "Blog" },
+    { href: "/about", label: "About Broll" },
+    { href: "/download", label: "Downloads" },
+  ] },
 ];
 
 export default function Navbar() {
   const pathname = usePathname();
   const [open, setOpen] = useState(false);
+  const [panel, setPanel] = useState("");
+  const nav = useRef<HTMLElement>(null);
   const [scrolled, setScrolled] = useState(false);
   const barRef = useRef<HTMLDivElement>(null);
 
@@ -46,136 +56,91 @@ export default function Navbar() {
   }, [pathname]);
 
   useEffect(() => {
-    if (!open) return;
-    const onKey = (e: KeyboardEvent) => e.key === "Escape" && setOpen(false);
+    if (!open && !panel) return;
+    function dismiss(event: Event) {
+      if (event.target instanceof Node && !nav.current?.contains(event.target)) {
+        setPanel("");
+        setOpen(false);
+      }
+    }
+    function onKey(e: KeyboardEvent) {
+      if (e.key !== "Escape") return;
+      nav.current?.querySelector<HTMLButtonElement>('button[aria-expanded="true"]')?.focus();
+      setOpen(false);
+      setPanel("");
+    }
     window.addEventListener("keydown", onKey);
-    return () => window.removeEventListener("keydown", onKey);
-  }, [open]);
+    document.addEventListener("pointerdown", dismiss);
+    document.addEventListener("focusin", dismiss);
+    return () => {
+      window.removeEventListener("keydown", onKey);
+      document.removeEventListener("pointerdown", dismiss);
+      document.removeEventListener("focusin", dismiss);
+    };
+  }, [open, panel]);
+
+  const action = "btn btn-sm min-h-10 rounded-full bg-ink px-4 text-sm text-bg hover:bg-white max-[370px]:px-2 max-[370px]:text-xs max-[370px]:[&>svg]:hidden sm:px-5";
+  const item = "flex min-h-11 cursor-pointer items-center gap-1.5 px-3.5 text-[14px] font-medium text-[#c5c5cb] transition-colors hover:text-white aria-expanded:text-white aria-[current=page]:text-white";
 
   return (
-    <header
-      className={cn(
-        "sticky top-0 z-50 w-full border-b transition-[background-color,border-color,box-shadow] duration-500",
-        scrolled
-          ? "border-line-2 bg-bg/75 shadow-[0_12px_40px_-20px_rgba(0,0,0,0.9)] backdrop-blur-xl backdrop-saturate-150"
-          : "border-transparent bg-bg/40 backdrop-blur-md",
-      )}
-    >
-      <div ref={barRef} aria-hidden className="scroll-progress pointer-events-none absolute inset-x-0 -bottom-px h-[2px]" />
+    <header className={cn("sticky top-0 z-50 h-[76px] transition-colors duration-300", scrolled || open ? "bg-[#09090b]/90 backdrop-blur-2xl" : "bg-transparent")}>
       <nav
+        ref={nav}
         aria-label="Main"
         className={cn(
-          "mx-auto box-border flex max-w-[1440px] flex-wrap items-center gap-x-2 gap-y-2 px-4 transition-[padding] duration-500 sm:gap-x-7 sm:px-6 md:grid md:grid-cols-[1fr_auto_1fr] lg:px-10",
-          scrolled ? "py-2" : "py-3",
+          "relative mx-auto grid max-w-[1500px] grid-cols-[1fr_auto] items-center px-[5%] py-4 lg:grid-cols-[1fr_auto_1fr]",
+          open && "bg-[#09090b]",
         )}
       >
-        <Link href="/" aria-label="Broll AI home" className="flex min-h-11 items-center justify-self-start">
-          <BrandLockup />
+        <Link href="/" aria-label="Broll AI home" onClick={() => {setPanel(""); setOpen(false);}} className="flex min-h-11 items-center justify-self-start max-[370px]:origin-left max-[370px]:scale-[0.85]">
+          <BrandLockup icon={26} />
         </Link>
-
-        <div className="hidden flex-wrap justify-center gap-0.5 md:flex">
-          {links.map((l) => {
-            const active = pathname === l.href || pathname.startsWith(`${l.href}/`);
-            return (
-              <Link
-                key={l.href}
-                href={l.href}
-                aria-current={active ? "page" : undefined}
-                className={cn(
-                  "inline-flex min-h-11 items-center rounded-full px-3.5 text-[15px] font-medium transition-colors",
-                  active ? "bg-[#181A27] text-ink" : "text-soft hover:text-ink",
-                )}
-              >
-                {l.label}
-              </Link>
-            );
-          })}
-          <a
-            href={CHAT_URL}
-            className="inline-flex min-h-11 items-center rounded-full px-3.5 text-[15px] font-medium text-soft transition-colors hover:text-ink"
-          >
-            Chat
-          </a>
+        <div className="hidden gap-1 lg:flex">
+          {links.map((link) => link.items ? (
+            <div key={link.label} className="relative" onBlur={(e) => {
+              if (!e.currentTarget.contains(e.relatedTarget)) setPanel("");
+            }}>
+              <button type="button" className={item} aria-controls={link.label} aria-expanded={panel === link.label}
+                onClick={() => setPanel(panel === link.label ? "" : link.label)}>
+                {link.label}
+                <svg width="12" height="12" viewBox="0 0 12 12" aria-hidden><path d="m2 4 4 4 4-4" stroke="currentColor" strokeWidth="1.4" fill="none" /></svg>
+              </button>
+              <div id={link.label} hidden={panel !== link.label} className="absolute top-full left-0 mt-2 w-52 rounded-2xl border border-white/10 bg-[#16161d] p-1.5 shadow-2xl">
+                {link.items.map(l => (
+                  <Link key={l.href} href={l.href} className={cn(item, "rounded-xl hover:bg-white/5")} onClick={() => setPanel("")}>{l.label}</Link>
+                ))}
+              </div>
+            </div>
+          ) : (
+            <Link key={link.href} href={link.href} aria-current={pathname === link.href ? "page" : undefined} className={item}>{link.label}</Link>
+          ))}
         </div>
-
-        <div className="ml-auto flex items-center gap-1.5 justify-self-end sm:gap-2 md:ml-0">
+        <div className="flex items-center gap-1 justify-self-end sm:gap-3">
           <ByDevice
-            desktop={
-              <Link href="/download" aria-current={pathname === "/download" ? "page" : undefined} className="btn btn-primary btn-sm min-h-10 gap-1.5 px-3 text-sm shadow-[0_0_0_4px_rgba(190,30,52,0.18),0_10px_30px_-8px_rgba(190,30,52,0.85)] sm:min-h-11 sm:gap-2 sm:px-[22px] sm:text-[15px]">
-                <DownloadIcon />
-                Download
-              </Link>
-            }
-            other={
-              <a href={CHAT_URL} className="btn btn-primary btn-sm min-h-10 gap-1.5 px-3 text-sm shadow-[0_0_0_4px_rgba(190,30,52,0.18),0_10px_30px_-8px_rgba(190,30,52,0.85)] sm:min-h-11 sm:gap-2 sm:px-[22px] sm:text-[15px]">
-                Try Broll AI
-              </a>
-            }
+            desktop={<>
+              <a href={CHAT_URL} className={cn(item, "hidden lg:flex")}>Chat ↗</a>
+              <Link href="/download" className={action}><DownloadIcon />Download</Link>
+            </>}
+            other={<>
+              <Link href="/download" className={cn(item, "hidden lg:flex")}>Download</Link>
+              <a href={CHAT_URL} className={action}>Try Broll AI ↗</a>
+            </>}
           />
-          <button
-            type="button"
-            aria-label={open ? "Close menu" : "Open menu"}
-            aria-expanded={open}
-            aria-controls="mobile-menu"
-            onClick={() => setOpen((v) => !v)}
-            className="relative flex size-10 cursor-pointer items-center justify-center rounded-full border border-line-strong md:hidden"
-          >
-            <span
-              className={cn(
-                "absolute h-px w-4 bg-ink transition-transform",
-                open ? "rotate-45" : "-translate-y-[3px]",
-              )}
-            />
-            <span
-              className={cn(
-                "absolute h-px w-4 bg-ink transition-transform",
-                open ? "-rotate-45" : "translate-y-[3px]",
-              )}
-            />
+          <button type="button" aria-label={open ? "Close menu" : "Open menu"} aria-expanded={open}
+            aria-controls="mobile-menu" onClick={() => setOpen(!open)} className="grid size-10 cursor-pointer place-items-center lg:hidden">
+            <svg width="21" height="21" viewBox="0 0 24 24" aria-hidden><path d={open ? "M5 5L19 19M5 19L19 5" : "M2 8H22M2 16H22"} stroke="currentColor" strokeWidth="1.8" /></svg>
           </button>
         </div>
-
-        {open && (
-          <div id="mobile-menu" className="col-span-full flex w-full flex-col border-t border-line-2 pt-2 pb-3 md:hidden">
-            {links.map((l) => (
-              <Link
-                key={l.href}
-                href={l.href}
-                onClick={() => setOpen(false)}
-                className="flex min-h-12 items-center border-b border-line-2 text-lg font-medium text-ink"
-              >
-                {l.label}
-              </Link>
-            ))}
-            <ByDevice
-              desktop={
-                <>
-                  <a href={CHAT_URL} className="flex min-h-12 items-center border-b border-line-2 text-lg font-medium text-ink">
-                    Chat
-                  </a>
-                  <Link href="/download" onClick={() => setOpen(false)} className="btn btn-primary mt-4 gap-2">
-                    <DownloadIcon />
-                    Download Broll AI
-                  </Link>
-                </>
-              }
-              other={
-                <>
-                  <Link
-                    href="/download"
-                    onClick={() => setOpen(false)}
-                    className="flex min-h-12 items-center border-b border-line-2 text-lg font-medium text-ink"
-                  >
-                    Download
-                  </Link>
-                  <a href={CHAT_URL} className="btn btn-primary mt-4 gap-2">
-                    Open Chat
-                  </a>
-                </>
-              }
-            />
-          </div>
-        )}
+        <div hidden={!open} id="mobile-menu" data-lenis-prevent className="col-span-full max-h-[70dvh] overflow-y-auto border-t border-line py-2 lg:hidden">
+          {links.map(link => link.items ? (
+            <details key={link.label}>
+              <summary className="cursor-pointer px-3.5 py-3 text-sm font-medium">{link.label}</summary>
+              {link.items.map(l => <Link key={l.href} href={l.href} onClick={() => setOpen(false)} className={cn(item, "pl-8")}>{l.label}</Link>)}
+            </details>
+          ) : <Link key={link.href} href={link.href} onClick={() => setOpen(false)} className={item}>{link.label}</Link>)}
+          <ByDevice desktop={<a href={CHAT_URL} className={item}>Chat ↗</a>} other={<Link href="/download" className={item}>Download</Link>} />
+        </div>
+        <div ref={barRef} aria-hidden className="scroll-progress pointer-events-none absolute inset-x-0 -bottom-px h-px overflow-hidden rounded-full" />
       </nav>
     </header>
   );

@@ -111,7 +111,7 @@ export default function ProductMock({ kind }: { kind: MockKind }) {
 
       {isApp && (
         <div className="flex aspect-video min-h-0">
-          <div className="box-border flex min-w-0 flex-[0_0_21%] flex-col gap-1.5 overflow-hidden border-r border-line bg-[#0C0D15] px-2.5 py-3">
+          <div data-library className="box-border flex min-w-0 flex-[0_0_21%] flex-col gap-1.5 overflow-hidden border-r border-line bg-[#0C0D15] px-2.5 py-3">
             <span className="mb-1 font-mono text-[10px] text-muted">LIBRARY · 5 clips</span>
             {LIBRARY.map(([name, thumb, on]) => (
               <div
@@ -126,7 +126,7 @@ export default function ProductMock({ kind }: { kind: MockKind }) {
               </div>
             ))}
           </div>
-          <div className="box-border flex min-w-0 flex-1 flex-col gap-2.5 p-3">
+          <div data-monitor className="box-border flex min-w-0 flex-1 flex-col gap-2.5 p-3">
             <div className="relative flex min-h-0 flex-1 items-center justify-center overflow-hidden rounded-lg bg-[#161824]">
               <div
                 className="relative overflow-hidden"
@@ -157,7 +157,7 @@ export default function ProductMock({ kind }: { kind: MockKind }) {
               <div className="absolute -top-1 -bottom-1 left-[47%] w-0.5 bg-crimson" />
             </div>
           </div>
-          <div className="box-border flex min-w-0 flex-[0_0_29%] flex-col gap-2 overflow-hidden border-l border-line bg-[#0C0D15] p-3">
+          <div data-assistant className="box-border flex min-w-0 flex-[0_0_29%] flex-col gap-2 overflow-hidden border-l border-line bg-[#0C0D15] p-3">
             <span className="font-mono text-[10px] text-muted">BROLL AI AGENT</span>
             <div className={bubbleMe}>{c.ask}</div>
             <div className={bubbleAi}>
@@ -174,7 +174,7 @@ export default function ProductMock({ kind }: { kind: MockKind }) {
 
       {kind === "chat" && (
         <div className="flex aspect-video min-h-0 bg-[#0C0D15]">
-          <div className="box-border flex min-w-0 flex-[0_0_19%] flex-col gap-1.5 overflow-hidden border-r border-line px-2.5 py-3">
+          <div data-library className="box-border flex min-w-0 flex-[0_0_19%] flex-col gap-1.5 overflow-hidden border-r border-line px-2.5 py-3">
             <div className="mb-1.5 flex items-center gap-1.5">
               <Icon size={16} />
               <span className="text-[11px] font-semibold">Broll AI</span>
@@ -222,7 +222,7 @@ export default function ProductMock({ kind }: { kind: MockKind }) {
 
       {kind === "resolve" && (
         <div className="flex aspect-video min-h-0 bg-[#19191B]">
-          <div className="box-border flex min-w-0 flex-1 flex-col gap-2.5 p-2.5">
+          <div data-monitor className="box-border flex min-w-0 flex-1 flex-col gap-2.5 p-2.5">
             <div className="flex min-h-0 flex-1 gap-2.5">
               <div className="relative flex-1 overflow-hidden rounded bg-[#232326]">
                 <Shot src={CLIPS.drone} sizes="(min-width: 1024px) 220px, 35vw" />
@@ -243,7 +243,7 @@ export default function ProductMock({ kind }: { kind: MockKind }) {
               <div className="absolute top-1 bottom-1 left-[41%] w-[1.5px] bg-[#E8E8EA]" />
             </div>
           </div>
-          <div className="box-border flex min-w-0 flex-[0_0_31%] flex-col gap-2 overflow-hidden border-l-2 border-crimson bg-surface-2 p-3">
+          <div data-assistant className="box-border flex min-w-0 flex-[0_0_31%] flex-col gap-2 overflow-hidden border-l-2 border-crimson bg-surface-2 p-3">
             <div className="flex items-center gap-1.5">
               <Icon />
               <span className="text-xs font-semibold">Broll AI</span>
