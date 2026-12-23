@@ -48,9 +48,11 @@ export const PRICING_FAQS: Faq[] = [
 ];
 
 export const ABOUT_FAQS: Faq[] = [
-  { q: "What is Broll AI?", a: "Broll AI is an agentic AI video editor that turns raw footage into publish-ready videos." },
-  { q: "What is trybroll.com?", a: "The official website for Broll AI." },
-  { q: "Is Broll AI a B-roll generator?", a: "No. Broll AI is a full agentic editor, not a tool that inserts supplementary clips into an existing edit." },
+  { q: "What does “agentic video editor” mean?", a: "You describe the video you want. Broll AI makes editorial choices on your behalf, including which takes to use, how to order them and where to cut. You can review those choices and ask for changes in plain language." },
+  { q: "Where does the B-roll come from?", a: "Broll AI searches your own footage for shots that fit the story. If an interviewee talks about a city at night, for example, the editor can find a night shot in your library and place it over that line." },
+  { q: "Can I use footage I’ve already published?", a: "Yes. Paste a YouTube video or stream link into Broll AI Chat to make shorter, captioned clips. Use videos you own or have permission to edit." },
+  { q: "Can I edit videos in more than one language?", a: "Yes. Broll AI supports multilingual captions and can sync lip movements to dubbed dialogue." },
+  { q: "Where can I get Broll AI?", a: "Visit trybroll.com for the official Windows and Mac apps and the DaVinci Resolve plugin. You can also start in your browser at chat.trybroll.com." },
 ];
 
 export const AI_VIDEO_EDITOR_FAQS: Faq[] = [
