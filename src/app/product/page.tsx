@@ -51,7 +51,7 @@ const LINEUP: {
     id: "windows", n: "01", platform: "WINDOWS APP", name: "Broll AI for Windows", live: true,
     desc: "Broll AI as a desktop app for Windows. Point it at your footage, describe the edit, and review the first cut on your PC.",
     specs: [["RUNS ON", "Windows"], ["FOOTAGE", "Local drives"], ["OUTPUT", "MP4 or timeline XML"]],
-    req: "Version 1.0.11 · Windows 64-bit · 355 MB",
+    req: `Version ${APP_INSTALLERS[0].version} · ${APP_INSTALLERS[0].requires} · ${APP_INSTALLERS[0].size}`,
     downloads: [APP_INSTALLERS[0]],
   },
   {

@@ -2,7 +2,8 @@
 // changed in one place.
 
 const RELEASES = "https://github.com/Edito-ai/broll-downloads";
-const APP_RELEASE = `${RELEASES}/releases/download/v1.0.11`;
+const WINDOWS_VERSION = "1.0.12";
+const MAC_RELEASE = `${RELEASES}/releases/download/v1.0.11`;
 
 export interface Installer {
   id: "windows" | "mac" | "mac-intel" | "resolve-windows" | "resolve-mac";
@@ -33,8 +34,8 @@ export const APP_INSTALLERS: Installer[] = tracked([
     id: "windows",
     name: "Broll AI for Windows",
     label: "Download for Windows",
-    file: `${APP_RELEASE}/Broll-1.0.11-win-x64.exe`,
-    version: "1.0.11",
+    file: `${RELEASES}/releases/download/v${WINDOWS_VERSION}/Broll-${WINDOWS_VERSION}-win-x64.exe`,
+    version: WINDOWS_VERSION,
     requires: "Windows 64-bit",
     size: "355 MB",
     note: "Windows may show a SmartScreen notice. Click More info, then Run anyway.",
@@ -43,7 +44,7 @@ export const APP_INSTALLERS: Installer[] = tracked([
     id: "mac",
     name: "Broll AI for Mac (Apple Silicon)",
     label: "Download for Apple Silicon",
-    file: `${APP_RELEASE}/Broll-1.0.11-mac-arm64.dmg`,
+    file: `${MAC_RELEASE}/Broll-1.0.11-mac-arm64.dmg`,
     version: "1.0.11",
     requires: "Apple Silicon (M1 or later), macOS 12+",
     size: "433 MB",
@@ -53,7 +54,7 @@ export const APP_INSTALLERS: Installer[] = tracked([
     id: "mac-intel",
     name: "Broll AI for Mac (Intel)",
     label: "Download for Intel Mac",
-    file: `${APP_RELEASE}/Broll-1.0.11-mac-x64.dmg`,
+    file: `${MAC_RELEASE}/Broll-1.0.11-mac-x64.dmg`,
     version: "1.0.11",
     requires: "Intel processor, macOS 12+",
     size: "446 MB",
