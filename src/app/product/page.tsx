@@ -58,7 +58,7 @@ const LINEUP: {
     id: "mac", n: "02", platform: "MAC APP", name: "Broll AI for Mac", live: true,
     desc: "The same agent, native on macOS. Built for large local libraries and fast turnarounds, including vertical and square cuts.",
     specs: [["RUNS ON", "Apple Silicon + Intel"], ["FOOTAGE", "Local libraries"], ["OUTPUT", "MP4 or timeline XML"]],
-    req: "Version 1.0.11 · macOS 12 or later · 433 MB (Apple Silicon), 446 MB (Intel)",
+    req: "Version 1.0.12 · macOS 12 or later · 433 MB (Apple Silicon), 446 MB (Intel)",
     downloads: [APP_INSTALLERS[1], APP_INSTALLERS[2]],
   },
   {
